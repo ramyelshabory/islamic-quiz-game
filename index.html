@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>تحدي الأسئلة الدينية</title>
+<meta name="claude:search" content="لعبة تحدي أسئلة دينية (تريفيا/كويز) باللغة العربية بتصميم أخضر وذهبي. يختار اللاعب تصنيفًا (قصص الأنبياء، فقه العبادات، القرآن الكريم) ومستوى صعوبة، ثم يجيب على أسئلة اختيار من متعدد مع شريط تقدم ونقاط حية، وفي النهاية يحصل على نجوم ونسبة مئوية ومراجعة للأخطاء. تشبه تطبيقات الترفيه الديني وألعاب الكويز التعليمية.">
+<meta name="description" content="لعبة تحدي الأسئلة الدينية - اختبر معلوماتك في قصص الأنبياء، فقه العبادات، والقرآن الكريم">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- شاشة البداية -->
+  <section id="screen-home" class="screen active">
+    <div class="bg-pattern"></div>
+    <div class="lang-switch" id="lang-switch">
+      <button data-lang="ar">AR</button>
+      <button data-lang="en">EN</button>
+    </div>
+    <div class="home-content">
+      <div class="logo">
+        <svg viewBox="0 0 120 120" width="88" height="88" aria-hidden="true">
+          <defs>
+            <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f3d98b"/>
+              <stop offset="1" stop-color="#c9a227"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="#0b6e4f" stroke="url(#gGold)" stroke-width="4"/>
+          <path d="M60 22 L68 46 L94 46 L72 60 L80 84 L60 70 L40 84 L48 60 L26 46 L52 46 Z" fill="url(#gGold)"/>
+        </svg>
+      </div>
+      <h1 id="home-title">تحدي الأسئلة الدينية</h1>
+      <p class="subtitle" id="home-subtitle">اختبر معلوماتك في قصص الأنبياء، فقه العبادات، والقرآن الكريم</p>
+
+      <div class="home-buttons">
+        <button class="btn btn-primary btn-lg" id="btn-start">ابدأ التحدي</button>
+        <button class="btn btn-ghost" id="btn-stats">إحصائياتي</button>
+        <button class="btn btn-ghost" id="btn-settings">الإعدادات</button>
+      </div>
+      <div class="home-footer" id="home-footer">نسخة ١٫٠ — جميع الأسئلة بحاجة لمراجعة شرعية قبل الاعتماد النهائي</div>
+    </div>
+  </section>
+
+  <!-- شاشة اختيار التصنيف -->
+  <section id="screen-categories" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-home" aria-label="back">›</button>
+      <h2 id="categories-title">اختر التصنيف</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="cards-list" id="category-list"></div>
+  </section>
+
+  <!-- شاشة اختيار المستوى -->
+  <section id="screen-levels" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-categories" aria-label="back">›</button>
+      <h2 id="levels-title">اختر المستوى</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="cards-list" id="level-list"></div>
+  </section>
+
+  <!-- شاشة اللعب -->
+  <section id="screen-quiz" class="screen">
+    <header class="topbar quiz-topbar">
+      <button class="icon-btn" id="btn-quit" aria-label="quit">✕</button>
+      <div class="progress-wrap">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <span id="progress-text">١ / ١٠</span>
+      </div>
+      <div class="score-chip"><span id="label-score">النقاط:</span> <span id="live-score">٠</span></div>
+    </header>
+
+    <div class="quiz-body">
+      <div class="question-card">
+        <div class="question-meta" id="question-meta"></div>
+        <p class="question-text" id="question-text"></p>
+      </div>
+      <div class="options-list" id="options-list"></div>
+    </div>
+
+    <div class="quiz-footer">
+      <button class="btn btn-primary btn-lg" id="btn-next" disabled>السؤال التالي</button>
+    </div>
+  </section>
+
+  <!-- شاشة النتيجة -->
+  <section id="screen-result" class="screen">
+    <div class="result-content">
+      <div class="result-stars" id="result-stars"></div>
+      <h2 id="result-title">أحسنت!</h2>
+      <p class="result-score" id="result-score">٨ / ١٠</p>
+      <p class="result-percent" id="result-percent">٨٠٪</p>
+
+      <div class="review-wrap" id="review-wrap"></div>
+
+      <div class="result-buttons">
+        <button class="btn btn-primary btn-lg" id="btn-retry">إعادة المحاولة</button>
+        <button class="btn btn-ghost" id="btn-to-levels">تغيير المستوى</button>
+        <button class="btn btn-ghost" id="btn-to-home">الرئيسية</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- شاشة الإحصائيات -->
+  <section id="screen-stats" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-home" aria-label="back">›</button>
+      <h2 id="stats-title">إحصائياتي</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="stats-body" id="stats-body"></div>
+  </section>
+
+  <!-- شاشة الإعدادات -->
+  <section id="screen-settings" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-home" aria-label="back">›</button>
+      <h2 id="settings-title">الإعدادات</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="settings-body">
+      <div class="setting-row">
+        <span id="label-language">اللغة</span>
+        <div class="lang-switch-inline" id="lang-switch-inline" style="width:160px;">
+          <button data-lang="ar">العربية</button>
+          <button data-lang="en">English</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span id="label-sound">المؤثرات الصوتية</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-sound" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <span id="label-round-size">عدد أسئلة الجولة الواحدة</span>
+        <select id="select-round-size">
+          <option value="10">10</option>
+          <option value="15">15</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+      <button class="btn btn-danger" id="btn-reset-progress">إعادة تعيين كل التقدم</button>
+      <p class="settings-note" id="settings-note">تحدي الأسئلة الدينية — تطبيق مبني لعرضه على Google Play. يُنصح بمراجعة شرعية متخصصة لمحتوى الأسئلة قبل النشر النهائي.</p>
+    </div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
