@@ -7,6 +7,7 @@
 
   const STORAGE_KEY = "deen_quiz_progress_v1";
   const SETTINGS_KEY = "deen_quiz_settings_v1";
+  const APP_URL = "https://ramyelshabory.github.io/islamic-quiz-game/";
 
   // ---------- قاموس الترجمة (واجهة المستخدم) ----------
   const I18N = {
@@ -38,6 +39,13 @@
       btnRetry: "إعادة المحاولة",
       btnToLevels: "تغيير المستوى",
       btnToHome: "الرئيسية",
+      btnShareResult: "📤 شارك نتيجتك على واتساب",
+      btnShareQuestion: "مشاركة السؤال",
+      shareResultLine1: "حصلت على {score}/{total} ({pct}٪) في تحدي الإيمان! 🕌",
+      shareResultLine2: "التصنيف: {cat} - المستوى: {lvl}",
+      shareChallenge: "تقدر تتحداني؟ جرّب التطبيق:",
+      shareQuestionIntro: "🕌 سؤال من تحدي الإيمان - جرّب تجاوب صح:",
+      shareQuestionOutro: "التطبيق من هنا:",
       statsTitle: "إحصائياتي",
       statsEmpty: "لم تلعب أي جولة بعد.<br>ابدأ التحدي الآن لتظهر إحصائياتك هنا!",
       statRounds: "عدد الجولات الملعوبة",
@@ -84,6 +92,13 @@
       btnRetry: "Retry",
       btnToLevels: "Change Level",
       btnToHome: "Home",
+      btnShareResult: "📤 Share your score on WhatsApp",
+      btnShareQuestion: "Share question",
+      shareResultLine1: "I scored {score}/{total} ({pct}%) in Iman Challenge! 🕌",
+      shareResultLine2: "Category: {cat} - Level: {lvl}",
+      shareChallenge: "Think you can beat me? Try the app:",
+      shareQuestionIntro: "🕌 A question from Iman Challenge - can you get it right?",
+      shareQuestionOutro: "Get the app here:",
       statsTitle: "My Stats",
       statsEmpty: "You haven't played any round yet.<br>Start the challenge now to see your stats here!",
       statRounds: "Rounds played",
@@ -109,16 +124,19 @@
       ar: { name: "قصص الأنبياء", desc: "رحلة مع أنبياء الله ورسله وقصصهم في القرآن" },
       en: { name: "Stories of the Prophets", desc: "A journey through the Prophets of Allah and their stories in the Quran" },
       emoji: "📖",
+      accent: "linear-gradient(135deg, var(--green-700), var(--green-900))",
     },
     fiqh: {
       ar: { name: "فقه العبادات", desc: "أحكام الصلاة والصيام والزكاة والحج والطهارة" },
       en: { name: "Fiqh of Worship", desc: "Rulings on prayer, fasting, zakat, hajj, and purification" },
       emoji: "🕌",
+      accent: "linear-gradient(135deg, var(--gold-300), var(--gold-500))",
     },
     quran: {
       ar: { name: "القرآن الكريم", desc: "أسماء السور، علوم القرآن، والقصص القرآني" },
       en: { name: "The Holy Quran", desc: "Surah names, Quranic sciences, and Quranic narratives" },
       emoji: "🌙",
+      accent: "linear-gradient(135deg, #1e6f8a, #123c4a)",
     },
   };
   // خريطة الاسم العربي للتصنيف (كما في ملفات CSV الأصلية) إلى المعرّف الداخلي
@@ -210,6 +228,53 @@
     } catch (e) {}
   }
 
+  // ---------- المشاركة على واتساب ----------
+  function fillTemplate(str, vars) {
+    return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] !== undefined ? vars[k] : ""));
+  }
+
+  function shareOnWhatsApp(text) {
+    const url = "https://wa.me/?text=" + encodeURIComponent(text);
+    window.open(url, "_blank", "noopener");
+  }
+
+  function shareCurrentResult(score, total, pct) {
+    const catMeta = CATEGORY_META[state.category];
+    const lvlMeta = LEVEL_META[state.level];
+    const line1 = fillTemplate(t("shareResultLine1"), { score: toLocaleDigits(score), total: toLocaleDigits(total), pct: toLocaleDigits(pct) });
+    const line2 = fillTemplate(t("shareResultLine2"), { cat: catMeta ? catMeta[lang].name : "", lvl: lvlMeta ? lvlMeta[lang] : "" });
+    const text = `${line1}\n${line2}\n\n${t("shareChallenge")}\n${APP_URL}`;
+    shareOnWhatsApp(text);
+  }
+
+  function shareCurrentQuestion() {
+    const item = state.roundQuestions[state.currentIndex];
+    if (!item) return;
+    const letters = t("letters");
+    const optionLines = item.options
+      .map((o, i) => `${letters[i]}) ${o.opt[lang]}`)
+      .join("\n");
+    const text = `${t("shareQuestionIntro")}\n\n"${item.q.q[lang]}"\n\n${optionLines}\n\n${t("shareQuestionOutro")}\n${APP_URL}`;
+    shareOnWhatsApp(text);
+  }
+
+  // ---------- تأثير الاحتفال عند ٣ نجوم ----------
+  function launchConfetti() {
+    const box = document.getElementById("confetti");
+    if (!box) return;
+    box.innerHTML = "";
+    const pieces = ["✨", "🌟", "🎉", "⭐"];
+    for (let i = 0; i < 18; i++) {
+      const span = document.createElement("span");
+      span.className = "confetti-piece";
+      span.textContent = pieces[i % pieces.length];
+      span.style.left = Math.random() * 100 + "%";
+      span.style.animationDelay = Math.random() * 0.6 + "s";
+      span.style.animationDuration = 1.6 + Math.random() * 1.2 + "s";
+      box.appendChild(span);
+    }
+  }
+
   // ---------- تحميل الأسئلة ----------
   function loadQuestions() {
     return fetch("questions.json")
@@ -242,6 +307,7 @@
     setText("btn-retry", t("btnRetry"));
     setText("btn-to-levels", t("btnToLevels"));
     setText("btn-to-home", t("btnToHome"));
+    setText("btn-share-result", t("btnShareResult"));
     setText("stats-title", t("statsTitle"));
     setText("settings-title", t("settingsTitle"));
     setText("label-language", t("labelLanguage"));
@@ -296,7 +362,7 @@
       const div = document.createElement("div");
       div.className = "cat-card";
       div.innerHTML = `
-        <div class="cat-emoji">${meta.emoji}</div>
+        <div class="cat-emoji" style="background:${meta.accent}">${meta.emoji}</div>
         <div class="cat-info"><h3>${info.name}</h3><p>${info.desc}</p></div>
         <div class="cat-arrow">‹</div>`;
       div.addEventListener("click", () => {
@@ -382,6 +448,7 @@
     item.options.forEach((o, i) => {
       const btn = document.createElement("button");
       btn.className = "option-btn";
+      btn.style.animationDelay = (i * 0.07) + "s";
       btn.innerHTML = `<span class="option-letter">${letters[i]}</span><span>${o.opt[lang]}</span>`;
       btn.addEventListener("click", () => selectAnswer(btn, o, item));
       optionsList.appendChild(btn);
@@ -448,6 +515,8 @@
     saveProgress();
 
     document.getElementById("result-stars").textContent = "★".repeat(stars) + "☆".repeat(3 - stars);
+    if (stars === 3) launchConfetti();
+    else { const box = document.getElementById("confetti"); if (box) box.innerHTML = ""; }
     const titles = t("resultTitles");
     document.getElementById("result-title").textContent =
       pct >= 90 ? titles.excellent : pct >= 70 ? titles.great : pct >= 40 ? titles.good : titles.poor;
@@ -540,6 +609,12 @@
     });
 
     document.getElementById("btn-retry").addEventListener("click", () => startQuiz(state.category, state.level));
+    document.getElementById("btn-share-result").addEventListener("click", () => {
+      const total = state.roundQuestions.length;
+      const pct = Math.round((state.score / total) * 100);
+      shareCurrentResult(state.score, total, pct);
+    });
+    document.getElementById("btn-share-question").addEventListener("click", shareCurrentQuestion);
     document.getElementById("btn-to-levels").addEventListener("click", () => {
       renderLevels(state.category);
       showScreen("screen-levels");

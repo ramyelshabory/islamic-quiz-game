@@ -64,7 +64,9 @@ body{
     radial-gradient(circle at 70% 60%, #fff 0, transparent 2px),
     radial-gradient(circle at 40% 80%, #fff 0, transparent 2px);
   background-size:60px 60px;
+  animation:driftPattern 18s linear infinite;
 }
+@keyframes driftPattern{from{background-position:0 0;} to{background-position:60px 120px;}}
 .home-content{
   position:relative;
   z-index:1;
@@ -126,7 +128,18 @@ body{
   color:var(--danger);
   border:1px solid #f3c4bf;
 }
+.btn-whatsapp{
+  background:linear-gradient(135deg, #2fcf6a, #1e9e52);
+  color:#fff;
+  box-shadow:0 8px 18px rgba(30,158,82,.35);
+}
 .btn:disabled{opacity:.45; cursor:default;}
+
+@keyframes glowPulse{
+  0%,100%{box-shadow:0 8px 18px rgba(201,162,39,.35);}
+  50%{box-shadow:0 8px 26px rgba(201,162,39,.6);}
+}
+#btn-start{animation:glowPulse 2.6s ease-in-out infinite;}
 
 /* ===== أشرطة علوية ===== */
 .topbar{
@@ -223,11 +236,27 @@ body{
   box-shadow:var(--shadow);
   margin-bottom:18px;
   border:1px solid #f0ead6;
+  position:relative;
 }
 .question-meta{font-size:12px; color:var(--gold-500); font-weight:700; margin-bottom:8px;}
-.question-text{font-size:17px; line-height:1.8; font-weight:700; margin:0; color:var(--text-dark);}
+.question-text{font-size:17px; line-height:1.8; font-weight:700; margin:0; color:var(--text-dark); padding-inline-end:34px;}
+.q-share-btn{
+  position:absolute; top:14px; inset-inline-end:14px;
+  width:30px; height:30px; border-radius:50%;
+  border:none; background:#f1ede1; color:var(--green-800);
+  font-size:14px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+}
 
 .options-list{display:flex; flex-direction:column; gap:12px;}
+@keyframes optionIn{from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:none;}}
+@keyframes shakeWrong{
+  10%,90%{transform:translateX(-2px);}
+  20%,80%{transform:translateX(4px);}
+  30%,50%,70%{transform:translateX(-6px);}
+  40%,60%{transform:translateX(6px);}
+}
+@keyframes pulseCorrect{0%{transform:scale(1);}50%{transform:scale(1.035);}100%{transform:scale(1);}}
 .option-btn{
   background:var(--card);
   border:2px solid #e7e0c9;
@@ -243,7 +272,10 @@ body{
   align-items:center;
   gap:10px;
   transition:all .15s ease;
+  animation:optionIn .35s ease both;
 }
+.option-btn.wrong{animation:shakeWrong .4s ease;}
+.option-btn.correct{animation:pulseCorrect .35s ease;}
 .option-letter{
   width:28px;height:28px;border-radius:50%;
   background:#f1ede1; color:var(--text-mid);
@@ -266,8 +298,19 @@ body{
   align-items:center;
   background:linear-gradient(160deg, var(--green-900), var(--green-800));
   color:#fff;
+  position:relative;
+  overflow:hidden;
 }
-.result-content{text-align:center; padding:28px; width:100%;}
+.result-content{text-align:center; padding:28px; width:100%; position:relative; z-index:1;}
+.confetti{position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:0;}
+@keyframes confettiFall{
+  from{transform:translateY(-10vh) rotate(0deg); opacity:1;}
+  to{transform:translateY(110vh) rotate(360deg); opacity:.2;}
+}
+.confetti-piece{
+  position:absolute; top:-10%; font-size:22px;
+  animation-name:confettiFall; animation-timing-function:ease-in; animation-fill-mode:forwards;
+}
 .result-stars{font-size:40px; letter-spacing:8px; margin-bottom:6px; color:var(--gold-300);}
 #result-title{font-size:24px; margin:4px 0;}
 .result-score{font-size:34px; font-weight:800; margin:6px 0 0; color:var(--gold-300);}
