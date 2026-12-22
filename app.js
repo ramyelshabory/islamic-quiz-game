@@ -33,6 +33,7 @@
         poor: "تحتاج مراجعة أكثر 📚",
       },
       reviewHeading: "مراجعة الأخطاء:",
+      explainHeading: "💡 الشرح والدليل",
       reviewPerfect: "إجابات كاملة بدون أخطاء! 🌟",
       yourAnswer: "إجابتك:",
       correctAnswer: "الصحيح:",
@@ -104,6 +105,7 @@
         poor: "Needs more review 📚",
       },
       reviewHeading: "Review your mistakes:",
+      explainHeading: "💡 Explanation & Reference",
       reviewPerfect: "Perfect score, no mistakes! 🌟",
       yourAnswer: "Your answer:",
       correctAnswer: "Correct:",
@@ -755,6 +757,8 @@
     state.answered = false;
     document.getElementById("btn-next").disabled = true;
     document.getElementById("btn-next").textContent = idx === total - 1 ? t("btnShowResult") : t("btnNext");
+    const explainBox = document.getElementById("explain-box");
+    if (explainBox) explainBox.style.display = "none";
   }
 
   function selectAnswer(btn, o, item) {
@@ -782,6 +786,18 @@
 
     document.getElementById("live-score").textContent = toLocaleDigits(state.score);
     document.getElementById("btn-next").disabled = false;
+
+    const explainBox = document.getElementById("explain-box");
+    const shrh = item.q.shrh && item.q.shrh[lang];
+    const dalil = item.q.dalil && item.q.dalil[lang];
+    if (explainBox && (shrh || dalil)) {
+      document.getElementById("explain-heading").textContent = t("explainHeading");
+      document.getElementById("explain-text").textContent = shrh || "";
+      document.getElementById("explain-dalil").textContent = dalil ? `📖 ${dalil}` : "";
+      explainBox.style.display = "block";
+    } else if (explainBox) {
+      explainBox.style.display = "none";
+    }
 
     if (state.mode === "duel" && duel.duelId) {
       window.Duel.submitAnswer(duel.duelId, duel.playerId, state.currentIndex, !!o.correct).catch(() => {});

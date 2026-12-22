@@ -443,3 +443,16 @@ html[dir="ltr"] body{font-family:'Cairo','Segoe UI', system-ui, sans-serif;}
   padding:10px; border-radius:10px; cursor:pointer;
 }
 .lang-switch-inline button.active{background:var(--green-800); color:#fff; border-color:var(--green-800);}
+
+/* صندوق الشرح والدليل بعد الإجابة */
+.explain-box{
+  background:#f7f3e6;
+  border-inline-start:4px solid var(--gold-500);
+  border-radius:12px;
+  padding:14px 16px;
+  margin-top:14px;
+  animation:fadeIn .3s ease;
+}
+.explain-heading{font-size:12px; font-weight:800; color:var(--green-800); margin-bottom:6px;}
+.explain-text{font-size:14px; line-height:1.6; color:var(--text-dark); margin:0 0 8px;}
+.explain-dalil{font-size:13px; line-height:1.5; color:#6b5d2e; margin:0; font-style:italic;}

@@ -42109,7 +42109,15 @@
     "en": "The fourth caliph"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو بكر عبد الله بن أبي قحافة، صديق النبي ﷺ وخليفته الأول.",
+   "en": "Abu Bakr Abdullah ibn Abi Quhafah, the Prophet's ﷺ close companion (al-Siddiq) and his first caliph."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-002",
@@ -42137,7 +42145,15 @@
     "en": "The fourth caliph"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عمر بن الخطاب رضي الله عنه، لُقب بالفاروق لعدله.",
+   "en": "Umar ibn al-Khattab, may Allah be pleased with him, nicknamed 'al-Faruq' (the one who distinguishes truth from falsehood) for his justice."
+  },
+  "dalil": {
+   "ar": "السيرة والتاريخ الإسلامي",
+   "en": "The Prophetic biography and Islamic history"
+  }
  },
  {
   "id": "aalam-003",
@@ -42165,7 +42181,15 @@
     "en": "The fourth caliph"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عثمان بن عفان ذو النورين، جمع الناس على مصحف واحد.",
+   "en": "Uthman ibn Affan, 'Dhu al-Nurayn' (possessor of the two lights), who unified the Muslims on a single standardized copy of the Quran."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-004",
@@ -42193,7 +42217,15 @@
     "en": "The third caliph"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "علي بن أبي طالب رضي الله عنه، ابن عم النبي ﷺ وزوج ابنته فاطمة.",
+   "en": "Ali ibn Abi Talib, may Allah be pleased with him, the Prophet's ﷺ cousin and husband of his daughter Fatimah."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-005",
@@ -42221,7 +42253,15 @@
     "en": "Uthman"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "خالد بن الوليد رضي الله عنه، قائد عسكري فذ لم يُهزم في معركة.",
+   "en": "Khalid ibn al-Walid, may Allah be pleased with him, an exceptional military commander who was never defeated in battle."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-006",
@@ -42249,7 +42289,15 @@
     "en": "Umm Salamah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "خديجة رضي الله عنها، ساندت النبي ﷺ في بداية الدعوة.",
+   "en": "Khadijah, may Allah be pleased with her, who supported the Prophet ﷺ at the beginning of his mission."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-007",
@@ -42277,7 +42325,15 @@
     "en": "Safiyyah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عائشة رضي الله عنها، أم المؤمنين وأكثرهن علماً وفقهاً.",
+   "en": "Aisha, may Allah be pleased with her, Mother of the Believers and the most knowledgeable of them in jurisprudence."
+  },
+  "dalil": {
+   "ar": "السيرة والحديث",
+   "en": "The Prophetic biography and hadith"
+  }
  },
  {
   "id": "aalam-008",
@@ -42305,7 +42361,15 @@
     "en": "Jabir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو هريرة رضي الله عنه، روى آلاف الأحاديث عن النبي ﷺ.",
+   "en": "Abu Hurayrah, may Allah be pleased with him, who narrated thousands of hadiths from the Prophet ﷺ."
+  },
+  "dalil": {
+   "ar": "علم الحديث",
+   "en": "The science of hadith"
+  }
  },
  {
   "id": "aalam-009",
@@ -42333,7 +42397,15 @@
     "en": "Anas"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الله بن عباس رضي الله عنهما، ابن عم النبي وعالم التفسير.",
+   "en": "Abdullah ibn Abbas, may Allah be pleased with them both, the Prophet's cousin and the foremost scholar of Quranic exegesis (tafsir)."
+  },
+  "dalil": {
+   "ar": "السيرة والتفسير",
+   "en": "The Prophetic biography and Quranic exegesis"
+  }
  },
  {
   "id": "aalam-010",
@@ -42361,7 +42433,15 @@
     "en": "al-Tirmidhi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن إسماعيل البخاري، صاحب الجامع الصحيح.",
+   "en": "Muhammad ibn Isma'il al-Bukhari, author of Sahih al-Bukhari (al-Jami' al-Sahih)."
+  },
+  "dalil": {
+   "ar": "علم الحديث",
+   "en": "The science of hadith"
+  }
  },
  {
   "id": "aalam-011",
@@ -42389,7 +42469,15 @@
     "en": "Ahmad"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن إدريس الشافعي، إمام في الفقه والأصول.",
+   "en": "Muhammad ibn Idris al-Shafi'i, an imam in jurisprudence (fiqh) and legal theory (usul al-fiqh)."
+  },
+  "dalil": {
+   "ar": "الفقه الإسلامي",
+   "en": "Islamic jurisprudence (fiqh)"
+  }
  },
  {
   "id": "aalam-012",
@@ -42417,7 +42505,15 @@
     "en": "Ahmad"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "النعمان بن ثابت أبو حنيفة، إمام أهل الرأي.",
+   "en": "Al-Nu'man ibn Thabit, Abu Hanifah, the imam of the school of reasoned opinion (ahl al-ra'y)."
+  },
+  "dalil": {
+   "ar": "الفقه الإسلامي",
+   "en": "Islamic jurisprudence (fiqh)"
+  }
  },
  {
   "id": "aalam-013",
@@ -42445,7 +42541,15 @@
     "en": "Ahmad"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "مالك بن أنس، إمام دار الهجرة وصاحب الموطأ.",
+   "en": "Malik ibn Anas, the imam of the Abode of Migration (Medina) and author of al-Muwatta'."
+  },
+  "dalil": {
+   "ar": "الفقه والحديث",
+   "en": "Jurisprudence and hadith"
+  }
  },
  {
   "id": "aalam-014",
@@ -42473,7 +42577,15 @@
     "en": "al-Shafi'i"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أحمد بن حنبل، إمام أهل الحديث والسنة.",
+   "en": "Ahmad ibn Hanbal, the imam of the people of hadith and the Sunnah."
+  },
+  "dalil": {
+   "ar": "العقيدة والفقه",
+   "en": "Creed and jurisprudence"
+  }
  },
  {
   "id": "aalam-015",
@@ -42501,7 +42613,15 @@
     "en": "Qutuz"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "صلاح الدين يوسف بن أيوب، انتصر في معركة حطين وحرر القدس.",
+   "en": "Salah al-Din Yusuf ibn Ayyub (Saladin), who was victorious at the Battle of Hattin and liberated Jerusalem."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-016",
@@ -42529,7 +42649,15 @@
     "en": "Yusuf ibn Tashfin"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "طارق بن زياد، قاد الجيش الذي فتح الأندلس عام 92 هـ.",
+   "en": "Tariq ibn Ziyad, who led the army that conquered al-Andalus (Islamic Spain) in 92 AH."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-017",
@@ -42557,7 +42685,15 @@
     "en": "Abd al-Malik"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عمر بن عبد العزيز، الخليفة الأموي العادل.",
+   "en": "Umar ibn Abd al-Aziz, the just Umayyad caliph."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-018",
@@ -42585,7 +42721,15 @@
     "en": "Hafsah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "فاطمة بنت محمد ﷺ، زوجة علي بن أبي طالب وأم الحسن والحسين.",
+   "en": "Fatimah, daughter of the Prophet Muhammad ﷺ, wife of Ali ibn Abi Talib and mother of al-Hasan and al-Husayn."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-019",
@@ -42613,7 +42757,15 @@
     "en": "Ikrimah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الحسن بن يسار البصري، من كبار التابعين والعلماء.",
+   "en": "Al-Hasan ibn Yasar al-Basri, one of the great Tabi'un (the generation after the Companions) and scholars."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-020",
@@ -42641,7 +42793,15 @@
     "en": "Ibn Kathir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أحمد بن عبد الحليم بن تيمية، عالم مجتهد ومصلح.",
+   "en": "Ahmad ibn Abd al-Halim ibn Taymiyyah, a scholar, independent jurist (mujtahid), and reformer."
+  },
+  "dalil": {
+   "ar": "العقيدة والفقه",
+   "en": "Creed and jurisprudence"
+  }
  },
  {
   "id": "aalam-021",
@@ -42669,7 +42829,15 @@
     "en": "Ibn Hajar"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن أبي بكر بن قيم الجوزية، من أعلام السلف.",
+   "en": "Muhammad ibn Abi Bakr, Ibn Qayyim al-Jawziyyah, one of the prominent scholars of the early generations (Salaf)."
+  },
+  "dalil": {
+   "ar": "العقيدة والفقه",
+   "en": "Creed and jurisprudence"
+  }
  },
  {
   "id": "aalam-022",
@@ -42697,7 +42865,15 @@
     "en": "al-Qurtubi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يحيى بن شرف النووي، من كبار علماء الشافعية.",
+   "en": "Yahya ibn Sharaf al-Nawawi, one of the great scholars of the Shafi'i school."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "aalam-023",
@@ -42725,7 +42901,15 @@
     "en": "al-Dhahabi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أحمد بن علي بن حجر العسقلاني، حافظ عصره.",
+   "en": "Ahmad ibn Ali ibn Hajar al-Asqalani, the leading hadith memorizer (hafiz) of his era."
+  },
+  "dalil": {
+   "ar": "علم الحديث",
+   "en": "The science of hadith"
+  }
  },
  {
   "id": "aalam-024",
@@ -42753,7 +42937,15 @@
     "en": "Abdul Hamid"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد الثاني، فتح القسطنطينية عام 1453 م.",
+   "en": "Mehmed II, who conquered Constantinople in 1453 CE."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-025",
@@ -42781,7 +42973,15 @@
     "en": "al-Mu'tasim"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "هارون الرشيد، بلغت الدولة العباسية أوجها في عهده.",
+   "en": "Harun al-Rashid, during whose reign the Abbasid state reached its peak."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-026",
@@ -42809,7 +43009,15 @@
     "en": "al-Akhfash"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عمرو بن عثمان بن قنبر، إمام النحاة.",
+   "en": "Amr ibn Uthman ibn Qanbar (Sibawayh), the foremost imam of Arabic grammarians."
+  },
+  "dalil": {
+   "ar": "علوم اللغة",
+   "en": "Linguistic sciences"
+  }
  },
  {
   "id": "aalam-027",
@@ -42837,7 +43045,15 @@
     "en": "Ibn Jinni"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الخليل بن أحمد الفراهيدي، عالم اللغة والعروض.",
+   "en": "Al-Khalil ibn Ahmad al-Farahidi, a scholar of language and Arabic prosody ('arud)."
+  },
+  "dalil": {
+   "ar": "علوم اللغة",
+   "en": "Linguistic sciences"
+  }
  },
  {
   "id": "aalam-028",
@@ -42865,7 +43081,15 @@
     "en": "al-Farabi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الرحمن بن خلدون، صاحب المقدمة.",
+   "en": "Abd al-Rahman ibn Khaldun, author of al-Muqaddimah (the Prolegomena)."
+  },
+  "dalil": {
+   "ar": "التاريخ والفكر",
+   "en": "History and thought"
+  }
  },
  {
   "id": "aalam-029",
@@ -42893,7 +43117,15 @@
     "en": "al-Zahrawi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو بكر محمد بن زكريا الرازي، من أعظم الأطباء.",
+   "en": "Abu Bakr Muhammad ibn Zakariya al-Razi, one of the greatest physicians."
+  },
+  "dalil": {
+   "ar": "الطب الإسلامي",
+   "en": "Islamic medicine"
+  }
  },
  {
   "id": "aalam-030",
@@ -42921,7 +43153,15 @@
     "en": "al-Zahrawi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الحسين بن عبد الله بن سينا، عالم وطبيب وفيلسوف.",
+   "en": "Al-Husayn ibn Abdullah ibn Sina (Avicenna), a scholar, physician, and philosopher."
+  },
+  "dalil": {
+   "ar": "الطب والفلسفة",
+   "en": "Medicine and philosophy"
+  }
  },
  {
   "id": "aalam-046",
@@ -42949,7 +43189,15 @@
     "en": "An army commander"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "بلال بن رباح الحبشي، أول مؤذن في الإسلام.",
+   "en": "Bilal ibn Rabah al-Habashi, the first mu'adhdhin (caller to prayer) in Islam."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-047",
@@ -42977,7 +43225,15 @@
     "en": "Keeper of the treasury"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "سلمان الفارسي رضي الله عنه، اقترح حفر الخندق.",
+   "en": "Salman al-Farisi, may Allah be pleased with him, who suggested digging the trench (khandaq) at the Battle of the Trench."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-048",
@@ -43005,7 +43261,15 @@
     "en": "The conqueror of the Levant"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "سعد بن أبي وقاص، أحد العشرة المبشرين بالجنة.",
+   "en": "Sa'd ibn Abi Waqqas, one of the ten Companions given glad tidings of Paradise."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-049",
@@ -43033,7 +43297,15 @@
     "en": "The Possessor of Two Lights"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو عبيدة عامر بن الجراح، أمين هذه الأمة.",
+   "en": "Abu Ubaydah Amir ibn al-Jarrah, 'the trustee of this nation.'"
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-050",
@@ -43061,7 +43333,15 @@
     "en": "Fatimah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أسماء بنت أبي بكر، شقت نطاقها في الهجرة.",
+   "en": "Asma' bint Abi Bakr, who tore her waist-sash (nitaq) to tie up provisions during the migration (Hijrah)."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-051",
@@ -43089,7 +43369,15 @@
     "en": "Keeper of the treasury"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "مصعب بن عمير، بعثه النبي إلى المدينة قبل الهجرة.",
+   "en": "Mus'ab ibn Umayr, whom the Prophet sent to Medina before the Hijrah as a teacher of Islam."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-052",
@@ -43117,7 +43405,15 @@
     "en": "A muezzin"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "زيد بن حارثة، حب رسول الله ﷺ.",
+   "en": "Zayd ibn Harithah, the beloved of the Messenger of Allah ﷺ."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-053",
@@ -43145,7 +43441,15 @@
     "en": "al-Farouq"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "جعفر الطيار، استشهد في مؤتة.",
+   "en": "Ja'far al-Tayyar ('the Flyer'), who was martyred at the Battle of Mu'tah."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-054",
@@ -43173,7 +43477,15 @@
     "en": "Keeper of the treasury"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الله بن مسعود، من أوائل المسلمين.",
+   "en": "Abdullah ibn Mas'ud, one of the earliest Muslims."
+  },
+  "dalil": {
+   "ar": "السيرة النبوية",
+   "en": "The Prophetic biography (Seerah)"
+  }
  },
  {
   "id": "aalam-055",
@@ -43201,7 +43513,15 @@
     "en": "An army commander"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "معاذ بن جبل رضي الله عنه.",
+   "en": "Mu'adh ibn Jabal, may Allah be pleased with him."
+  },
+  "dalil": {
+   "ar": "السيرة والفقه",
+   "en": "The Prophetic biography and jurisprudence"
+  }
  },
  {
   "id": "aalam-056",
@@ -43229,7 +43549,15 @@
     "en": "Author of al-Muwatta"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن جرير الطبري، مفسر ومؤرخ.",
+   "en": "Muhammad ibn Jarir al-Tabari, a Quranic exegete (mufassir) and historian."
+  },
+  "dalil": {
+   "ar": "علوم القرآن والتاريخ",
+   "en": "Quranic sciences and history"
+  }
  },
  {
   "id": "aalam-057",
@@ -43257,7 +43585,15 @@
     "en": "Author of Fath al-Bari"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن أحمد القرطبي، مفسر وفقيه.",
+   "en": "Muhammad ibn Ahmad al-Qurtubi, a Quranic exegete and jurist."
+  },
+  "dalil": {
+   "ar": "التفسير",
+   "en": "Quranic exegesis (tafsir)"
+  }
  },
  {
   "id": "aalam-058",
@@ -43285,7 +43621,15 @@
     "en": "Author of al-Muwatta"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إسماعيل بن كثير، مفسر ومحدث ومؤرخ.",
+   "en": "Isma'il ibn Kathir, a Quranic exegete, hadith scholar, and historian."
+  },
+  "dalil": {
+   "ar": "التفسير والحديث",
+   "en": "Quranic exegesis and hadith"
+  }
  },
  {
   "id": "aalam-059",
@@ -43313,7 +43657,15 @@
     "en": "Author of al-Muwatta"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن أحمد الذهبي، حافظ ومؤرخ.",
+   "en": "Muhammad ibn Ahmad al-Dhahabi, a hadith memorizer (hafiz) and historian."
+  },
+  "dalil": {
+   "ar": "التاريخ والحديث",
+   "en": "History and hadith"
+  }
  },
  {
   "id": "aalam-060",
@@ -43341,7 +43693,15 @@
     "en": "A grammarian"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أحمد بن محمد بن حجر الهيتمي، من فقهاء الشافعية.",
+   "en": "Ahmad ibn Muhammad ibn Hajar al-Haytami, one of the jurists of the Shafi'i school."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "aalam-061",
@@ -43369,7 +43729,15 @@
     "en": "The Imam of the Two Holy Sanctuaries"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد العزيز بن عبد السلام، سلطان العلماء.",
+   "en": "Abd al-Aziz ibn Abd al-Salam, 'the Sultan of Scholars.'"
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "aalam-062",
@@ -43397,7 +43765,15 @@
     "en": "The Imam of the Two Holy Sanctuaries"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو حامد الغزالي، صاحب إحياء علوم الدين.",
+   "en": "Abu Hamid al-Ghazali, author of Ihya' Ulum al-Din (The Revival of the Religious Sciences)."
+  },
+  "dalil": {
+   "ar": "الفكر الإسلامي",
+   "en": "Islamic thought"
+  }
  },
  {
   "id": "aalam-063",
@@ -43425,7 +43801,15 @@
     "en": "A Quran commentator"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن أحمد بن رشد، فيلسوف وقاضي.",
+   "en": "Muhammad ibn Ahmad ibn Rushd (Averroes), a philosopher and judge."
+  },
+  "dalil": {
+   "ar": "الفلسفة",
+   "en": "Philosophy"
+  }
  },
  {
   "id": "aalam-064",
@@ -43453,7 +43837,15 @@
     "en": "Author of al-Tabari's commentary"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمود بن عمر الزمخشري، مفسر ولغوي.",
+   "en": "Mahmud ibn Umar al-Zamakhshari, a Quranic exegete and linguist."
+  },
+  "dalil": {
+   "ar": "التفسير",
+   "en": "Quranic exegesis (tafsir)"
+  }
  },
  {
   "id": "aalam-065",
@@ -43481,7 +43873,15 @@
     "en": "Author of a Sunan collection"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "جلال الدين السيوطي، عالم موسوعي.",
+   "en": "Jalal al-Din al-Suyuti, an encyclopedic scholar."
+  },
+  "dalil": {
+   "ar": "علوم القرآن",
+   "en": "Quranic sciences"
+  }
  },
  {
   "id": "aalam-066",
@@ -43509,7 +43909,15 @@
     "en": "Qutuz"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نور الدين محمود زنكي، قائد مسلم عظيم.",
+   "en": "Nur al-Din Mahmud Zangi, a great Muslim commander."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-067",
@@ -43537,7 +43945,15 @@
     "en": "al-Nasir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ركن الدين بيبرس، من أعظم سلاطين المماليك.",
+   "en": "Rukn al-Din Baybars, one of the greatest Mamluk sultans."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-068",
@@ -43565,7 +43981,15 @@
     "en": "al-Nasir Muhammad"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المنصور قلاوون، سلطان مملوكي.",
+   "en": "Al-Mansur Qalawun, a Mamluk sultan."
+  },
+  "dalil": {
+   "ar": "التاريخ",
+   "en": "History"
+  }
  },
  {
   "id": "aalam-069",
@@ -43593,7 +44017,15 @@
     "en": "Abd al-Rahman al-Nasir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يوسف بن تاشفين، قائد المرابطين.",
+   "en": "Yusuf ibn Tashfin, leader of the Almoravids."
+  },
+  "dalil": {
+   "ar": "التاريخ الإسلامي",
+   "en": "Islamic history"
+  }
  },
  {
   "id": "aalam-070",
@@ -43621,7 +44053,15 @@
     "en": "Abd al-Rahman"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد المؤمن بن علي الكومي، خليفة الموحدين.",
+   "en": "Abd al-Mu'min ibn Ali al-Kumi, caliph of the Almohads."
+  },
+  "dalil": {
+   "ar": "التاريخ",
+   "en": "History"
+  }
  },
  {
   "id": "aalam-071",
@@ -43649,7 +44089,15 @@
     "en": "Hisham"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الرحمن الناصر، أعظم خلفاء الأندلس.",
+   "en": "Abd al-Rahman al-Nasir, the greatest of the caliphs of al-Andalus."
+  },
+  "dalil": {
+   "ar": "التاريخ الأندلسي",
+   "en": "The history of al-Andalus"
+  }
  },
  {
   "id": "aalam-072",
@@ -43677,7 +44125,15 @@
     "en": "al-Shatibi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "علي بن أحمد بن حزم، عالم ظاهري.",
+   "en": "Ali ibn Ahmad ibn Hazm, a scholar of the Zahiri (literalist) school."
+  },
+  "dalil": {
+   "ar": "الفقه والعقيدة",
+   "en": "Jurisprudence and creed"
+  }
  },
  {
   "id": "aalam-073",
@@ -43705,7 +44161,15 @@
     "en": "al-Razi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إبراهيم بن موسى الشاطبي، أصولي كبير.",
+   "en": "Ibrahim ibn Musa al-Shatibi, a great scholar of legal theory (usul al-fiqh)."
+  },
+  "dalil": {
+   "ar": "أصول الفقه",
+   "en": "Principles of jurisprudence (usul al-fiqh)"
+  }
  },
  {
   "id": "aalam-074",
@@ -43733,7 +44197,15 @@
     "en": "al-Zahrawi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "علاء الدين بن النفيس، طبيب عظيم.",
+   "en": "Ala' al-Din ibn al-Nafis, a great physician."
+  },
+  "dalil": {
+   "ar": "الطب الإسلامي",
+   "en": "Islamic medicine"
+  }
  },
  {
   "id": "aalam-075",
@@ -43761,7 +44233,15 @@
     "en": "Ibn al-Nafis"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو القاسم الزهراوي، أعظم جراحي العصور الوسطى.",
+   "en": "Abu al-Qasim al-Zahrawi (Abulcasis), the greatest surgeon of the medieval era."
+  },
+  "dalil": {
+   "ar": "الطب",
+   "en": "Medicine"
+  }
  },
  {
   "id": "aalam-076",
@@ -43789,7 +44269,15 @@
     "en": "al-Razi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الملك بن عبد الله الجويني، إمام الحرمين.",
+   "en": "Abd al-Malik ibn Abdullah al-Juwayni, 'Imam al-Haramayn' (Imam of the Two Holy Sanctuaries)."
+  },
+  "dalil": {
+   "ar": "أصول الفقه",
+   "en": "Principles of jurisprudence (usul al-fiqh)"
+  }
  },
  {
   "id": "aalam-077",
@@ -43817,7 +44305,15 @@
     "en": "Ibn Kathir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن عمر الرازي، مفسر ومتكلم.",
+   "en": "Muhammad ibn Umar al-Razi, a Quranic exegete and theologian (mutakallim)."
+  },
+  "dalil": {
+   "ar": "التفسير",
+   "en": "Quranic exegesis (tafsir)"
+  }
  },
  {
   "id": "aalam-078",
@@ -43845,7 +44341,15 @@
     "en": "A Hanbali"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن الطيب الباقلاني، متكلم أشعري.",
+   "en": "Muhammad ibn al-Tayyib al-Baqillani, an Ash'ari theologian."
+  },
+  "dalil": {
+   "ar": "العقيدة",
+   "en": "Creed"
+  }
  },
  {
   "id": "aalam-079",
@@ -43873,7 +44377,15 @@
     "en": "Author of Bada'i al-Sana'i"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "موفق الدين بن قدامة، فقيه حنبلي.",
+   "en": "Muwaffaq al-Din ibn Qudamah, a Hanbali jurist."
+  },
+  "dalil": {
+   "ar": "الفقه الحنبلي",
+   "en": "Hanbali jurisprudence"
+  }
  },
  {
   "id": "aalam-080",
@@ -43901,7 +44413,15 @@
     "en": "Author of Bada'i"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يحيى بن شرف النووي، من كبار الشافعية.",
+   "en": "Yahya ibn Sharaf al-Nawawi, one of the great scholars of the Shafi'i school."
+  },
+  "dalil": {
+   "ar": "الفقه الشافعي",
+   "en": "Shafi'i jurisprudence"
+  }
  },
  {
   "id": "aalam-081",
@@ -43929,7 +44449,15 @@
     "en": "Author of Fath al-Qadir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "علاء الدين الكاساني، فقيه حنفي.",
+   "en": "Ala' al-Din al-Kasani, a Hanafi jurist."
+  },
+  "dalil": {
+   "ar": "الفقه الحنفي",
+   "en": "Hanafi jurisprudence"
+  }
  },
  {
   "id": "aalam-082",
@@ -43957,7 +44485,15 @@
     "en": "Author of Fath"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "برهان الدين المرغيناني، فقيه حنفي.",
+   "en": "Burhan al-Din al-Marghinani, a Hanafi jurist."
+  },
+  "dalil": {
+   "ar": "الفقه الحنفي",
+   "en": "Hanafi jurisprudence"
+  }
  },
  {
   "id": "aalam-083",
@@ -43985,7 +44521,15 @@
     "en": "Author of Fath al-Qadir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن أحمد السرخسي، فقيه حنفي.",
+   "en": "Muhammad ibn Ahmad al-Sarakhsi, a Hanafi jurist."
+  },
+  "dalil": {
+   "ar": "الفقه الحنفي",
+   "en": "Hanafi jurisprudence"
+  }
  },
  {
   "id": "aalam-084",
@@ -44013,7 +44557,15 @@
     "en": "Author of Bada'i"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد أمين بن عابدين، فقيه حنفي متأخر.",
+   "en": "Muhammad Amin ibn Abidin, a later Hanafi jurist."
+  },
+  "dalil": {
+   "ar": "الفقه الحنفي",
+   "en": "Hanafi jurisprudence"
+  }
  },
  {
   "id": "aalam-085",
@@ -44041,7 +44593,15 @@
     "en": "Author of Ma'alim"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ابن حجر العسقلاني، شارح صحيح البخاري.",
+   "en": "Ibn Hajar al-Asqalani, the commentator on Sahih al-Bukhari (in his work Fath al-Bari)."
+  },
+  "dalil": {
+   "ar": "علم الحديث",
+   "en": "The science of hadith"
+  }
  },
  {
   "id": "aalam-086",
@@ -44069,7 +44629,15 @@
     "en": "Author of Lisan al-Mizan"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يوسف بن عبد الرحمن المزي، حافظ رجال.",
+   "en": "Yusuf ibn Abd al-Rahman al-Mizzi, a hafiz specializing in the science of hadith narrators ('ilm al-rijal)."
+  },
+  "dalil": {
+   "ar": "علم الرجال",
+   "en": "The science of hadith narrators ('ilm al-rijal)"
+  }
  },
  {
   "id": "aalam-087",
@@ -44097,7 +44665,15 @@
     "en": "Author of al-Alfiyyah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عثمان بن عبد الرحمن ابن الصلاح، محدث.",
+   "en": "Uthman ibn Abd al-Rahman, Ibn al-Salah, a hadith scholar."
+  },
+  "dalil": {
+   "ar": "علوم الحديث",
+   "en": "Hadith sciences"
+  }
  },
  {
   "id": "aalam-088",
@@ -44125,7 +44701,15 @@
     "en": "Author of al-Muqaddimah"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عبد الرحيم بن الحسين العراقي، محدث.",
+   "en": "Abd al-Rahim ibn al-Husayn al-Iraqi, a hadith scholar."
+  },
+  "dalil": {
+   "ar": "علوم الحديث",
+   "en": "Hadith sciences"
+  }
  },
  {
   "id": "aalam-089",
@@ -44153,7 +44737,15 @@
     "en": "Ibn Fahd"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن عبد الرحمن السخاوي، مؤرخ ومحدث.",
+   "en": "Muhammad ibn Abd al-Rahman al-Sakhawi, a historian and hadith scholar."
+  },
+  "dalil": {
+   "ar": "التاريخ والحديث",
+   "en": "History and hadith"
+  }
  },
  {
   "id": "aalam-090",
@@ -44181,7 +44773,15 @@
     "en": "Author of al-Muntazam"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عز الدين بن الأثير، مؤرخ كبير.",
+   "en": "Izz al-Din ibn al-Athir, a great historian."
+  },
+  "dalil": {
+   "ar": "التاريخ",
+   "en": "History"
+  }
  },
  {
   "id": "aalam-091",
@@ -44209,7 +44809,15 @@
     "en": "Author of al-Shadharat"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أحمد بن محمد بن خلكان، مؤرخ تراجم.",
+   "en": "Ahmad ibn Muhammad, Ibn Khallikan, a biographer-historian."
+  },
+  "dalil": {
+   "ar": "التراجم",
+   "en": "Biographical literature"
+  }
  },
  {
   "id": "aalam-092",
@@ -44237,7 +44845,15 @@
     "en": "Neither of the above"
    }
   ],
-  "ans": 2
+  "ans": 2,
+  "shrh": {
+   "ar": "ياقوت الحموي، جغرافي ومؤرخ.",
+   "en": "Yaqut al-Hamawi, a geographer and historian."
+  },
+  "dalil": {
+   "ar": "الجغرافيا",
+   "en": "Geography"
+  }
  },
  {
   "id": "aalam-093",
@@ -44265,7 +44881,15 @@
     "en": "al-Mas'udi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد الإدريسي، أعظم جغرافيي العصور الوسطى.",
+   "en": "Muhammad al-Idrisi, the greatest geographer of the medieval era."
+  },
+  "dalil": {
+   "ar": "الجغرافيا",
+   "en": "Geography"
+  }
  },
  {
   "id": "aalam-094",
@@ -44293,7 +44917,15 @@
     "en": "al-Mas'udi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن عبد الله بن بطوطة، أشهر رحالة مسلم.",
+   "en": "Muhammad ibn Abdullah, Ibn Battuta, the most famous Muslim traveler."
+  },
+  "dalil": {
+   "ar": "الرحلات",
+   "en": "Travel literature"
+  }
  },
  {
   "id": "aalam-095",
@@ -44321,7 +44953,15 @@
     "en": "Ibn Khaldun"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "علي بن الحسين المسعودي، مؤرخ وجغرافي.",
+   "en": "Ali ibn al-Husayn al-Mas'udi, a historian and geographer."
+  },
+  "dalil": {
+   "ar": "التاريخ",
+   "en": "History"
+  }
  },
  {
   "id": "aalam-096",
@@ -44349,7 +44989,15 @@
     "en": "al-Khwarizmi"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أبو الريحان البيروني، عالم فلك ورياضيات.",
+   "en": "Abu al-Rayhan al-Biruni, a scholar of astronomy and mathematics."
+  },
+  "dalil": {
+   "ar": "العلوم",
+   "en": "The sciences"
+  }
  },
  {
   "id": "aalam-097",
@@ -44377,7 +45025,15 @@
     "en": "Jabir ibn Hayyan"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "محمد بن موسى الخوارزمي، عالم رياضيات.",
+   "en": "Muhammad ibn Musa al-Khwarizmi, a mathematician."
+  },
+  "dalil": {
+   "ar": "الرياضيات",
+   "en": "Mathematics"
+  }
  },
  {
   "id": "aalam-098",
@@ -44405,7 +45061,15 @@
     "en": "Jabir"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الحسن بن الهيثم، عالم بصريات وفيزياء.",
+   "en": "Al-Hasan ibn al-Haytham (Alhazen), a scholar of optics and physics."
+  },
+  "dalil": {
+   "ar": "الفيزياء",
+   "en": "Physics"
+  }
  },
  {
   "id": "aalam-099",
@@ -44433,7 +45097,15 @@
     "en": "al-Biruni"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "جابر بن حيان، من أعظم الكيميائيين.",
+   "en": "Jabir ibn Hayyan, one of the greatest chemists."
+  },
+  "dalil": {
+   "ar": "الكيمياء",
+   "en": "Chemistry"
+  }
  },
  {
   "id": "aalam-100",
@@ -44461,7 +45133,15 @@
     "en": "Ibn Rushd"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يعقوب بن إسحاق الكندي، أول فيلسوف عربي.",
+   "en": "Ya'qub ibn Ishaq al-Kindi, the first Arab philosopher."
+  },
+  "dalil": {
+   "ar": "الفلسفة",
+   "en": "Philosophy"
+  }
  },
  {
   "id": "usra-001",
@@ -44489,7 +45169,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الزواج سنة النبي ﷺ ومستحب لمن قدر عليه.",
+   "en": "Marriage is a Sunnah (practice) of the Prophet ﷺ and is recommended for whoever is able to undertake it."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "usra-002",
@@ -44517,7 +45205,15 @@
     "en": "Unlimited"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يجوز للرجل الزواج بأربع زوجات بشرط العدل.",
+   "en": "A man is permitted to marry up to four wives on condition that he treats them justly."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa (The Women)"
+  }
  },
  {
   "id": "usra-003",
@@ -44545,7 +45241,15 @@
     "en": "Not obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المهر حق واجب للمرأة في عقد الزواج.",
+   "en": "The mahr (dowry) is an obligatory right of the woman in the marriage contract."
+  },
+  "dalil": {
+   "ar": "القرآن الكريم",
+   "en": "The Noble Quran"
+  }
  },
  {
   "id": "usra-004",
@@ -44573,7 +45277,15 @@
     "en": "Always recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الطلاق أبغض الحلال إلى الله، ويباح عند الضرورة.",
+   "en": "Divorce is the most detestable of permissible acts to Allah, and is only allowed when necessary."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "usra-005",
@@ -44601,7 +45313,15 @@
     "en": "The paternal uncle"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الحضانة للأم في السنوات الأولى للطفل.",
+   "en": "Custody (hadanah) of a child in its early years belongs to the mother."
+  },
+  "dalil": {
+   "ar": "الفقه الإسلامي",
+   "en": "Islamic jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-006",
@@ -44629,7 +45349,15 @@
     "en": "Wealth alone"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يجب العدل بين الزوجات والقدرة على الإنفاق.",
+   "en": "Justice between wives and the ability to provide financial support are required for polygamous marriage."
+  },
+  "dalil": {
+   "ar": "سورة النساء والفقه",
+   "en": "Surah al-Nisa and jurisprudence"
+  }
  },
  {
   "id": "usra-007",
@@ -44657,7 +45385,15 @@
     "en": "No waiting period"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عدة المطلقة غير الحامل ثلاثة قروء.",
+   "en": "The waiting period ('iddah) of a divorced woman who is not pregnant is three menstrual cycles (quru')."
+  },
+  "dalil": {
+   "ar": "سورة البقرة",
+   "en": "Surah al-Baqarah (The Cow)"
+  }
  },
  {
   "id": "usra-008",
@@ -44685,7 +45421,15 @@
     "en": "No waiting period"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عدة الوفاة أربعة أشهر وعشراً.",
+   "en": "The waiting period for a widow is four months and ten days."
+  },
+  "dalil": {
+   "ar": "سورة البقرة",
+   "en": "Surah al-Baqarah (The Cow)"
+  }
  },
  {
   "id": "usra-009",
@@ -44713,7 +45457,15 @@
     "en": "Not obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نفقة الزوجة واجبة على زوجها بالمعروف.",
+   "en": "A wife's maintenance (nafaqah) is obligatory upon her husband, in accordance with what is reasonable."
+  },
+  "dalil": {
+   "ar": "القرآن والفقه",
+   "en": "The Quran and jurisprudence"
+  }
  },
  {
   "id": "usra-010",
@@ -44741,7 +45493,15 @@
     "en": "Silence"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للزوجة حقوق مالية ومعنوية على زوجها.",
+   "en": "A wife has both financial and non-financial rights over her husband."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "usra-011",
@@ -44769,7 +45529,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الخلع فراق بمقابل تدفعه الزوجة.",
+   "en": "Khul' is a separation in which the wife pays compensation to end the marriage."
+  },
+  "dalil": {
+   "ar": "الفقه الإسلامي",
+   "en": "Islamic jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-012",
@@ -44797,7 +45565,15 @@
     "en": "The revocable type is final"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الطلاق الرجعي يبقى فيه حق الرجعة خلال العدة.",
+   "en": "In a revocable divorce (talaq raj'i), the husband retains the right to take his wife back during the waiting period ('iddah)."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-013",
@@ -44825,7 +45601,15 @@
     "en": "It depends solely on the number of feedings"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الرضاعة من الموانع المؤبدة للزواج.",
+   "en": "Breastfeeding (rada'ah) is one of the permanent impediments to marriage."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "usra-014",
@@ -44853,7 +45637,15 @@
     "en": "Ten"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الراجح أن التحريم بخمس رضعات مشبعات.",
+   "en": "The preponderant view is that the prohibition of marriage through breastfeeding applies after five satisfying feedings."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "usra-015",
@@ -44881,7 +45673,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا يجوز للمسلمة الزواج من غير مسلم.",
+   "en": "It is not permissible for a Muslim woman to marry a non-Muslim man."
+  },
+  "dalil": {
+   "ar": "الإجماع والقرآن",
+   "en": "Scholarly consensus (ijma') and the Quran"
+  }
  },
  {
   "id": "usra-016",
@@ -44909,7 +45709,15 @@
     "en": "Knowledge alone"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للولي شروط محددة في الفقه.",
+   "en": "The marriage guardian (wali) must meet specific conditions set out in Islamic jurisprudence."
+  },
+  "dalil": {
+   "ar": "الفقه الإسلامي",
+   "en": "Islamic jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-017",
@@ -44937,7 +45745,15 @@
     "en": "Recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الجمهور على اشتراط الولي في زواج المرأة.",
+   "en": "The majority of scholars hold that a guardian (wali) is a condition for a woman's marriage."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "usra-018",
@@ -44965,7 +45781,15 @@
     "en": "It is not considered at all"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكفاءة معتبرة عند بعض الفقهاء في الدين والنسب.",
+   "en": "Compatibility (kafa'ah) in religion and lineage is considered by some jurists a condition for marriage."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-019",
@@ -44993,7 +45817,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نشوز الزوجة محرم وله أحكام في القرآن.",
+   "en": "A wife's nushuz (disobedience/rebelliousness) is forbidden and its rulings are set out in the Quran."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-020",
@@ -45021,7 +45853,15 @@
     "en": "Providing financial support"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للزوج حقوق على زوجته بالمعروف.",
+   "en": "A husband has rights over his wife, in accordance with what is reasonable."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "usra-041",
@@ -45049,7 +45889,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الخطبة وعد بالزواج وهي مباحة.",
+   "en": "An engagement (khitbah) is a promise of marriage and is permissible."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-042",
@@ -45077,7 +45925,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يجوز النظر إلى المخطوبة قبل العقد.",
+   "en": "It is permissible to look at one's prospective fiancée before the marriage contract."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "usra-043",
@@ -45105,7 +45961,15 @@
     "en": "Service"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الصداق هو المهر الذي يُدفع للزوجة.",
+   "en": "The sadaq is the mahr (dowry) paid to the wife."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-044",
@@ -45133,7 +45997,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "تسمية المهر في العقد مستحبة.",
+   "en": "Stating the amount of the mahr in the marriage contract is recommended."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-045",
@@ -45161,7 +46033,15 @@
     "en": "A dinar"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا حد لأقل المهر عند جمهور الفقهاء.",
+   "en": "According to the majority of jurists, there is no minimum limit for the mahr."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-046",
@@ -45189,7 +46069,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "وليمة العرس سنة مؤكدة.",
+   "en": "The wedding feast (walimah) is a strongly emphasized Sunnah."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "usra-047",
@@ -45217,7 +46105,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إجابة دعوة وليمة العرس واجبة على من دُعي.",
+   "en": "Accepting an invitation to a wedding feast is obligatory upon whoever is invited."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-048",
@@ -45245,7 +46141,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا كراهة في الزواج في شوال.",
+   "en": "There is nothing disliked about marrying during the month of Shawwal."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-049",
@@ -45273,7 +46177,15 @@
     "en": "Recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نكاح التحليل حرام بالإجماع.",
+   "en": "Nikah al-tahlil (a marriage intended merely to make a woman lawful again for her former husband) is forbidden by scholarly consensus."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "usra-050",
@@ -45301,7 +46213,15 @@
     "en": "Foreign women"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المحرمات مؤبداً مذكورة في سورة النساء.",
+   "en": "The women permanently forbidden in marriage are mentioned in Surah al-Nisa."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-051",
@@ -45329,7 +46249,15 @@
     "en": "Recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يحرم الجمع بين الأختين في العصمة.",
+   "en": "It is forbidden to be married to two sisters at the same time."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "usra-052",
@@ -45357,7 +46285,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من المحرمات المؤبدة.",
+   "en": "This is one of the permanently forbidden marriages."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-053",
@@ -45385,7 +46321,15 @@
     "en": "One month"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عدة الحامل تنتهي بوضع الحمل.",
+   "en": "A pregnant woman's waiting period ends when she gives birth."
+  },
+  "dalil": {
+   "ar": "سورة الطلاق",
+   "en": "Surah al-Talaq (Divorce)"
+  }
  },
  {
   "id": "usra-054",
@@ -45413,7 +46357,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الرجعة في الطلاق الرجعي لا تحتاج عقداً جديداً.",
+   "en": "Taking a wife back after a revocable divorce does not require a new marriage contract."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-055",
@@ -45441,7 +46393,15 @@
     "en": "There is no such thing"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "البائن بينونة صغرى يحل بعقد ومهر جديدين.",
+   "en": "A minor irrevocable divorce (ba'in bainunah sughra) requires a new contract and a new mahr for remarriage."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-056",
@@ -45469,7 +46429,15 @@
     "en": "Khula (divorce initiated by the wife)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "بعد الطلقة الثالثة لا تحل إلا بمحلل.",
+   "en": "After the third divorce, the wife is not lawful for her husband again unless she first marries another man who then divorces her."
+  },
+  "dalil": {
+   "ar": "القرآن والفقه",
+   "en": "The Quran and jurisprudence"
+  }
  },
  {
   "id": "usra-057",
@@ -45497,7 +46465,15 @@
     "en": "It is absolutely forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الإيلاء حلف على ترك الوطء وله مدة.",
+   "en": "Ila' is an oath to abstain from intercourse with one's wife, and it has a set time limit."
+  },
+  "dalil": {
+   "ar": "سورة البقرة",
+   "en": "Surah al-Baqarah (The Cow)"
+  }
  },
  {
   "id": "usra-058",
@@ -45525,7 +46501,15 @@
     "en": "Ila'"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الظهار قول الرجل لزوجته أنت علي كظهر أمي.",
+   "en": "Zihar is when a man says to his wife, 'You are to me like my mother's back.'"
+  },
+  "dalil": {
+   "ar": "سورة المجادلة",
+   "en": "Surah al-Mujadilah"
+  }
  },
  {
   "id": "usra-059",
@@ -45553,7 +46537,15 @@
     "en": "A prescribed punishment (hadd)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "كفارة الظهار مرتبة: عتق ثم صيام ثم إطعام.",
+   "en": "The expiation (kaffarah) for zihar follows an order: freeing a slave, then fasting, then feeding the poor."
+  },
+  "dalil": {
+   "ar": "سورة المجادلة",
+   "en": "Surah al-Mujadilah"
+  }
  },
  {
   "id": "usra-060",
@@ -45581,7 +46573,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اللعان شهادة خاصة بين الزوجين.",
+   "en": "Li'an is a special form of mutual oath-taking between spouses in a case of accusation of adultery."
+  },
+  "dalil": {
+   "ar": "سورة النور",
+   "en": "Surah al-Nur"
+  }
  },
  {
   "id": "usra-061",
@@ -45609,7 +46609,15 @@
     "en": "Khula"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اللعان يوجب التفريق المؤبد بين الزوجين.",
+   "en": "Li'an requires the permanent separation of the spouses."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-062",
@@ -45637,7 +46645,15 @@
     "en": "It is disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الرضاع المحرم ما كان في الحولين.",
+   "en": "Breastfeeding that creates a marriage prohibition is that which occurs within the first two years of the child's life."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-063",
@@ -45665,7 +46681,15 @@
     "en": "Ten feedings"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الراجح خمس رضعات مشبعات في الحولين.",
+   "en": "The preponderant view is five satisfying feedings within the first two years."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "usra-064",
@@ -45693,7 +46717,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا يجوز للمسلمة الزواج من غير مسلم.",
+   "en": "It is not permissible for a Muslim woman to marry a non-Muslim man."
+  },
+  "dalil": {
+   "ar": "الإجماع",
+   "en": "Scholarly consensus (ijma')"
+  }
  },
  {
   "id": "usra-065",
@@ -45721,7 +46753,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يجوز للمسلم الزواج من كتابية عند الجمهور.",
+   "en": "According to the majority of scholars, a Muslim man is permitted to marry a woman from the People of the Book (a Christian or Jewish woman)."
+  },
+  "dalil": {
+   "ar": "سورة المائدة",
+   "en": "Surah al-Ma'idah"
+  }
  },
  {
   "id": "usra-066",
@@ -45749,7 +46789,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الجمهور على اشتراط الولي.",
+   "en": "The majority of scholars hold that a guardian (wali) is a condition for marriage."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-067",
@@ -45777,7 +46825,15 @@
     "en": "Any man"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ترتيب الأولياء محدد في الفقه.",
+   "en": "The order of priority among marriage guardians is set out in Islamic jurisprudence."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-068",
@@ -45805,7 +46861,15 @@
     "en": "It is recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الشهود شرط في صحة النكاح عند الجمهور.",
+   "en": "According to the majority of scholars, witnesses are a condition for the validity of the marriage contract."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-069",
@@ -45833,7 +46897,15 @@
     "en": "Four"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يشترط شاهدان في عقد النكاح.",
+   "en": "Two witnesses are required for a marriage contract."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-070",
@@ -45861,7 +46933,15 @@
     "en": "Recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نكاح الشغار منهي عنه.",
+   "en": "Shighar marriage is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-071",
@@ -45889,7 +46969,15 @@
     "en": "None of the above"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الشغار أن يزوج الرجل ابنته على أن يزوجه الآخر ابنته بلا مهر.",
+   "en": "Shighar is when a man marries off his daughter on condition that the other man marries off his daughter to him in return, without a dowry for either."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-072",
@@ -45917,7 +47005,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نكاح المتعة حرام إلى يوم القيامة.",
+   "en": "Mut'ah (temporary) marriage is forbidden until the Day of Judgment."
+  },
+  "dalil": {
+   "ar": "الإجماع بعد النسخ",
+   "en": "Scholarly consensus, following its abrogation"
+  }
  },
  {
   "id": "usra-073",
@@ -45945,7 +47041,15 @@
     "en": "Both are based on ownership"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "هناك فرق فقهي بينهما.",
+   "en": "There is a jurisprudential distinction between the two types."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-074",
@@ -45973,7 +47077,15 @@
     "en": "Absolutely disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اختلف الفقهاء في حكم العزل.",
+   "en": "Jurists differed over the ruling on 'azl (coitus interruptus)."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "usra-075",
@@ -46001,7 +47113,15 @@
     "en": "Always recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "تحديد النسل له ضوابط شرعية.",
+   "en": "Family planning (birth control) is subject to specific guidelines in Islamic law."
+  },
+  "dalil": {
+   "ar": "الفقه المعاصر",
+   "en": "Contemporary jurisprudence"
+  }
  },
  {
   "id": "usra-076",
@@ -46029,7 +47149,15 @@
     "en": "Only education"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للأطفال حقوق متعددة في الشريعة.",
+   "en": "Children have numerous rights in Islamic law."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-077",
@@ -46057,7 +47185,15 @@
     "en": "Five years"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "سن انتهاء الحضانة مختلف فيه بين المذاهب.",
+   "en": "The age at which custody (hadanah) ends is a matter of disagreement among the schools of jurisprudence."
+  },
+  "dalil": {
+   "ar": "الفقه المقارن",
+   "en": "Comparative jurisprudence"
+  }
  },
  {
   "id": "usra-078",
@@ -46085,7 +47221,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "سفر الحاضنة بالمحضون له شروط.",
+   "en": "A custodial mother traveling with the child in her custody is subject to certain conditions."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-079",
@@ -46113,7 +47257,15 @@
     "en": "Education only"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نفقة الأولاد واجبة على أبيهم.",
+   "en": "The maintenance (nafaqah) of children is obligatory upon their father."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-080",
@@ -46141,7 +47293,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عقوق الوالدين من أكبر الكبائر.",
+   "en": "Undutifulness to one's parents ('uquq al-walidayn) is one of the greatest major sins."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-081",
@@ -46169,7 +47329,15 @@
     "en": "Being undutiful to them"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "بر الوالدين من أعظم القربات.",
+   "en": "Dutifulness to one's parents (birr al-walidayn) is one of the greatest acts of devotion to Allah."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "usra-082",
@@ -46197,7 +47365,15 @@
     "en": "It is permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا طاعة لمخلوق في معصية الخالق.",
+   "en": "There is no obedience to any created being in disobedience to the Creator."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-083",
@@ -46225,7 +47401,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "صلة الرحم واجبة وقطيعتها حرام.",
+   "en": "Maintaining ties of kinship (silat al-rahim) is obligatory, and severing them is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-084",
@@ -46253,7 +47437,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "قطيعة الرحم من الكبائر.",
+   "en": "Severing ties of kinship is one of the major sins."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-085",
@@ -46281,7 +47473,15 @@
     "en": "For females only"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المواريث مفصلة في سورة النساء.",
+   "en": "The rules of inheritance are detailed in Surah al-Nisa."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-086",
@@ -46309,7 +47509,15 @@
     "en": "Children only"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أصحاب الفروض محددون في علم الفرائض.",
+   "en": "The fixed-share heirs (ashab al-furud) are specified in the science of inheritance (fara'id)."
+  },
+  "dalil": {
+   "ar": "علم الفرائض",
+   "en": "The science of inheritance shares (fara'id)"
+  }
  },
  {
   "id": "usra-087",
@@ -46337,7 +47545,15 @@
     "en": "No one"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "العصبة يرثون ما بقي بعد أصحاب الفروض.",
+   "en": "Residuary heirs ('asabah) inherit whatever remains after the fixed-share heirs have taken their portions."
+  },
+  "dalil": {
+   "ar": "علم الفرائض",
+   "en": "The science of inheritance shares (fara'id)"
+  }
  },
  {
   "id": "usra-088",
@@ -46365,7 +47581,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا وصية لوارث إلا أن يجيزها الورثة.",
+   "en": "A bequest to an heir is not valid unless the other heirs approve it."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-089",
@@ -46393,7 +47617,15 @@
     "en": "No limit"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الوصية لا تتجاوز الثلث إلا بإجازة الورثة.",
+   "en": "A bequest may not exceed one-third of the estate unless the heirs approve it."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-090",
@@ -46421,7 +47653,15 @@
     "en": "Only the non-Muslim inherits"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لا يرث المسلم الكافر ولا الكافر المسلم.",
+   "en": "A Muslim does not inherit from a non-Muslim, nor does a non-Muslim inherit from a Muslim."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-091",
@@ -46449,7 +47689,15 @@
     "en": "Discretionary punishment (ta'zir)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الدية عوض عن النفس أو ما دونها.",
+   "en": "Diyah (blood money) is compensation for a loss of life or a lesser injury."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-092",
@@ -46477,7 +47725,15 @@
     "en": "Discretionary punishment (ta'zir)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "القصاص عقوبة مماثلة للجناية.",
+   "en": "Qisas (retaliation) is a punishment equivalent to the offense committed."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "usra-093",
@@ -46505,7 +47761,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يجوز التنازل عن القصاص إلى الدية أو العفو.",
+   "en": "It is permissible to waive retaliation (qisas) in favor of blood money (diyah) or outright pardon."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-094",
@@ -46533,7 +47797,15 @@
     "en": "The victim"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "العاقلة تتحمل دية الخطأ.",
+   "en": "The 'aqilah (the offender's male relatives) bear the blood money for accidental killing."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-095",
@@ -46561,7 +47833,15 @@
     "en": "A prescribed punishment (hadd)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "قتل الخطأ يوجب الدية والكفارة.",
+   "en": "Accidental killing requires both blood money (diyah) and expiation (kaffarah)."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-096",
@@ -46589,7 +47869,15 @@
     "en": "A prescribed punishment (hadd)"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "كفارة قتل الخطأ عتق أو صيام.",
+   "en": "The expiation for accidental killing is freeing a slave or, if unable, fasting."
+  },
+  "dalil": {
+   "ar": "سورة النساء",
+   "en": "Surah al-Nisa"
+  }
  },
  {
   "id": "usra-097",
@@ -46617,7 +47905,15 @@
     "en": "Recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الإجهاض بعد نفخ الروح محرم.",
+   "en": "Abortion after the soul has been breathed into the fetus is forbidden."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "usra-098",
@@ -46645,7 +47941,15 @@
     "en": "After one month"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الراجح نفخ الروح بعد أربعة أشهر.",
+   "en": "The preponderant view is that the soul is breathed into the fetus after four months."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "usra-099",
@@ -46673,7 +47977,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "التبني الذي يغير النسب لا يجوز.",
+   "en": "Adoption that changes a child's lineage is not permissible."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "usra-100",
@@ -46701,7 +48013,15 @@
     "en": "None of the above"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "كفالة اليتيم مستحبة دون إلحاق النسب.",
+   "en": "Sponsoring an orphan (kafalah) is recommended, without attributing the orphan's lineage to the sponsor."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-001",
@@ -46729,7 +48049,15 @@
     "en": "There is no specific etiquette"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُسن تقديم اليمنى عند دخول المسجد.",
+   "en": "It is recommended (Sunnah) to enter the mosque with the right foot first."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "adab-002",
@@ -46757,7 +48085,15 @@
     "en": "Always eating while standing"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من السنة التسمية والأكل باليد اليمنى.",
+   "en": "It is part of the Sunnah to say 'Bismillah' and eat with the right hand."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "adab-003",
@@ -46785,7 +48121,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إفشاء السلام من سنن الإسلام.",
+   "en": "Spreading the greeting of peace (salam) widely is one of the practices of Islam."
+  },
+  "dalil": {
+   "ar": "الحديث الشريف",
+   "en": "The noble hadith"
+  }
  },
  {
   "id": "adab-004",
@@ -46813,7 +48157,15 @@
     "en": "Nothing in particular"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُسن للعاطس أن يحمد الله ويُشمّت.",
+   "en": "It is recommended for the one who sneezes to praise Allah, and for others to respond with a blessing (tashmit)."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-005",
@@ -46841,7 +48193,15 @@
     "en": "Always staying up late"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب النوم الاضطجاع على اليمين والذكر.",
+   "en": "Among the etiquettes of sleep are lying on one's right side and remembering Allah (dhikr) before sleeping."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "adab-006",
@@ -46869,7 +48229,15 @@
     "en": "Absolutely permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُكره الحديث في أمور الدنيا في المسجد.",
+   "en": "Discussing worldly matters inside the mosque is disliked."
+  },
+  "dalil": {
+   "ar": "الآداب الشرعية",
+   "en": "Islamic etiquette"
+  }
  },
  {
   "id": "adab-007",
@@ -46897,7 +48265,15 @@
     "en": "Visiting only at night"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب عيادة المريض الدعاء له.",
+   "en": "Among the etiquettes of visiting the sick is supplicating for them."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-008",
@@ -46925,7 +48301,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الغيبة من الكبائر.",
+   "en": "Backbiting (ghibah) is one of the major sins."
+  },
+  "dalil": {
+   "ar": "القرآن والسنة",
+   "en": "The Quran and the Sunnah"
+  }
  },
  {
   "id": "adab-009",
@@ -46953,7 +48337,15 @@
     "en": "Not returning greetings"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للطريق آداب ذكرها النبي ﷺ.",
+   "en": "The Prophet ﷺ mentioned specific etiquettes for behavior in the street."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-010",
@@ -46981,7 +48373,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكذب حرام حتى في المزاح.",
+   "en": "Lying is forbidden, even in jest."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "adab-011",
@@ -47009,7 +48409,15 @@
     "en": "Looking inside first"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "آداب الاستئذان مفصلة في القرآن والسنة.",
+   "en": "The etiquettes of seeking permission to enter are detailed in the Quran and the Sunnah."
+  },
+  "dalil": {
+   "ar": "سورة النور والسنة",
+   "en": "Surah al-Nur and the Sunnah"
+  }
  },
  {
   "id": "adab-012",
@@ -47037,7 +48445,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "غض البصر واجب.",
+   "en": "Lowering the gaze is obligatory."
+  },
+  "dalil": {
+   "ar": "سورة النور",
+   "en": "Surah al-Nur"
+  }
  },
  {
   "id": "adab-013",
@@ -47065,7 +48481,15 @@
     "en": "Raising one's voice"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للمجالس آداب نبوية.",
+   "en": "Gatherings (majalis) have etiquettes established by the Prophet."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-014",
@@ -47093,7 +48517,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إماطة الأذى عن الطريق صدقة وشعبة من الإيمان.",
+   "en": "Removing harm from the road is an act of charity and a branch of faith."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-015",
@@ -47121,7 +48553,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الإسراف منهي عنه في القرآن.",
+   "en": "Extravagance (israf) is forbidden in the Quran."
+  },
+  "dalil": {
+   "ar": "سورة الأعراف",
+   "en": "Surah al-A'raf"
+  }
  },
  {
   "id": "adab-016",
@@ -47149,7 +48589,15 @@
     "en": "Not making any remembrance"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لقضاء الحاجة آداب مفصلة في السنة.",
+   "en": "Relieving oneself has detailed etiquettes set out in the Sunnah."
+  },
+  "dalil": {
+   "ar": "السنة النبوية",
+   "en": "The Prophetic biography (Seerah) and Sunnah"
+  }
  },
  {
   "id": "adab-017",
@@ -47177,7 +48625,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "تصوير ذوات الأرواح منهي عنه في الأحاديث.",
+   "en": "Depicting living beings (with a soul) is forbidden according to the hadiths."
+  },
+  "dalil": {
+   "ar": "الحديث والفقه",
+   "en": "Hadith and jurisprudence"
+  }
  },
  {
   "id": "adab-018",
@@ -47205,7 +48661,15 @@
     "en": "There is no etiquette for it"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "التثاؤب من الشيطان ويُسن كظمه.",
+   "en": "Yawning is from Satan, and it is recommended to suppress it."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-019",
@@ -47233,7 +48697,15 @@
     "en": "It is always recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُحتاط في السلام على الأجنبيات.",
+   "en": "Caution should be exercised regarding greeting women who are not one's close relatives (non-mahram)."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-020",
@@ -47261,7 +48733,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "تبسمك في وجه أخيك صدقة.",
+   "en": "Your smiling in the face of your brother is an act of charity."
+  },
+  "dalil": {
+   "ar": "الحديث الشريف",
+   "en": "The noble hadith"
+  }
  },
  {
   "id": "adab-041",
@@ -47289,7 +48769,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "رد السلام واجب كفائي أو عيني حسب الحال.",
+   "en": "Returning a greeting is a communal or individual obligation depending on the circumstances."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "adab-042",
@@ -47317,7 +48805,15 @@
     "en": "'Hi'"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أكمل صيغ السلام ذكرها النبي ﷺ.",
+   "en": "The Prophet ﷺ mentioned the most complete forms of the greeting of peace."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-043",
@@ -47345,7 +48841,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المصافحة عند اللقاء مستحبة.",
+   "en": "Shaking hands upon meeting is recommended."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-044",
@@ -47373,7 +48877,15 @@
     "en": "Always disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المعانقة جائزة في بعض الأحوال.",
+   "en": "Embracing is permissible in certain circumstances."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-045",
@@ -47401,7 +48913,15 @@
     "en": "Backbiting"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب الكلام خفض الصوت.",
+   "en": "Among the etiquettes of speech is lowering one's voice."
+  },
+  "dalil": {
+   "ar": "سورة لقمان",
+   "en": "Surah Luqman"
+  }
  },
  {
   "id": "adab-046",
@@ -47429,7 +48949,15 @@
     "en": "Permissible in every situation"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكذب حرام إلا في ثلاث حالات محددة.",
+   "en": "Lying is forbidden except in three specific situations."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-047",
@@ -47457,7 +48985,15 @@
     "en": "In jest"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "رخص في الكذب في ثلاث: الحرب والإصلاح وحديث الزوجة.",
+   "en": "An exception to lying was permitted in three cases: war, reconciling between people, and a husband's speech with his wife."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-048",
@@ -47485,7 +49021,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الغيبة ذكرك أخاك بما يكره.",
+   "en": "Backbiting (ghibah) is mentioning your brother in a way he would dislike."
+  },
+  "dalil": {
+   "ar": "القرآن والحديث",
+   "en": "The Quran and hadith"
+  }
  },
  {
   "id": "adab-049",
@@ -47513,7 +49057,15 @@
     "en": "Jesting"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "استثنى العلماء مواضع من الغيبة.",
+   "en": "Scholars exempted certain cases from the ruling on backbiting."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-050",
@@ -47541,7 +49093,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "النميمة من الكبائر.",
+   "en": "Tale-bearing (namimah) is one of the major sins."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-051",
@@ -47569,7 +49129,15 @@
     "en": "Raising one's voice"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للمجالس آداب في السنة.",
+   "en": "Gatherings have etiquettes set out in the Sunnah."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-052",
@@ -47597,7 +49165,15 @@
     "en": "Absolutely disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "القيام للقادم جائز إذا كان للإكرام لا للتعظيم.",
+   "en": "Standing up for someone arriving is permissible if done to honor them, not to exalt them excessively."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-053",
@@ -47625,7 +49201,15 @@
     "en": "Always visiting at night"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب الزيارة الاستئذان.",
+   "en": "Among the etiquettes of visiting is seeking permission before entering."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-054",
@@ -47653,7 +49237,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الاستئذان قبل دخول البيوت واجب.",
+   "en": "Seeking permission before entering homes is obligatory."
+  },
+  "dalil": {
+   "ar": "سورة النور",
+   "en": "Surah al-Nur"
+  }
  },
  {
   "id": "adab-055",
@@ -47681,7 +49273,15 @@
     "en": "No limit"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُستأذن ثلاث مرات فإن أُذن وإلا رجع.",
+   "en": "One should seek permission three times; if granted, one may enter, and if not, one should leave."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-056",
@@ -47709,7 +49309,15 @@
     "en": "Always drinking while standing"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "آداب الطعام مفصلة في السنة.",
+   "en": "The etiquettes of eating are detailed in the Sunnah."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-057",
@@ -47737,7 +49345,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الأكل بالشمال مكروه.",
+   "en": "Eating with the left hand is disliked."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-058",
@@ -47765,7 +49381,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اختلف في كراهة الشرب قائماً.",
+   "en": "Scholars differed over whether drinking while standing is disliked."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-059",
@@ -47793,7 +49417,15 @@
     "en": "Staying up late"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للنوم آداب نبوية.",
+   "en": "Sleep has etiquettes established by the Prophet."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-060",
@@ -47821,7 +49453,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "النوم على البطن مكروه.",
+   "en": "Sleeping on one's stomach is disliked."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-061",
@@ -47849,7 +49489,15 @@
     "en": "Not concealing oneself"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "لقضاء الحاجة آداب كثيرة.",
+   "en": "Relieving oneself has many etiquettes."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-062",
@@ -47877,7 +49525,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُكره الكلام أثناء قضاء الحاجة.",
+   "en": "Speaking while relieving oneself is disliked."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-063",
@@ -47905,7 +49561,15 @@
     "en": "Entering with the Quran"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُقدم اليسرى عند دخول الخلاء.",
+   "en": "One should enter the restroom with the left foot first."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-064",
@@ -47933,7 +49597,15 @@
     "en": "There is no etiquette"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُقدم اليمنى عند الخروج ويُقال الدعاء.",
+   "en": "One should exit the restroom with the right foot first, and recite the supplication for leaving it."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-065",
@@ -47961,7 +49633,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُكره دخول الخلاء بما فيه ذكر الله.",
+   "en": "It is disliked to enter the restroom carrying anything bearing the remembrance of Allah."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-066",
@@ -47989,7 +49669,15 @@
     "en": "Always sleeping there"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للمسجد آداب خاصة.",
+   "en": "The mosque has its own special etiquettes."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-067",
@@ -48017,7 +49705,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نُهي عن البيع والشراء في المسجد.",
+   "en": "Buying and selling inside the mosque is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-068",
@@ -48045,7 +49741,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نُهي عن نشدان الضالة في المسجد.",
+   "en": "Announcing a lost item in the mosque is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-069",
@@ -48073,7 +49777,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "كل خطوة إلى المسجد لها أجر.",
+   "en": "Every step taken towards the mosque carries a reward."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-070",
@@ -48101,7 +49813,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُكره تخطي الرقاب يوم الجمعة.",
+   "en": "Stepping over people's necks (to reach the front rows) on Friday is disliked."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-071",
@@ -48129,7 +49849,15 @@
     "en": "Talking during the sermon"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ليوم الجمعة آداب كثيرة.",
+   "en": "Friday has many etiquettes."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-072",
@@ -48157,7 +49885,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكلام أثناء الخطبة يُلغى أجر الجمعة.",
+   "en": "Talking during the Friday sermon nullifies the reward of that Friday prayer."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-073",
@@ -48185,7 +49921,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "التبكير إلى الجمعة له أجر عظيم.",
+   "en": "Going early to the Friday prayer carries a great reward."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-074",
@@ -48213,7 +49957,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "غسل الجمعة سنة مؤكدة عند الجمهور.",
+   "en": "According to the majority of scholars, the Friday ritual bath (ghusl) is a strongly emphasized Sunnah."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-075",
@@ -48241,7 +49993,15 @@
     "en": "Not going out"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للعيد آداب مستحبة.",
+   "en": "The Eid has recommended etiquettes."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-076",
@@ -48269,7 +50029,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "التهنئة بالعيد جائزة ومستحبة.",
+   "en": "Offering Eid greetings is permissible and recommended."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-077",
@@ -48297,7 +50065,15 @@
     "en": "Always traveling at night"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "للسفر آداب في السنة.",
+   "en": "Travel has etiquettes set out in the Sunnah."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-078",
@@ -48325,7 +50101,15 @@
     "en": "A different specific supplication"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ورد دعاء السفر في السنة.",
+   "en": "A supplication for travel is reported in the Sunnah."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-079",
@@ -48353,7 +50137,15 @@
     "en": "Absolutely disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُكره السفر بعد الزوال يوم الجمعة.",
+   "en": "Traveling after the sun passes its zenith on Friday (before performing the Friday prayer) is disliked."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-080",
@@ -48381,7 +50173,15 @@
     "en": "Visiting at any time"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب العيادة الدعاء للمريض.",
+   "en": "Among the etiquettes of visiting the sick is supplicating for them."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-081",
@@ -48409,7 +50209,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "عيادة المريض لها فضل عظيم.",
+   "en": "Visiting the sick carries a great reward."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-082",
@@ -48437,7 +50245,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اتباع الجنائز من حقوق المسلم.",
+   "en": "Following funeral processions is one of the rights owed to a fellow Muslim."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-083",
@@ -48465,7 +50281,15 @@
     "en": "Boasting"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "يُسن الخشوع عند اتباع الجنازة.",
+   "en": "It is recommended to maintain solemnity when following a funeral procession."
+  },
+  "dalil": {
+   "ar": "السنة",
+   "en": "The Sunnah"
+  }
  },
  {
   "id": "adab-084",
@@ -48493,7 +50317,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "النياحة على الميت حرام.",
+   "en": "Wailing over the dead is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-085",
@@ -48521,7 +50353,15 @@
     "en": "Disliked"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "زيارة القبور مستحبة للتذكر.",
+   "en": "Visiting graves is recommended, as a reminder of the afterlife."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-086",
@@ -48549,7 +50389,15 @@
     "en": "Absolutely permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "اختلف في زيارة النساء للقبور.",
+   "en": "Scholars differed over women visiting graves."
+  },
+  "dalil": {
+   "ar": "الفقه",
+   "en": "Jurisprudence (fiqh)"
+  }
  },
  {
   "id": "adab-087",
@@ -48577,7 +50425,15 @@
     "en": "Sitting on the grave"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "ورد صيغة السلام على القبور.",
+   "en": "A specific formula for greeting the dead at graves is reported in the hadith."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-088",
@@ -48605,7 +50461,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نُهي عن الجلوس على القبور.",
+   "en": "Sitting on graves is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-089",
@@ -48633,7 +50497,15 @@
     "en": "Permissible"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "نُهي عن البناء على القبور.",
+   "en": "Building over graves is forbidden."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-090",
@@ -48661,7 +50533,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الصدقة لها فضل عظيم.",
+   "en": "Charity (sadaqah) carries a great reward."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-091",
@@ -48689,7 +50569,15 @@
     "en": "Giving from unlawfully earned wealth"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب الصدقة الإسرار وعدم المن.",
+   "en": "Among the etiquettes of giving charity are concealing it and not reminding the recipient of the favor."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "adab-092",
@@ -48717,7 +50605,15 @@
     "en": "It is recommended"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "المن والأذى يبطلان الصدقة.",
+   "en": "Reminding someone of a favor and causing them harm nullify the reward of charity."
+  },
+  "dalil": {
+   "ar": "سورة البقرة",
+   "en": "Surah al-Baqarah (The Cow)"
+  }
  },
  {
   "id": "adab-093",
@@ -48745,7 +50641,15 @@
     "en": "A large amount, always"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "أفضل الصدقة ما كان عن ظهر غنى.",
+   "en": "The best charity is that given out of surplus wealth, without leaving oneself in need."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-094",
@@ -48773,7 +50677,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "صدقة السر أفضل في النوافل.",
+   "en": "Giving voluntary charity secretly is better."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-095",
@@ -48801,7 +50713,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "كافل اليتيم مع النبي ﷺ في الجنة.",
+   "en": "The one who sponsors an orphan will be with the Prophet ﷺ in Paradise."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-096",
@@ -48829,7 +50749,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إحسان الظن بالمسلم مطلوب.",
+   "en": "Having a good opinion of a fellow Muslim is required."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "adab-097",
@@ -48857,7 +50785,15 @@
     "en": "Obligatory"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "سوء الظن بالمسلم حرام.",
+   "en": "Having a bad opinion of a fellow Muslim is forbidden."
+  },
+  "dalil": {
+   "ar": "القرآن",
+   "en": "The Quran"
+  }
  },
  {
   "id": "adab-098",
@@ -48885,7 +50821,15 @@
     "en": "Forbidden"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "إصلاح ذات البين له فضل عظيم.",
+   "en": "Reconciling between people carries a great reward."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-099",
@@ -48913,7 +50857,15 @@
     "en": "Allowed"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكبر من الكبائر.",
+   "en": "Arrogance (kibr) is one of the major sins."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
  },
  {
   "id": "adab-100",
@@ -48941,6 +50893,1994 @@
     "en": "Strength"
    }
   ],
-  "ans": 0
+  "ans": 0,
+  "shrh": {
+   "ar": "الكبر بطر الحق وغمط الناس.",
+   "en": "Arrogance is rejecting the truth and looking down on people."
+  },
+  "dalil": {
+   "ar": "الحديث",
+   "en": "Hadith"
+  }
+ },
+ {
+  "id": "aalam-031",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما اسم الكتاب الذي ألّفه الإمام البخاري في التراجم والأنساب غير كتابه الصحيح؟",
+   "en": "What is the name of the biographical/genealogical work authored by Imam al-Bukhari, aside from his Sahih?"
+  },
+  "options": [
+   {
+    "ar": "التاريخ الكبير",
+    "en": "Al-Tarikh al-Kabir"
+   },
+   {
+    "ar": "الأدب المفرد",
+    "en": "Al-Adab al-Mufrad"
+   },
+   {
+    "ar": "صحيح مسلم",
+    "en": "Sahih Muslim"
+   },
+   {
+    "ar": "الموطأ",
+    "en": "Al-Muwatta"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ألّف الإمام البخاري كتاب «التاريخ الكبير» وهو معجم تراجم لرواة الحديث، وهو عمل منفصل عن صحيحه المشهور في الحديث.",
+   "en": "Imam al-Bukhari authored 'al-Tarikh al-Kabir', a biographical dictionary of hadith narrators, separate from his famous Sahih."
+  },
+  "dalil": {
+   "ar": "من مصنفات الإمام البخاري المعروفة في كتب التراجم والطبقات.",
+   "en": "Known from the biographical works and classical bibliographies listing al-Bukhari's writings."
+  }
+ },
+ {
+  "id": "aalam-032",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "في عهد أي خليفة راشد تم نسخ المصحف في نسخة موحدة وإرسال نسخ منه إلى الأمصار؟",
+   "en": "During which Rightly-Guided Caliph's reign was the Quran standardized into a single unified codex and copies sent to the provinces?"
+  },
+  "options": [
+   {
+    "ar": "أبو بكر الصديق",
+    "en": "Abu Bakr al-Siddiq"
+   },
+   {
+    "ar": "عمر بن الخطاب",
+    "en": "Umar ibn al-Khattab"
+   },
+   {
+    "ar": "عثمان بن عفان",
+    "en": "Uthman ibn Affan"
+   },
+   {
+    "ar": "علي بن أبي طالب",
+    "en": "Ali ibn Abi Talib"
+   }
+  ],
+  "ans": 2,
+  "shrh": {
+   "ar": "جمع أبو بكر الصديق القرآن في صحف بعد استشهاد كثير من الحفاظ في معركة اليمامة، أما عثمان بن عفان فقام بنسخ المصحف في نسخة موحدة وتوزيعها على الأمصار لتوحيد القراءة.",
+   "en": "Abu Bakr first compiled the Quran into pages after many memorizers died at the Battle of Yamama, while Uthman ibn Affan standardized it into one codex and distributed copies to the provinces to unify the recitation."
+  },
+  "dalil": {
+   "ar": "مجمع عليه في كتب التاريخ وعلوم القرآن (مصحف عثمان).",
+   "en": "Agreed upon in historical and Quranic sciences literature regarding 'Mushaf Uthman'."
+  }
+ },
+ {
+  "id": "aalam-033",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما اسم الكتاب الذي دوّن فيه الإمام مالك بن أنس الأحاديث وآثار الصحابة والتابعين وفقههم؟",
+   "en": "What is the title of the book in which Imam Malik ibn Anas recorded hadiths, reports of the Companions and Successors, and jurisprudential rulings?"
+  },
+  "options": [
+   {
+    "ar": "الموطأ",
+    "en": "Al-Muwatta"
+   },
+   {
+    "ar": "المسند",
+    "en": "Al-Musnad"
+   },
+   {
+    "ar": "الرسالة",
+    "en": "Al-Risala"
+   },
+   {
+    "ar": "الأم",
+    "en": "Al-Umm"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "«الموطأ» هو الكتاب الذي جمع فيه الإمام مالك الأحاديث النبوية مع فتاوى الصحابة والتابعين وفقه أهل المدينة، وهو من أقدم الكتب المدونة في الحديث والفقه.",
+   "en": "'Al-Muwatta' is the book in which Imam Malik compiled prophetic hadiths together with the rulings of the Companions, Successors, and the jurisprudence of the people of Medina — one of the earliest compiled works of hadith and fiqh."
+  },
+  "dalil": {
+   "ar": "من كتب الحديث والفقه المشهورة المنسوبة للإمام مالك.",
+   "en": "A well-known classical work attributed to Imam Malik."
+  }
+ },
+ {
+  "id": "aalam-034",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "من هو مؤلف كتاب «المقدمة» الذي أسس فيه لعلم الاجتماع والعمران البشري؟",
+   "en": "Who is the author of 'al-Muqaddimah', which laid foundations for sociology and the study of human civilization?"
+  },
+  "options": [
+   {
+    "ar": "ابن خلدون",
+    "en": "Ibn Khaldun"
+   },
+   {
+    "ar": "ابن رشد",
+    "en": "Ibn Rushd (Averroes)"
+   },
+   {
+    "ar": "الفارابي",
+    "en": "Al-Farabi"
+   },
+   {
+    "ar": "ابن سينا",
+    "en": "Ibn Sina (Avicenna)"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ابن خلدون هو مؤلف كتاب «المقدمة»، وهو مقدمة لكتابه التاريخي الكبير، تناول فيها نظرية العصبية ونشوء الدول وعلم العمران البشري، ويُعد من مؤسسي علم الاجتماع.",
+   "en": "Ibn Khaldun authored 'al-Muqaddimah', an introduction to his larger historical work, in which he developed the theory of 'asabiyyah (group cohesion) and the rise and fall of states, making him a pioneer of sociology."
+  },
+  "dalil": {
+   "ar": "من كتب التاريخ والفكر الإسلامي المعروفة في التراث.",
+   "en": "A well-documented classical work in Islamic historical and intellectual heritage."
+  }
+ },
+ {
+  "id": "aalam-035",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "في أي معركة هزم صلاح الدين الأيوبي الصليبيين هزيمة حاسمة مهّدت لتحرير بيت المقدس عام 1187م؟",
+   "en": "In which battle did Salah al-Din al-Ayyubi deal the Crusaders a decisive defeat that paved the way for the liberation of Jerusalem in 1187 CE?"
+  },
+  "options": [
+   {
+    "ar": "معركة حطين",
+    "en": "Battle of Hattin"
+   },
+   {
+    "ar": "معركة عين جالوت",
+    "en": "Battle of Ain Jalut"
+   },
+   {
+    "ar": "معركة الزلاقة",
+    "en": "Battle of al-Zallaqah"
+   },
+   {
+    "ar": "معركة اليرموك",
+    "en": "Battle of al-Yarmuk"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "معركة حطين (583هـ/1187م) كانت المعركة الفاصلة التي حقق فيها صلاح الدين الأيوبي نصرًا ساحقًا على جيوش الصليبيين، مما أدى إلى استعادة بيت المقدس بعدها بأشهر قليلة.",
+   "en": "The Battle of Hattin (583 AH / 1187 CE) was the decisive battle in which Salah al-Din achieved a crushing victory over the Crusader forces, leading to the recapture of Jerusalem a few months later."
+  },
+  "dalil": {
+   "ar": "مذكورة بالتفصيل في المصادر التاريخية الإسلامية عن الحروب الصليبية.",
+   "en": "Documented in detail in Islamic historical sources on the Crusades."
+  }
+ },
+ {
+  "id": "aalam-036",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "أين توفي شيخ الإسلام ابن تيمية رحمه الله؟",
+   "en": "Where did Shaykh al-Islam Ibn Taymiyyah pass away?"
+  },
+  "options": [
+   {
+    "ar": "في سجنه بقلعة دمشق",
+    "en": "In his prison cell at the Citadel of Damascus"
+   },
+   {
+    "ar": "في مكة المكرمة",
+    "en": "In Makkah"
+   },
+   {
+    "ar": "في بغداد",
+    "en": "In Baghdad"
+   },
+   {
+    "ar": "في القاهرة",
+    "en": "In Cairo"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "توفي ابن تيمية رحمه الله سنة 728هـ وهو سجين في قلعة دمشق، بعد خلاف مع بعض معاصريه حول بعض المسائل العقدية والفقهية، وقد صنّف فيها بعض كتبه ورسائله.",
+   "en": "Ibn Taymiyyah passed away in 728 AH while imprisoned at the Citadel of Damascus, following disputes with some contemporaries over certain theological and legal matters; he authored several of his books and treatises during that imprisonment."
+  },
+  "dalil": {
+   "ar": "مذكور في كتب التراجم مثل «البداية والنهاية» لابن كثير.",
+   "en": "Mentioned in biographical works such as Ibn Kathir's 'al-Bidayah wa al-Nihayah'."
+  }
+ },
+ {
+  "id": "aalam-037",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما القضية التي امتُحن فيها الإمام أحمد بن حنبل وسُجن بسببها في عهد المأمون والمعتصم؟",
+   "en": "Over what issue was Imam Ahmad ibn Hanbal tested and imprisoned during the reigns of al-Ma'mun and al-Mu'tasim?"
+  },
+  "options": [
+   {
+    "ar": "القول بخلق القرآن",
+    "en": "The claim that the Quran was created (khalq al-Qur'an)"
+   },
+   {
+    "ar": "مسألة الصفات الخبرية فقط",
+    "en": "The issue of the reported divine attributes alone"
+   },
+   {
+    "ar": "مسألة الإمامة",
+    "en": "The issue of the Imamate"
+   },
+   {
+    "ar": "مسألة القدر",
+    "en": "The issue of predestination (qadar)"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "عُرفت هذه الحادثة بـ«المحنة»، حيث طُلب من العلماء القول بأن القرآن مخلوق فامتنع الإمام أحمد وثبت على أن القرآن كلام الله غير مخلوق، فسُجن وضُرب بسبب ذلك.",
+   "en": "This episode is known as 'al-Mihnah' (the Inquisition): scholars were pressured to affirm that the Quran was created, but Imam Ahmad refused and held firm that the Quran is the uncreated speech of Allah, for which he was imprisoned and flogged."
+  },
+  "dalil": {
+   "ar": "من أشهر أحداث التاريخ الإسلامي، مذكورة في سير أعلام النبلاء للذهبي.",
+   "en": "One of the most famous episodes in Islamic history, recorded in al-Dhahabi's 'Siyar A'lam al-Nubala'."
+  }
+ },
+ {
+  "id": "aalam-038",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "من هو صاحب كتاب «سنن الترمذي» من أصحاب الكتب الستة في الحديث، والذي تتلمذ على الإمام البخاري؟",
+   "en": "Who authored 'Sunan al-Tirmidhi', one of the six canonical hadith books, and was a student of Imam al-Bukhari?"
+  },
+  "options": [
+   {
+    "ar": "الإمام الترمذي",
+    "en": "Imam al-Tirmidhi"
+   },
+   {
+    "ar": "الإمام النسائي",
+    "en": "Imam al-Nasa'i"
+   },
+   {
+    "ar": "الإمام ابن ماجه",
+    "en": "Imam Ibn Majah"
+   },
+   {
+    "ar": "الإمام أبو داود",
+    "en": "Imam Abu Dawud"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الإمام الترمذي هو مؤلف «سنن الترمذي»، وقد لازم الإمام البخاري وأخذ عنه علم الحديث، واشتهر كتابه بذكر درجة الحديث والمذاهب الفقهية المرتبطة به.",
+   "en": "Imam al-Tirmidhi is the author of 'Sunan al-Tirmidhi'; he accompanied Imam al-Bukhari and studied hadith sciences under him, and his book is notable for grading hadiths and noting the related schools of jurisprudence."
+  },
+  "dalil": {
+   "ar": "من كتب التراجم المعتبرة في علم الحديث.",
+   "en": "Found in authoritative biographical works on the science of hadith."
+  }
+ },
+ {
+  "id": "aalam-039",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "بأي لقب نبوي لُقّب الصحابي خالد بن الوليد رضي الله عنه؟",
+   "en": "By what prophetic title was the Companion Khalid ibn al-Walid (may Allah be pleased with him) known?"
+  },
+  "options": [
+   {
+    "ar": "سيف الله المسلول",
+    "en": "Saifullah al-Maslul (The Drawn Sword of Allah)"
+   },
+   {
+    "ar": "أمين الأمة",
+    "en": "Amin al-Ummah (Trustee of the Nation)"
+   },
+   {
+    "ar": "ذو النورين",
+    "en": "Dhu al-Nurayn (Possessor of Two Lights)"
+   },
+   {
+    "ar": "حواري رسول الله",
+    "en": "Hawari Rasulillah (The Prophet's Disciple)"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "لقّب النبي ﷺ خالد بن الوليد بـ«سيف الله المسلول» بعد موقفه في غزوة مؤتة حين تولى قيادة الجيش وأحسن التصرف في الانسحاب بالمسلمين دون هزيمة ساحقة.",
+   "en": "The Prophet ﷺ gave Khalid ibn al-Walid the title 'Saifullah al-Maslul' (the drawn sword of Allah) following his conduct at the Battle of Mu'tah, where he took command and skillfully managed the army's withdrawal, averting a crushing defeat."
+  },
+  "dalil": {
+   "ar": "ثابت في كتب السيرة النبوية عند الحديث عن غزوة مؤتة.",
+   "en": "Established in the Prophetic biography (seerah) accounts of the Battle of Mu'tah."
+  }
+ },
+ {
+  "id": "aalam-040",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "في عهد أي خليفة اتُّفق على اعتماد التقويم الهجري رسميًا متخذًا هجرة النبي ﷺ بداية له؟",
+   "en": "During which caliph's reign was it agreed to officially adopt the Hijri calendar, taking the Prophet's ﷺ migration as its starting point?"
+  },
+  "options": [
+   {
+    "ar": "عمر بن الخطاب",
+    "en": "Umar ibn al-Khattab"
+   },
+   {
+    "ar": "أبو بكر الصديق",
+    "en": "Abu Bakr al-Siddiq"
+   },
+   {
+    "ar": "عثمان بن عفان",
+    "en": "Uthman ibn Affan"
+   },
+   {
+    "ar": "معاوية بن أبي سفيان",
+    "en": "Mu'awiyah ibn Abi Sufyan"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "في عهد عمر بن الخطاب رضي الله عنه اتُّفق على جعل الهجرة النبوية بداية للتقويم الإسلامي، تنظيمًا للمراسلات وتوثيق الأحداث بين الولايات.",
+   "en": "During the caliphate of Umar ibn al-Khattab, it was agreed to make the Prophet's migration (Hijrah) the starting point of the Islamic calendar, in order to organize correspondence and document events across the provinces."
+  },
+  "dalil": {
+   "ar": "مذكور في كتب التاريخ الإسلامي عند الحديث عن نشأة التقويم الهجري.",
+   "en": "Mentioned in Islamic historical works discussing the origin of the Hijri calendar."
+  }
+ },
+ {
+  "id": "aalam-041",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما اسم كتاب الإمام الشافعي الذي يُعد أول تصنيف مستقل ومنهجي في أصول الفقه؟",
+   "en": "What is the title of Imam al-Shafi'i's book considered the first independent, systematic work on the principles of jurisprudence (usul al-fiqh)?"
+  },
+  "options": [
+   {
+    "ar": "الرسالة",
+    "en": "Al-Risala"
+   },
+   {
+    "ar": "الأم",
+    "en": "Al-Umm"
+   },
+   {
+    "ar": "المبسوط",
+    "en": "Al-Mabsut"
+   },
+   {
+    "ar": "بداية المجتهد",
+    "en": "Bidayat al-Mujtahid"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "كتاب «الرسالة» للإمام الشافعي يُعد أول مصنف مستقل ومنظم وضع قواعد أصول الفقه، كطرق الاستدلال بالقرآن والسنة والإجماع والقياس.",
+   "en": "Imam al-Shafi'i's 'al-Risala' is regarded as the first independent and systematic work establishing the principles of jurisprudence, covering methods of deriving rulings from the Quran, Sunnah, consensus, and analogy."
+  },
+  "dalil": {
+   "ar": "مجمع عليه بين المؤرخين وعلماء أصول الفقه.",
+   "en": "Agreed upon among historians and scholars of usul al-fiqh."
+  }
+ },
+ {
+  "id": "aalam-042",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما اسم الموسوعة الطبية الكبرى التي ألّفها ابن سينا وظلت مرجعًا في أوروبا لقرون؟",
+   "en": "What is the title of the great medical encyclopedia authored by Ibn Sina (Avicenna) that remained a reference in Europe for centuries?"
+  },
+  "options": [
+   {
+    "ar": "القانون في الطب",
+    "en": "Al-Qanun fi al-Tibb (The Canon of Medicine)"
+   },
+   {
+    "ar": "الشفاء",
+    "en": "Al-Shifa"
+   },
+   {
+    "ar": "الحاوي",
+    "en": "Al-Hawi"
+   },
+   {
+    "ar": "تذكرة الكحالين",
+    "en": "Tadhkirat al-Kahhalin"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "كتاب «القانون في الطب» لابن سينا موسوعة طبية شاملة تناولت الأمراض وطرق علاجها، وتُرجمت إلى اللاتينية وبقيت تُدرّس في الجامعات الأوروبية حتى القرن السابع عشر تقريبًا.",
+   "en": "Ibn Sina's 'al-Qanun fi al-Tibb' (The Canon of Medicine) is a comprehensive medical encyclopedia covering diseases and their treatments; it was translated into Latin and remained a core text in European universities until roughly the seventeenth century."
+  },
+  "dalil": {
+   "ar": "معروف في تاريخ الطب والحضارة الإسلامية.",
+   "en": "Well documented in the history of medicine and Islamic civilization."
+  }
+ },
+ {
+  "id": "aalam-043",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "أي خليفة عباسي يُنسب إليه وضع الأساس الأول لخزانة الكتب التي عُرفت لاحقًا باسم بيت الحكمة ببغداد، قبل أن يوسّعها ابنه المأمون؟",
+   "en": "Which Abbasid caliph is credited with laying the early foundations of the book repository in Baghdad that later became known as the House of Wisdom (Bayt al-Hikmah), before his son al-Ma'mun expanded it?"
+  },
+  "options": [
+   {
+    "ar": "هارون الرشيد",
+    "en": "Harun al-Rashid"
+   },
+   {
+    "ar": "أبو جعفر المنصور",
+    "en": "Abu Ja'far al-Mansur"
+   },
+   {
+    "ar": "المعتصم بالله",
+    "en": "Al-Mu'tasim Billah"
+   },
+   {
+    "ar": "المتوكل على الله",
+    "en": "Al-Mutawakkil 'ala Allah"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "يُذكر أن هارون الرشيد أسس نواة خزانة الكتب ومجمع الترجمة التي عُرفت لاحقًا باسم «بيت الحكمة»، ثم جاء ابنه المأمون فوسّعها وجعلها مركزًا كبيرًا للترجمة والعلوم.",
+   "en": "It is recorded that Harun al-Rashid founded the early core of a book repository and translation circle that later became known as 'Bayt al-Hikmah' (House of Wisdom), which his son al-Ma'mun then expanded into a major center of translation and scholarship."
+  },
+  "dalil": {
+   "ar": "مذكور في كتب تاريخ الحضارة الإسلامية حول نشأة بيت الحكمة.",
+   "en": "Mentioned in works on the history of Islamic civilization regarding the origins of Bayt al-Hikmah."
+  }
+ },
+ {
+  "id": "aalam-044",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "قاد القائد طارق بن زياد فتح أي منطقة سنة 92هـ/711م، وسُمي أحد جبالها باسمه فيما بعد؟",
+   "en": "Which region did the commander Tariq ibn Ziyad lead the conquest of in 92 AH / 711 CE, with one of its mountains later named after him?"
+  },
+  "options": [
+   {
+    "ar": "الأندلس (شبه الجزيرة الإيبيرية)",
+    "en": "Al-Andalus (the Iberian Peninsula)"
+   },
+   {
+    "ar": "بلاد السند",
+    "en": "Sindh"
+   },
+   {
+    "ar": "بلاد ما وراء النهر",
+    "en": "Transoxiana (Mawara' al-Nahr)"
+   },
+   {
+    "ar": "شمال إفريقيا (المغرب)",
+    "en": "North Africa (the Maghreb)"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "عبر طارق بن زياد بجيشه المضيق الفاصل بين المغرب والأندلس عند الجبل الذي سُمي لاحقًا «جبل طارق»، وبدأ منه فتح الأندلس.",
+   "en": "Tariq ibn Ziyad crossed with his army the strait separating North Africa from al-Andalus at the mountain later named after him, 'Jabal Tariq' (Gibraltar), beginning from there the conquest of al-Andalus."
+  },
+  "dalil": {
+   "ar": "مذكور في المصادر التاريخية عن الفتح الإسلامي للأندلس.",
+   "en": "Documented in historical sources on the Islamic conquest of al-Andalus."
+  }
+ },
+ {
+  "id": "aalam-045",
+  "cat": "aalam",
+  "lvl": "hard",
+  "q": {
+   "ar": "من هو الملقب بـ«حجة الإسلام» صاحب كتاب «إحياء علوم الدين»؟",
+   "en": "Who is given the title 'Hujjat al-Islam' (Proof of Islam) and is the author of 'Ihya' Ulum al-Din'?"
+  },
+  "options": [
+   {
+    "ar": "الإمام الغزالي",
+    "en": "Imam al-Ghazali"
+   },
+   {
+    "ar": "الإمام النووي",
+    "en": "Imam al-Nawawi"
+   },
+   {
+    "ar": "الإمام ابن القيم",
+    "en": "Imam Ibn al-Qayyim"
+   },
+   {
+    "ar": "الإمام السيوطي",
+    "en": "Imam al-Suyuti"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الإمام أبو حامد الغزالي يُلقَّب بـ«حجة الإسلام»، وكتابه «إحياء علوم الدين» من أشهر كتب التربية الروحية والأخلاق في التراث الإسلامي، جمع فيه بين الفقه والتصوف والأخلاق.",
+   "en": "Imam Abu Hamid al-Ghazali is given the title 'Hujjat al-Islam', and his book 'Ihya' Ulum al-Din' (The Revival of the Religious Sciences) is among the most famous works of spiritual and ethical education in the Islamic tradition, combining jurisprudence, spirituality, and ethics."
+  },
+  "dalil": {
+   "ar": "من المعلومات المشهورة في كتب التراجم والطبقات.",
+   "en": "A well-known fact recorded in classical biographical literature."
+  }
+ },
+ {
+  "id": "usra-021",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الحد الأدنى للمهر الذي حدده الفقهاء الحنفية في عقد الزواج؟",
+   "en": "What minimum amount of mahr (dowry) did the Hanafi jurists specify for a marriage contract?"
+  },
+  "options": [
+   {
+    "ar": "عشرة دراهم",
+    "en": "Ten dirhams"
+   },
+   {
+    "ar": "دينار واحد فقط",
+    "en": "Only one dinar"
+   },
+   {
+    "ar": "لا حد أدنى عندهم",
+    "en": "They set no minimum at all"
+   },
+   {
+    "ar": "مائة درهم",
+    "en": "One hundred dirhams"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ذهب الحنفية إلى تحديد الحد الأدنى للمهر بعشرة دراهم، فلا يصح عقد الزواج بأقل من ذلك عندهم، بخلاف جمهور الفقهاء الذين لم يشترطوا حدًا أدنى معينًا وأجازوا المهر بأي شيء له قيمة.",
+   "en": "The Hanafis set the minimum mahr at ten dirhams, below which the marriage contract's mahr stipulation is not valid in their view, unlike the majority of jurists who set no specific minimum and permitted any item of value as mahr."
+  },
+  "dalil": {
+   "ar": "من المسائل المقررة في كتب الفقه الحنفي (كالهداية) في باب المهر.",
+   "en": "An established ruling in Hanafi fiqh texts (such as al-Hidayah) in the chapter on mahr."
+  }
+ },
+ {
+  "id": "usra-022",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "متى تنتهي عدة المرأة الحامل المطلقة باتفاق الفقهاء؟",
+   "en": "According to the agreement of the jurists, when does the iddah (waiting period) of a pregnant divorced woman end?"
+  },
+  "options": [
+   {
+    "ar": "بوضع حملها",
+    "en": "When she delivers her child"
+   },
+   {
+    "ar": "بمرور أربعة أشهر وعشر",
+    "en": "After four months and ten days"
+   },
+   {
+    "ar": "بثلاث حيضات",
+    "en": "After three menstrual cycles"
+   },
+   {
+    "ar": "بمرور سنة كاملة",
+    "en": "After a full year"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "عدة الحامل تنتهي بوضع الحمل سواء كانت مطلقة أو متوفى عنها زوجها، وهذا باتفاق الفقهاء عملًا بقوله تعالى: {وَأُولَاتُ الْأَحْمَالِ أَجَلُهُنَّ أَن يَضَعْنَ حَمْلَهُنَّ}.",
+   "en": "The iddah of a pregnant woman ends upon delivery, whether she is divorced or widowed; this is agreed upon among the jurists based on the Quranic verse stating that the term of pregnant women is until they deliver their burden."
+  },
+  "dalil": {
+   "ar": "سورة الطلاق، الآية 4.",
+   "en": "Surah al-Talaq, verse 4."
+  }
+ },
+ {
+  "id": "usra-023",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم مدة عدة المرأة المتوفى عنها زوجها إذا لم تكن حاملًا؟",
+   "en": "How long is the iddah of a widow who is not pregnant?"
+  },
+  "options": [
+   {
+    "ar": "أربعة أشهر وعشرة أيام",
+    "en": "Four months and ten days"
+   },
+   {
+    "ar": "ثلاثة أشهر",
+    "en": "Three months"
+   },
+   {
+    "ar": "ثلاث حيضات",
+    "en": "Three menstrual cycles"
+   },
+   {
+    "ar": "سنة كاملة",
+    "en": "A full year"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "عدة المتوفى عنها زوجها إذا لم تكن حاملًا أربعة أشهر وعشرة أيام، وهذا منصوص عليه في القرآن الكريم وهو محل اتفاق بين الفقهاء.",
+   "en": "The iddah of a widow who is not pregnant is four months and ten days, as explicitly stated in the Quran, and this is a point of agreement among the jurists."
+  },
+  "dalil": {
+   "ar": "سورة البقرة، الآية 234.",
+   "en": "Surah al-Baqarah, verse 234."
+  }
+ },
+ {
+  "id": "usra-024",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم عدد القروء (الحيضات) التي تعتد بها المرأة المطلقة التي ما زالت تحيض؟",
+   "en": "How many quru' (menstrual cycles) must a divorced woman who still menstruates observe for her iddah?"
+  },
+  "options": [
+   {
+    "ar": "ثلاثة قروء",
+    "en": "Three quru'"
+   },
+   {
+    "ar": "قرءان اثنان",
+    "en": "Two quru'"
+   },
+   {
+    "ar": "قرء واحد",
+    "en": "One qur'"
+   },
+   {
+    "ar": "أربعة قروء",
+    "en": "Four quru'"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "المرأة المطلقة التي من ذوات الحيض تعتد بثلاثة قروء، لقوله تعالى: {وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَاثَةَ قُرُوءٍ}.",
+   "en": "A divorced woman who still menstruates observes an iddah of three quru' (menstrual cycles/periods of purity), as stated in the Quran that divorced women must wait three quru' before remarrying."
+  },
+  "dalil": {
+   "ar": "سورة البقرة، الآية 228.",
+   "en": "Surah al-Baqarah, verse 228."
+  }
+ },
+ {
+  "id": "usra-025",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما هو «الخلع» في فقه الأسرة؟",
+   "en": "What is 'khul'' in family fiqh?"
+  },
+  "options": [
+   {
+    "ar": "فراق تطلبه الزوجة مقابل تعويض مالي للزوج",
+    "en": "A separation requested by the wife in exchange for financial compensation to the husband"
+   },
+   {
+    "ar": "طلاق يوقعه الزوج دون سبب",
+    "en": "A divorce the husband issues without any reason"
+   },
+   {
+    "ar": "لعان بين الزوجين",
+    "en": "Mutual oath-swearing (li'an) between spouses"
+   },
+   {
+    "ar": "إيلاء الزوج من زوجته",
+    "en": "The husband's vow to abstain from his wife (ila')"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الخلع هو أن تطلب الزوجة فراق زوجها مقابل أن تردّ عليه ما أخذته من مهر أو تدفع له عوضًا متفقًا عليه، وقد وردت قصته في حديث امرأة ثابت بن قيس حين كرهت زوجها فأمرها النبي ﷺ أن تردّ عليه حديقته وتُفارقه.",
+   "en": "Khul' is when the wife seeks separation from her husband in return for returning the mahr she received or paying an agreed compensation; this is documented in the hadith of the wife of Thabit ibn Qays, who disliked her husband, so the Prophet ﷺ instructed her to return his garden to him in exchange for separation."
+  },
+  "dalil": {
+   "ar": "رواه البخاري في قصة امرأة ثابت بن قيس بن شماس.",
+   "en": "Narrated by al-Bukhari in the account of the wife of Thabit ibn Qays ibn Shammas."
+  }
+ },
+ {
+  "id": "usra-026",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "في أي حالة يُشرع «اللعان» بين الزوجين؟",
+   "en": "In what situation is 'li'an' (mutual imprecation/oath-swearing) between spouses legislated?"
+  },
+  "options": [
+   {
+    "ar": "إذا رمى الزوج زوجته بالزنا ولم يكن له شهود",
+    "en": "When the husband accuses his wife of adultery without having witnesses"
+   },
+   {
+    "ar": "إذا امتنع الزوج عن الإنفاق",
+    "en": "When the husband refrains from providing maintenance"
+   },
+   {
+    "ar": "إذا طال غياب الزوج عن زوجته",
+    "en": "When the husband is absent from his wife for a prolonged period"
+   },
+   {
+    "ar": "إذا أساء الزوج عشرة زوجته",
+    "en": "When the husband mistreats his wife"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "اللعان يكون إذا اتهم الزوج زوجته بالزنا ولم يملك أربعة شهود يثبتون ذلك، فيقسم الزوج أربع مرات أن زوجته زانية، وتقسم هي أربع مرات أنه كاذب، ويترتب على ذلك تفريق دائم بين الزوجين.",
+   "en": "Li'an takes place when a husband accuses his wife of adultery without having four witnesses to prove it: the husband swears four times that she is unfaithful, and she swears four times that he is lying, resulting in a permanent separation between them."
+  },
+  "dalil": {
+   "ar": "سورة النور، الآيات 6-9.",
+   "en": "Surah al-Nur, verses 6-9."
+  }
+ },
+ {
+  "id": "usra-027",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "إلى أي سن تقريبًا يُعطى الأولوية للأم في حضانة الطفل الصغير عند جمهور الفقهاء، قبل مراعاة سن التمييز؟",
+   "en": "Up to approximately what age is the mother given priority in custody (hadanah) of a young child according to the majority of jurists, considering the age of discernment?"
+  },
+  "options": [
+   {
+    "ar": "حتى سن التمييز (نحو سبع سنين)",
+    "en": "Until the age of discernment (around seven years)"
+   },
+   {
+    "ar": "حتى بلوغه خمس عشرة سنة",
+    "en": "Until he reaches fifteen years old"
+   },
+   {
+    "ar": "حتى زواج الأم فقط دون اعتبار آخر",
+    "en": "Only until the mother remarries, with no other consideration"
+   },
+   {
+    "ar": "لا يوجد سن محدد عند أي مذهب",
+    "en": "No specific age is set in any madhhab"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "يرى جمهور الفقهاء أن الأم أولى بحضانة الطفل في سنوات عمره الأولى حتى يبلغ سن التمييز تقريبًا (نحو سبع سنين)، ثم يُنظر بعد ذلك إلى مصلحة الطفل ورغبته في بعض المذاهب.",
+   "en": "The majority of jurists hold that the mother has priority in custody of the child during the early years of their life, until they reach approximately the age of discernment (around seven), after which the child's best interest and, in some madhhabs, their own preference is considered."
+  },
+  "dalil": {
+   "ar": "من مسائل باب الحضانة المقررة في كتب الفقه المقارن.",
+   "en": "A well-established ruling in the chapter on hadanah (custody) in comparative fiqh texts."
+  }
+ },
+ {
+  "id": "usra-028",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم طلاق الزوجة وهي حائض (الطلاق البدعي)؟",
+   "en": "What is the ruling on divorcing a wife while she is menstruating (talaq al-bid'ah, 'innovated' divorce)?"
+  },
+  "options": [
+   {
+    "ar": "محرم ويقع عند الجمهور مع الإثم",
+    "en": "It is forbidden, and according to the majority it still takes effect though the husband is sinful"
+   },
+   {
+    "ar": "مستحب",
+    "en": "It is recommended"
+   },
+   {
+    "ar": "لا يقع أصلًا باتفاق الفقهاء",
+    "en": "It never takes effect at all, by agreement of the jurists"
+   },
+   {
+    "ar": "واجب في بعض الحالات",
+    "en": "It is obligatory in some cases"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "طلاق الحائض من صور الطلاق البدعي المحرم، لأنه مخالف للهدي النبوي في تطليق ابن عمر لزوجته وهي حائض، حيث أمره النبي ﷺ بمراجعتها، وذهب جمهور الفقهاء إلى أنه رغم تحريمه يقع ويأثم فاعله.",
+   "en": "Divorcing a wife during menstruation is a form of forbidden innovated divorce, contrary to the prophetic guidance shown when Ibn Umar divorced his wife while she was menstruating and the Prophet ﷺ ordered him to take her back; the majority of jurists hold that although forbidden, such a divorce still takes effect and the husband incurs sin."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم في قصة طلاق ابن عمر زوجته وهي حائض.",
+   "en": "Narrated by al-Bukhari and Muslim in the account of Ibn Umar divorcing his wife while she was menstruating."
+  }
+ },
+ {
+  "id": "usra-029",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم عدد الطلقات الرجعية التي يملك فيها الزوج مراجعة زوجته دون عقد جديد؟",
+   "en": "How many revocable (raj'i) divorces allow the husband to take his wife back without a new marriage contract?"
+  },
+  "options": [
+   {
+    "ar": "طلقتان (الأولى والثانية)",
+    "en": "Two divorces (the first and the second)"
+   },
+   {
+    "ar": "ثلاث طلقات",
+    "en": "Three divorces"
+   },
+   {
+    "ar": "طلقة واحدة فقط",
+    "en": "Only one divorce"
+   },
+   {
+    "ar": "لا رجعة في أي طلاق",
+    "en": "No divorce allows revocation"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الطلقة الأولى والثانية رجعيتان، يملك فيهما الزوج مراجعة زوجته أثناء العدة دون عقد ومهر جديدين، أما الطلقة الثالثة فتكون بائنة بينونة كبرى لا تحل له بعدها إلا بعد زواجها من آخر زواجًا صحيحًا.",
+   "en": "The first and second divorces are revocable (raj'i), allowing the husband to take his wife back during the iddah without a new contract or mahr, whereas the third divorce constitutes a major irrevocable separation after which she is not lawful for him again unless she validly marries another man."
+  },
+  "dalil": {
+   "ar": "سورة البقرة، الآية 229.",
+   "en": "Surah al-Baqarah, verse 229."
+  }
+ },
+ {
+  "id": "usra-030",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "بعد الطلقة الثالثة (البينونة الكبرى)، بم تحل المرأة لزوجها الأول؟",
+   "en": "After the third divorce (the major irrevocable separation), under what condition does the woman become lawful again for her first husband?"
+  },
+  "options": [
+   {
+    "ar": "أن تتزوج زوجًا آخر زواجًا صحيحًا ثم يفارقها بعد دخول حقيقي",
+    "en": "If she validly marries another man and that marriage ends after genuine consummation"
+   },
+   {
+    "ar": "بمجرد مرور العدة فقط",
+    "en": "Simply after the iddah passes"
+   },
+   {
+    "ar": "برضا أهلها فقط دون زواج آخر",
+    "en": "With her family's consent alone, without another marriage"
+   },
+   {
+    "ar": "لا تحل له أبدًا بأي حال",
+    "en": "She can never become lawful for him again under any circumstance"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "بعد الطلقة الثالثة لا تحل المرأة لزوجها الأول حتى تتزوج زوجًا آخر زواجًا صحيحًا مقصودًا لذاته لا بنية التحليل، ويحصل دخول حقيقي بينهما، ثم إن فارقها ذلك الزوج أو مات عنها وانقضت عدتها جاز لزوجها الأول أن يتزوجها بعقد جديد.",
+   "en": "After the third divorce, the woman does not become lawful for her first husband until she validly marries another man genuinely (not merely to make her lawful again for the first), with real consummation taking place; if that second husband then divorces her or dies and her iddah ends, the first husband may marry her again with a new contract."
+  },
+  "dalil": {
+   "ar": "سورة البقرة، الآية 230.",
+   "en": "Surah al-Baqarah, verse 230."
+  }
+ },
+ {
+  "id": "usra-031",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "على من تجب نفقة الزوجة في الفقه الإسلامي باتفاق جمهور الفقهاء؟",
+   "en": "Upon whom is a wife's maintenance (nafaqah) obligatory in Islamic jurisprudence, by agreement of the majority of jurists?"
+  },
+  "options": [
+   {
+    "ar": "على الزوج ولو كانت الزوجة غنية",
+    "en": "Upon the husband, even if the wife is wealthy"
+   },
+   {
+    "ar": "على الزوجة إذا كانت غنية",
+    "en": "Upon the wife, if she is wealthy"
+   },
+   {
+    "ar": "على أقارب الزوجة فقط",
+    "en": "Upon the wife's relatives only"
+   },
+   {
+    "ar": "تسقط إذا كانت الزوجة تعمل",
+    "en": "It is waived if the wife is employed"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "نفقة الزوجة من مأكل وملبس ومسكن واجبة على زوجها بمجرد عقد النكاح الصحيح والتمكين، سواء كانت الزوجة غنية أو فقيرة، وهذا باتفاق جمهور الفقهاء.",
+   "en": "A wife's maintenance — food, clothing, and housing — is obligatory upon her husband merely by virtue of a valid marriage contract and her being available to him, whether she is wealthy or poor; this is agreed upon by the majority of jurists."
+  },
+  "dalil": {
+   "ar": "سورة البقرة، الآية 233، وسورة الطلاق، الآية 7.",
+   "en": "Surah al-Baqarah, verse 233, and Surah al-Talaq, verse 7."
+  }
+ },
+ {
+  "id": "usra-032",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "أي المذاهب الفقهية يشترط «الولي» شرطًا لصحة عقد نكاح المرأة في جميع الأحوال؟",
+   "en": "Which school of fiqh requires a marriage 'wali' (guardian) as a condition for the validity of a woman's marriage contract in all cases?"
+  },
+  "options": [
+   {
+    "ar": "المذهب الشافعي",
+    "en": "The Shafi'i school"
+   },
+   {
+    "ar": "المذهب الحنفي فقط دون غيره",
+    "en": "Only the Hanafi school and no other"
+   },
+   {
+    "ar": "لا يشترطه أي مذهب",
+    "en": "No school requires it at all"
+   },
+   {
+    "ar": "يُشترط فقط في نكاح الثيب",
+    "en": "It is required only for a previously-married (non-virgin) woman"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "يشترط المذهب الشافعي (ووافقه الحنابلة والمالكية في الجملة) وجود الولي لصحة عقد النكاح، فلا تُزوّج المرأة نفسها بنفسها عندهم، استدلالًا بحديث «لا نكاح إلا بولي»، بخلاف الحنفية الذين أجازوا للمرأة البالغة العاقلة أن تزوّج نفسها في بعض الصور.",
+   "en": "The Shafi'i school (joined in general by the Hanbalis and Malikis) requires the presence of a wali for the marriage contract's validity, so a woman cannot marry herself off according to them, based on the hadith 'There is no marriage without a guardian,' unlike the Hanafis who permitted a sane, adult woman to conduct her own marriage in certain cases."
+  },
+  "dalil": {
+   "ar": "حديث «لا نكاح إلا بولي» رواه أبو داود والترمذي.",
+   "en": "The hadith 'There is no marriage without a guardian', narrated by Abu Dawud and al-Tirmidhi."
+  }
+ },
+ {
+  "id": "usra-033",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما هو «مهر المثل» ومتى يُلجأ إليه؟",
+   "en": "What is 'mahr al-mithl' (the comparable dower), and when is it resorted to?"
+  },
+  "options": [
+   {
+    "ar": "مهر يُقدَّر بمقارنة مهور نساء مماثلات للزوجة عند عدم تسمية المهر أو فساد التسمية",
+    "en": "A mahr estimated by comparison to the dowries of women similar to the wife, used when no mahr was named in the contract or the naming was invalid"
+   },
+   {
+    "ar": "مهر محدد شرعًا بمبلغ ثابت لا يتغير",
+    "en": "A fixed mahr amount set permanently by Sharia"
+   },
+   {
+    "ar": "مهر يُدفع للزوجة بعد الطلاق فقط",
+    "en": "A mahr paid to the wife only after divorce"
+   },
+   {
+    "ar": "مهر رمزي لا قيمة مالية له",
+    "en": "A symbolic mahr with no monetary value"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "إذا عُقد النكاح دون تسمية مهر، أو سُمي مهر فاسد (كخمر أو مجهول)، يُلجأ إلى «مهر المثل» وهو تقدير مهر مماثل لمهور نساء الزوجة من حيث السن والجمال والبلد والحسب ونحو ذلك.",
+   "en": "If the marriage contract did not specify a mahr, or specified an invalid one (such as wine or something unknown), recourse is made to 'mahr al-mithl', which is a mahr estimated by comparison with what similar women of the wife's age, standing, locality, and lineage typically receive."
+  },
+  "dalil": {
+   "ar": "من المسائل المقررة في أبواب المهر في كتب الفقه المقارن.",
+   "en": "A well-established ruling in the chapters on mahr in comparative fiqh texts."
+  }
+ },
+ {
+  "id": "usra-034",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما هو «الفسخ» في عقد النكاح؟",
+   "en": "What is 'faskh' (judicial annulment) of a marriage contract?"
+  },
+  "options": [
+   {
+    "ar": "حل عقد الزواج قضاءً لعيب أو ضرر كعجز الزوج عن الإنفاق",
+    "en": "Judicial dissolution of the marriage due to a defect or harm, such as the husband's inability to provide maintenance"
+   },
+   {
+    "ar": "نوع من أنواع الطلاق الرجعي",
+    "en": "A type of revocable divorce"
+   },
+   {
+    "ar": "اتفاق الزوجين على تأجيل الزواج",
+    "en": "The spouses' agreement to postpone the marriage"
+   },
+   {
+    "ar": "إقرار الزوج بزواجه من أخرى",
+    "en": "The husband's acknowledgment that he has married another woman"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الفسخ هو حل عقد النكاح بحكم القاضي لسبب يوجبه، كعجز الزوج عن الإنفاق، أو وجود عيب مؤثر في أحد الزوجين، أو إعسار الزوج أو غيابه الطويل دون عذر، ويختلف عن الطلاق في أحكامه كعدد مرات وقوعه.",
+   "en": "Faskh is the dissolution of the marriage contract by a judge's ruling for a valid cause, such as the husband's inability to provide maintenance, a harmful defect in either spouse, the husband's insolvency, or his prolonged unexcused absence; it differs from divorce in several of its rulings, such as how many times it can occur."
+  },
+  "dalil": {
+   "ar": "من مسائل باب فسخ النكاح المقررة في كتب الفقه.",
+   "en": "A well-established ruling in the chapter on faskh al-nikah (annulment) in fiqh texts."
+  }
+ },
+ {
+  "id": "usra-035",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما هو «الظهار» وما الواجب على من وقع منه؟",
+   "en": "What is 'zihar', and what is obligatory upon one who commits it?"
+  },
+  "options": [
+   {
+    "ar": "تشبيه الزوج زوجته بمحرم عليه، وتجب عليه كفارة قبل معاودة المعاشرة",
+    "en": "The husband likening his wife to a woman forbidden to him (e.g., his mother); he must perform expiation (kaffarah) before resuming marital relations"
+   },
+   {
+    "ar": "نوع من أنواع صداق الزواج",
+    "en": "A type of marriage dowry"
+   },
+   {
+    "ar": "إيلاء الزوج من زوجته لمدة أربعة أشهر",
+    "en": "The husband's vow to abstain from his wife for four months"
+   },
+   {
+    "ar": "تنازل الزوجة عن حقها في النفقة",
+    "en": "The wife's waiver of her right to maintenance"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "الظهار أن يقول الزوج لزوجته: «أنتِ عليّ كظهر أمي» أو نحو ذلك، وهو منكر من القول، وتجب على من فعله كفارة (عتق رقبة، فإن لم يجد فصيام شهرين متتابعين، فإن لم يستطع فإطعام ستين مسكينًا) قبل أن يعود لمعاشرة زوجته.",
+   "en": "Zihar is when a husband says to his wife, 'You are to me like my mother's back' or similar, which is a reprehensible statement; one who commits it must perform an expiation — freeing a slave, or if unable, fasting two consecutive months, or if unable, feeding sixty poor people — before resuming marital relations with his wife."
+  },
+  "dalil": {
+   "ar": "سورة المجادلة، الآيات 2-4.",
+   "en": "Surah al-Mujadilah, verses 2-4."
+  }
+ },
+ {
+  "id": "usra-036",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "في المذهب الحنفي، إلى أي سن تقريبًا تمتد حضانة الأم للابن الذكر، بخلاف الأنثى التي تمتد حضانتها أطول؟",
+   "en": "In the Hanafi school, up to approximately what age does the mother's custody of a male child extend, in contrast to a female child whose custodial period is longer?"
+  },
+  "options": [
+   {
+    "ar": "حتى سبع سنين تقريبًا",
+    "en": "Until around seven years old"
+   },
+   {
+    "ar": "حتى خمس عشرة سنة",
+    "en": "Until fifteen years old"
+   },
+   {
+    "ar": "حتى بلوغه سن الزواج",
+    "en": "Until he reaches marriageable age"
+   },
+   {
+    "ar": "حتى وفاة الأم فقط",
+    "en": "Only until the mother's death"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "يرى الحنفية أن حضانة الأم للولد الذكر تمتد حتى يبلغ نحو سبع سنين (سن استغنائه عن خدمة النساء)، بينما تمتد حضانتها للبنت حتى تبلغ سن الحيض تقريبًا، نظرًا لاختلاف حاجة كل منهما لرعاية الأم.",
+   "en": "The Hanafis hold that the mother's custody of a male child extends until he reaches around seven years of age (the age at which he no longer needs women's care), while her custody of a female child extends until roughly the age of puberty, due to the differing needs of each for the mother's care."
+  },
+  "dalil": {
+   "ar": "من المسائل المقررة في باب الحضانة في كتب الفقه الحنفي.",
+   "en": "A well-established ruling in the chapter on hadanah (custody) in Hanafi fiqh texts."
+  }
+ },
+ {
+  "id": "usra-037",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم يكون نصيب الزوجة من ميراث زوجها المتوفى إذا لم يكن له فرع وارث (أولاد)؟",
+   "en": "What is the wife's share of inheritance from her deceased husband if he leaves no children (descendants)?"
+  },
+  "options": [
+   {
+    "ar": "الربع",
+    "en": "One-quarter"
+   },
+   {
+    "ar": "الثمن",
+    "en": "One-eighth"
+   },
+   {
+    "ar": "النصف",
+    "en": "One-half"
+   },
+   {
+    "ar": "الثلث",
+    "en": "One-third"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "إذا توفي الزوج ولم يكن له فرع وارث من أولاده، فإن نصيب الزوجة (أو الزوجات مجتمعات) من تركته الربع، أما إذا كان له فرع وارث فيكون نصيبها الثمن.",
+   "en": "If a husband dies leaving no surviving children, the wife's (or wives' collective) share of his estate is one-quarter; if he has surviving children, her share becomes one-eighth."
+  },
+  "dalil": {
+   "ar": "سورة النساء، الآية 12.",
+   "en": "Surah al-Nisa', verse 12."
+  }
+ },
+ {
+  "id": "usra-038",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم يكون نصيب الزوج من ميراث زوجته المتوفاة إذا لم يكن لها فرع وارث؟",
+   "en": "What is the husband's share of inheritance from his deceased wife if she leaves no children (descendants)?"
+  },
+  "options": [
+   {
+    "ar": "النصف",
+    "en": "One-half"
+   },
+   {
+    "ar": "الربع",
+    "en": "One-quarter"
+   },
+   {
+    "ar": "الثلث",
+    "en": "One-third"
+   },
+   {
+    "ar": "الثمن",
+    "en": "One-eighth"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "إذا توفيت الزوجة ولم يكن لها فرع وارث من أولادها، فإن نصيب الزوج من تركتها النصف، أما إذا كان لها فرع وارث فيكون نصيبه الربع.",
+   "en": "If a wife dies leaving no surviving children, the husband's share of her estate is one-half; if she has surviving children, his share becomes one-quarter."
+  },
+  "dalil": {
+   "ar": "سورة النساء، الآية 12.",
+   "en": "Surah al-Nisa', verse 12."
+  }
+ },
+ {
+  "id": "usra-039",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "هل تجب نفقة المرأة المطلقة طلاقًا بائنًا على مطلقها إذا كانت حاملًا؟",
+   "en": "Is maintenance (nafaqah) obligatory for a woman given an irrevocable (ba'in) divorce, if she is pregnant?"
+  },
+  "options": [
+   {
+    "ar": "نعم، تجب نفقتها حتى تضع حملها",
+    "en": "Yes, her maintenance remains obligatory until she delivers her child"
+   },
+   {
+    "ar": "لا تجب لها أي نفقة بعد البينونة مطلقًا",
+    "en": "No, no maintenance at all is owed to her after the irrevocable divorce"
+   },
+   {
+    "ar": "تجب نفقتها لمدة شهر واحد فقط",
+    "en": "Her maintenance is owed for only one month"
+   },
+   {
+    "ar": "تسقط نفقتها إذا كانت موسرة",
+    "en": "Her maintenance is waived if she is financially well-off"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "المطلقة طلاقًا بائنًا غير الحامل لا تجب لها نفقة عند جمهور الفقهاء إلا السكنى، أما إذا كانت حاملًا فتجب لها النفقة حتى تضع حملها، لقوله تعالى: {وَإِن كُنَّ أُولَاتِ حَمْلٍ فَأَنفِقُوا عَلَيْهِنَّ حَتَّىٰ يَضَعْنَ حَمْلَهُنَّ}.",
+   "en": "A woman given an irrevocable divorce who is not pregnant is not owed maintenance by the majority of jurists (only housing), but if she is pregnant, her maintenance remains obligatory until she delivers her child, as stated in the Quran: 'and if they are pregnant, spend on them until they deliver their burden.'"
+  },
+  "dalil": {
+   "ar": "سورة الطلاق، الآية 6.",
+   "en": "Surah al-Talaq, verse 6."
+  }
+ },
+ {
+  "id": "usra-040",
+  "cat": "usra",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم نفقة وسكنى المرأة المطلقة طلاقًا رجعيًا أثناء فترة عدتها؟",
+   "en": "What is the ruling on maintenance and housing for a woman given a revocable (raj'i) divorce during her iddah period?"
+  },
+  "options": [
+   {
+    "ar": "واجبتان على الزوج لأنها في حكم الزوجية",
+    "en": "Both are obligatory upon the husband, since she is still legally considered his wife"
+   },
+   {
+    "ar": "غير واجبتين لأنها صارت أجنبية عنه",
+    "en": "Neither is obligatory, since she has become a stranger to him"
+   },
+   {
+    "ar": "واجبة النفقة فقط دون السكنى",
+    "en": "Only maintenance is obligatory, not housing"
+   },
+   {
+    "ar": "تجب فقط إذا طلبتها المرأة",
+    "en": "They are owed only if the woman requests them"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "المطلقة طلاقًا رجعيًا في حكم الزوجة ما دامت في العدة، فتجب لها النفقة والسكنى على زوجها كما كانت قبل الطلاق، لأن الطلاق الرجعي لا ينهي الزوجية إلا بانقضاء العدة دون مراجعة.",
+   "en": "A woman given a revocable divorce is still legally considered her husband's wife as long as she is in her iddah, so maintenance and housing remain obligatory upon him just as before the divorce, since a revocable divorce does not end the marriage until the iddah expires without reconciliation."
+  },
+  "dalil": {
+   "ar": "سورة الطلاق، الآية 1 وآية 6.",
+   "en": "Surah al-Talaq, verses 1 and 6."
+  }
+ },
+ {
+  "id": "adab-021",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "من الذي يبدأ بالسلام بحسب الهدي النبوي: الراكب أم الماشي؟",
+   "en": "According to the prophetic guidance, who initiates the greeting (salam): the one riding or the one walking?"
+  },
+  "options": [
+   {
+    "ar": "الراكب يسلم على الماشي",
+    "en": "The one riding greets the one walking"
+   },
+   {
+    "ar": "الماشي يسلم على الراكب",
+    "en": "The one walking greets the one riding"
+   },
+   {
+    "ar": "لا فرق بينهما في البدء بالسلام",
+    "en": "There is no difference; either may begin"
+   },
+   {
+    "ar": "يسلم الأكبر سنًا على الأصغر فقط",
+    "en": "Only the elder greets the younger, regardless"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب السلام أن يبدأ الراكب بالسلام على الماشي، والماشي على القاعد، والقليل على الكثير، وذلك لما ورد في الحديث الشريف من ترتيب هذه الأحوال.",
+   "en": "Among the etiquettes of greeting is that the one riding initiates the salam to the one walking, the one walking to the one sitting, and the smaller group to the larger one, as stated in the hadith ordering these situations."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «يسلم الراكب على الماشي، والماشي على القاعد، والقليل على الكثير».",
+   "en": "Narrated by al-Bukhari and Muslim: 'The rider greets the walker, the walker greets the one sitting, and the smaller group greets the larger group.'"
+  }
+ },
+ {
+  "id": "adab-022",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما السنة في الأكل من حيث اليد والموضع الذي يبدأ منه الآكل في الصحن المشترك؟",
+   "en": "What is the recommended practice regarding which hand to eat with, and where in a shared dish one should begin eating?"
+  },
+  "options": [
+   {
+    "ar": "الأكل باليد اليمنى، والبدء مما يلي الآكل",
+    "en": "Eating with the right hand, and starting from what is nearest to oneself"
+   },
+   {
+    "ar": "الأكل بأي يد، والبدء من وسط الصحن",
+    "en": "Eating with either hand, starting from the middle of the dish"
+   },
+   {
+    "ar": "الأكل باليد اليسرى تحديدًا",
+    "en": "Eating specifically with the left hand"
+   },
+   {
+    "ar": "البدء دائمًا من أبعد موضع في الصحن",
+    "en": "Always starting from the farthest point of the dish"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "علّم النبي ﷺ عمر بن أبي سلمة رضي الله عنه آداب الأكل فقال له: «يا غلام، سمِّ الله، وكل بيمينك، وكل مما يليك»، فدلّ ذلك على الأكل باليمين والبدء مما يقرب من الآكل لا من وسط الصحن.",
+   "en": "The Prophet ﷺ taught 'Umar ibn Abi Salamah the etiquettes of eating, saying: 'O boy, say Bismillah, eat with your right hand, and eat from what is nearest to you,' indicating that one should eat with the right hand and begin from the part of the dish closest to oneself, not the middle."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم عن عمر بن أبي سلمة.",
+   "en": "Narrated by al-Bukhari and Muslim, on the authority of 'Umar ibn Abi Salamah."
+  }
+ },
+ {
+  "id": "adab-023",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما هو الدعاء المعروف بـ«كفارة المجلس» الذي يُستحب قوله عند القيام من مجلس؟",
+   "en": "What is the supplication known as 'kaffarat al-majlis' (the expiation of a gathering), recommended upon leaving a gathering?"
+  },
+  "options": [
+   {
+    "ar": "سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك",
+    "en": "'Glory be to You, O Allah, and praise; I bear witness there is no god but You; I seek Your forgiveness and turn to You in repentance'"
+   },
+   {
+    "ar": "اللهم صل على محمد وآل محمد فقط",
+    "en": "'O Allah, send blessings upon Muhammad and his family' only"
+   },
+   {
+    "ar": "ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة",
+    "en": "'Our Lord, give us good in this world and good in the Hereafter'"
+   },
+   {
+    "ar": "اللهم إني أسألك العفو والعافية",
+    "en": "'O Allah, I ask You for pardon and well-being'"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب الجلوس في المجالس أن يختم الإنسان مجلسه بهذا الدعاء، وقد ورد في الحديث أن من قاله في مجلس فيه لغط كُفّر عنه ما كان في ذلك المجلس.",
+   "en": "Among the etiquettes of gatherings is that one closes it with this supplication; it is reported in hadith that whoever says it in a gathering with idle talk will have that gathering's faults expiated."
+  },
+  "dalil": {
+   "ar": "رواه أبو داود والترمذي وصححه الألباني.",
+   "en": "Narrated by Abu Dawud and al-Tirmidhi, graded sound by al-Albani."
+  }
+ },
+ {
+  "id": "adab-024",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم عدد الأيام التي تُعتبر فيها إكرام الضيف بالضيافة الخاصة واجبًا أو مؤكدًا بحسب الحديث، قبل أن تصير الزيادة صدقة؟",
+   "en": "According to the hadith, for how many days is special hospitality toward a guest emphasized, before any additional days become a form of charity?"
+  },
+  "options": [
+   {
+    "ar": "ثلاثة أيام",
+    "en": "Three days"
+   },
+   {
+    "ar": "يوم واحد فقط",
+    "en": "One day only"
+   },
+   {
+    "ar": "سبعة أيام",
+    "en": "Seven days"
+   },
+   {
+    "ar": "أربعون يومًا",
+    "en": "Forty days"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ورد في الحديث أن الضيافة الخاصة بإكرام الضيف تكون ثلاثة أيام، وما زاد على ذلك فهو صدقة من المضيف، وهذا يدل على الحث على إكرام الضيف مع عدم التكلف الدائم.",
+   "en": "It is reported in hadith that special hospitality toward a guest lasts three days, and anything beyond that is considered charity from the host, indicating encouragement to honor guests without continuous obligation."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «ضيافته ثلاثة أيام، وجائزته يوم وليلة، ولا يحل له أن يثوي عنده حتى يحرجه».",
+   "en": "Narrated by al-Bukhari and Muslim: 'His hospitality is three days, and his provision for the journey is a day and a night, and it is not lawful for him to stay with his host so long that he burdens him.'"
+  }
+ },
+ {
+  "id": "adab-025",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "كم مرة يُستحب الاستئذان (طرق الباب أو النداء) قبل دخول بيت الغير بحسب الهدي النبوي؟",
+   "en": "According to prophetic guidance, how many times is it recommended to seek permission (knock or call out) before entering someone else's house?"
+  },
+  "options": [
+   {
+    "ar": "ثلاث مرات، فإن لم يؤذن له انصرف",
+    "en": "Three times; if not granted permission, he should leave"
+   },
+   {
+    "ar": "مرة واحدة فقط ثم يدخل",
+    "en": "Only once, then enter"
+   },
+   {
+    "ar": "خمس مرات متتالية",
+    "en": "Five consecutive times"
+   },
+   {
+    "ar": "يدخل مباشرة إن كان البيت مفتوحًا",
+    "en": "Enter directly if the door is open"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "علّم النبي ﷺ أن الاستئذان يكون ثلاث مرات، فإن أُذن له دخل، وإلا رجع ولم يُلحّ، احترامًا لخصوصية أهل البيت.",
+   "en": "The Prophet ﷺ taught that seeking permission to enter should be done three times; if granted, one enters, and if not, one should leave without insisting, out of respect for the household's privacy."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «الاستئذان ثلاث، فإن أُذن لك وإلا فارجع».",
+   "en": "Narrated by al-Bukhari and Muslim: 'Seeking permission is three times; if you are given permission, [enter], otherwise go back.'"
+  }
+ },
+ {
+  "id": "adab-026",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ماذا يقول من يسمع العاطس إذا حمد الله بعد عطاسه؟",
+   "en": "What does a person who hears someone sneeze say, once the sneezer has praised Allah (said Alhamdulillah)?"
+  },
+  "options": [
+   {
+    "ar": "يرحمك الله",
+    "en": "Yarhamuk Allah (May Allah have mercy on you)"
+   },
+   {
+    "ar": "بارك الله فيك",
+    "en": "Barak Allahu fik (May Allah bless you)"
+   },
+   {
+    "ar": "صلى الله عليك",
+    "en": "Salla Allahu 'alayk (May Allah send blessings upon you)"
+   },
+   {
+    "ar": "حفظك الله ورعاك",
+    "en": "Hafizak Allah wa ra'ak (May Allah protect and watch over you)"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب العطاس أن يحمد الله العاطس، فيُستحب لمن سمعه أن يقول له: «يرحمك الله»، فيرد عليه العاطس بقوله: «يهديكم الله ويصلح بالكم».",
+   "en": "Among the etiquettes of sneezing is that the sneezer praises Allah, and it is recommended for whoever hears them to respond with 'Yarhamuk Allah' (may Allah have mercy on you), to which the sneezer replies, 'Yahdikum Allah wa yuslihu balakum' (may Allah guide you and set your affairs right)."
+  },
+  "dalil": {
+   "ar": "رواه البخاري: «إذا عطس أحدكم فليقل: الحمد لله، وليقل له أخوه أو صاحبه: يرحمك الله».",
+   "en": "Narrated by al-Bukhari: 'If one of you sneezes, let him say al-hamdu lillah, and let his brother or companion say to him: Yarhamuk Allah.'"
+  }
+ },
+ {
+  "id": "adab-027",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الحكم الوارد في الحديث بشأن السفر منفردًا بلا رفقة؟",
+   "en": "What does the hadith say regarding traveling alone without companions?"
+  },
+  "options": [
+   {
+    "ar": "النهي عن السفر منفردًا والحث على اصطحاب رفقة",
+    "en": "It discourages traveling alone and encourages having companions"
+   },
+   {
+    "ar": "لا بأس بالسفر منفردًا في كل الأحوال",
+    "en": "There is no issue at all with traveling alone"
+   },
+   {
+    "ar": "يُستحب السفر منفردًا لمن أراد الخلوة",
+    "en": "Traveling alone is recommended for one who wants solitude"
+   },
+   {
+    "ar": "يجب السفر منفردًا إذا كانت المسافة قصيرة",
+    "en": "Traveling alone is obligatory if the distance is short"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ورد النهي عن سفر الرجل وحده دون رفقة، وذلك لما في الانفراد من مخاطر وضعف في مواجهة الطوارئ، وحثّ النبي ﷺ على اصطحاب الرفقة في السفر.",
+   "en": "There is a prohibition reported against a man traveling entirely alone without companions, due to the risks and vulnerability that solitude entails in emergencies, and the Prophet ﷺ encouraged traveling with companions."
+  },
+  "dalil": {
+   "ar": "رواه البخاري: «لو يعلم الناس ما في الوحدة ما علمت ما أعلم، ما سار راكب بليل وحده».",
+   "en": "Narrated by al-Bukhari: 'If people knew what I know about traveling alone, no rider would travel alone at night.'"
+  }
+ },
+ {
+  "id": "adab-028",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم «الإسبال» (إسبال الثوب أسفل الكعبين) إذا كان بدافع الكبر والخيلاء؟",
+   "en": "What is the ruling on isbal (letting one's garment hang below the ankles) when done out of pride and arrogance?"
+  },
+  "options": [
+   {
+    "ar": "أشد تحريمًا وأعظم إثمًا من الإسبال بلا قصد الكبر",
+    "en": "It is more severely forbidden and a greater sin than isbal without the intention of pride"
+   },
+   {
+    "ar": "مباح مطلقًا في كل الأحوال",
+    "en": "It is permissible absolutely in all cases"
+   },
+   {
+    "ar": "مكروه كراهة خفيفة فقط لا أكثر",
+    "en": "It is only mildly disliked and nothing more"
+   },
+   {
+    "ar": "لا يختلف حكمه عن الإسبال بلا كبر",
+    "en": "Its ruling does not differ from isbal without pride"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "إسبال الثوب أسفل الكعبين منهي عنه عمومًا، لكنه يشتد تحريمه إذا كان بدافع الكبر والخيلاء، لحديث: «من جرّ ثوبه خيلاء لم ينظر الله إليه يوم القيامة»، أما الإسبال بلا قصد الكبر فمحل خلاف بين أهل العلم في شدة حكمه.",
+   "en": "Letting one's garment hang below the ankles is generally prohibited, but it becomes more severely forbidden when done out of pride and arrogance, based on the hadith: 'Whoever drags his garment out of pride, Allah will not look at him on the Day of Resurrection.' Isbal without the intention of pride is a matter of differing severity among scholars."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «من جرّ ثوبه خيلاء لم ينظر الله إليه يوم القيامة».",
+   "en": "Narrated by al-Bukhari and Muslim: 'Whoever drags his garment out of pride, Allah will not look at him on the Day of Resurrection.'"
+  }
+ },
+ {
+  "id": "adab-029",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما السنة في وضعية النوم التي كان النبي ﷺ يفعلها عند الاضطجاع للنوم؟",
+   "en": "What is the sunnah sleeping position the Prophet ﷺ practiced when lying down to sleep?"
+  },
+  "options": [
+   {
+    "ar": "النوم على الجانب الأيمن",
+    "en": "Sleeping on the right side"
+   },
+   {
+    "ar": "النوم على البطن",
+    "en": "Sleeping on the stomach"
+   },
+   {
+    "ar": "النوم على الجانب الأيسر",
+    "en": "Sleeping on the left side"
+   },
+   {
+    "ar": "النوم مستلقيًا على الظهر دائمًا",
+    "en": "Always sleeping flat on one's back"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "كان من هدي النبي ﷺ أن ينام على جنبه الأيمن واضعًا يده تحت خده، وقد أرشد إلى ذلك البراء بن عازب رضي الله عنه عند تعليمه دعاء النوم.",
+   "en": "It was the Prophet's ﷺ practice to sleep on his right side with his hand placed under his cheek, as he instructed al-Bara' ibn 'Azib when teaching him the supplication to say before sleeping."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم في حديث البراء بن عازب.",
+   "en": "Narrated by al-Bukhari and Muslim in the hadith of al-Bara' ibn 'Azib."
+  }
+ },
+ {
+  "id": "adab-030",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الأدب الوارد في الحديث بشأن التثاؤب؟",
+   "en": "What etiquette is mentioned in the hadith regarding yawning?"
+  },
+  "options": [
+   {
+    "ar": "كظمه ما استطاع ووضع اليد على الفم",
+    "en": "Suppressing it as much as possible and covering the mouth with the hand"
+   },
+   {
+    "ar": "إصدار صوت عالٍ عند التثاؤب",
+    "en": "Making a loud sound while yawning"
+   },
+   {
+    "ar": "عدم تغطية الفم مطلقًا",
+    "en": "Never covering the mouth at all"
+   },
+   {
+    "ar": "التثاؤب بصوت مسموع للتنبيه",
+    "en": "Yawning audibly to alert others"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "أرشد النبي ﷺ إلى كظم التثاؤب ما استطاع الإنسان ووضع يده على فمه عند حدوثه، لأن التثاؤب يُنسب إلى الشيطان وينبغي مدافعته، بخلاف العطاس الذي يحبه الله.",
+   "en": "The Prophet ﷺ guided people to suppress yawning as much as possible and to cover the mouth with the hand when it occurs, since yawning is attributed to Satan and should be resisted, unlike sneezing which Allah loves."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «إذا تثاءب أحدكم فليمسك بيده على فيه، فإن الشيطان يدخل».",
+   "en": "Narrated by al-Bukhari and Muslim: 'If one of you yawns, let him put his hand over his mouth, for the devil enters [the open mouth].'"
+  }
+ },
+ {
+  "id": "adab-031",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "من أدعية عيادة المريض الواردة عن النبي ﷺ: «أسأل الله العظيم رب العرش العظيم أن...»؟",
+   "en": "Among the supplications for visiting the sick narrated from the Prophet ﷺ: 'I ask Allah the Mighty, Lord of the Mighty Throne, to...'?"
+  },
+  "options": [
+   {
+    "ar": "يشفيك",
+    "en": "heal you"
+   },
+   {
+    "ar": "يطيل عمرك دون شفاء",
+    "en": "lengthen your life without healing"
+   },
+   {
+    "ar": "يرزقك مالًا وفيرًا",
+    "en": "grant you abundant wealth"
+   },
+   {
+    "ar": "ينسيك مرضك فقط",
+    "en": "simply make you forget your illness"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "من آداب عيادة المريض الدعاء له بالشفاء، وقد ورد عن النبي ﷺ أنه كان يقول لمن يعوده: «أسأل الله العظيم رب العرش العظيم أن يشفيك» سبع مرات إن لم يكن المريض في أجله.",
+   "en": "Among the etiquettes of visiting the sick is supplicating for their healing; it is reported that the Prophet ﷺ would say to whoever he visited: 'I ask Allah the Mighty, Lord of the Mighty Throne, to heal you,' seven times, if the sick person's appointed time had not come."
+  },
+  "dalil": {
+   "ar": "رواه أبو داود والترمذي وصححه الألباني.",
+   "en": "Narrated by Abu Dawud and al-Tirmidhi, graded sound by al-Albani."
+  }
+ },
+ {
+  "id": "adab-032",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الحكم الفقهي للشرب قائمًا بالنظر إلى مجموع الأحاديث الواردة في المسألة؟",
+   "en": "Taking the hadiths on the matter together, what is the fiqh ruling on drinking while standing?"
+  },
+  "options": [
+   {
+    "ar": "مكروه كراهة تنزيه عند الجمهور لا تحريم، مع ثبوت فعله أحيانًا للحاجة",
+    "en": "It is only mildly disliked (not forbidden) according to the majority, while it is established that the Prophet ﷺ did it occasionally out of necessity"
+   },
+   {
+    "ar": "محرم تحريمًا قطعيًا بإجماع العلماء",
+    "en": "It is absolutely and unanimously forbidden by all scholars"
+   },
+   {
+    "ar": "مستحب دائمًا في كل الأحوال",
+    "en": "It is always recommended in every situation"
+   },
+   {
+    "ar": "واجب في المناسبات الرسمية فقط",
+    "en": "It is obligatory only on formal occasions"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "وردت أحاديث تنهى عن الشرب قائمًا، وأحاديث أخرى تثبت أن النبي ﷺ شرب قائمًا من ماء زمزم، فجمع العلماء بين الأدلة بأن الأفضل الشرب قاعدًا، وأن الشرب قائمًا مكروه كراهة تنزيه لا تحريم.",
+   "en": "Some hadiths prohibit drinking while standing, while others establish that the Prophet ﷺ drank Zamzam water while standing; scholars reconciled the evidence by concluding that drinking while seated is preferable, while drinking standing is only mildly disliked, not forbidden."
+  },
+  "dalil": {
+   "ar": "رواه مسلم في النهي عن الشرب قائمًا، والبخاري في شربه ﷺ قائمًا من زمزم.",
+   "en": "Narrated by Muslim regarding the prohibition on drinking while standing, and by al-Bukhari regarding the Prophet's ﷺ drinking Zamzam while standing."
+  }
+ },
+ {
+  "id": "adab-033",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم «النميمة» (نقل الكلام بين الناس بقصد الإفساد) في الآداب الإسلامية؟",
+   "en": "What is the ruling on 'namimah' (talebearing — carrying words between people with the intent to cause discord) in Islamic etiquette?"
+  },
+  "options": [
+   {
+    "ar": "من كبائر الذنوب المحرمة التي تمنع صاحبها من الجنة",
+    "en": "One of the major forbidden sins that bars its doer from Paradise"
+   },
+   {
+    "ar": "مكروهة كراهة خفيفة فقط",
+    "en": "Only mildly disliked"
+   },
+   {
+    "ar": "جائزة إذا كانت بقصد الإصلاح بين الناس",
+    "en": "Permissible if intended to reconcile people"
+   },
+   {
+    "ar": "لا حرج فيها إن كان الكلام صحيحًا",
+    "en": "No issue at all as long as what is said is true"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "النميمة من كبائر الذنوب، وقد ورد في الحديث أن النبي ﷺ مرّ بقبرين فقال إن صاحبيهما يعذبان، وما يعذبان في كبير، أما أحدهما فكان يمشي بالنميمة، ودلّ هذا على شدة خطرها وتحريمها.",
+   "en": "Namimah is among the major sins; it is reported in hadith that the Prophet ﷺ passed by two graves and said their occupants were being punished, and it was not for something difficult to avoid — one of them used to spread gossip among people — indicating the gravity and prohibition of this act."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم في حديث تعذيب صاحبي القبرين.",
+   "en": "Narrated by al-Bukhari and Muslim in the hadith of the punishment of the two grave occupants."
+  }
+ },
+ {
+  "id": "adab-034",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم إقامة الشخص من مجلسه ليجلس فيه مكانه؟",
+   "en": "What is the ruling on making someone get up from their seat so one can sit in their place?"
+  },
+  "options": [
+   {
+    "ar": "منهي عنه، ولكن يجوز للجالس أن يتفسح أو يوسع لمن يأتي",
+    "en": "It is prohibited, though the one seated may voluntarily make room or shift to accommodate a newcomer"
+   },
+   {
+    "ar": "جائز مطلقًا بلا كراهة",
+    "en": "It is absolutely permissible without any dislike"
+   },
+   {
+    "ar": "واجب على الجالس أن يقوم لكل قادم",
+    "en": "It is obligatory for a seated person to stand up for every newcomer"
+   },
+   {
+    "ar": "يختص هذا الحكم بالمساجد فقط",
+    "en": "This ruling applies only inside mosques"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "نهى النبي ﷺ أن يُقيم الرجل أخاه من مجلسه ثم يجلس فيه، احترامًا لسبقه إلى المكان، لكن يُستحب للجالس أن يتفسح لإخوانه طواعية دون إلزام.",
+   "en": "The Prophet ﷺ prohibited a person from making their brother get up from his seat in order to sit there themselves, out of respect for the one who arrived first, though it is recommended that a seated person voluntarily make room for others without being compelled to."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «لا يقيم الرجل الرجل من مجلسه ثم يجلس فيه».",
+   "en": "Narrated by al-Bukhari and Muslim: 'No man should make another get up from his seat in order to sit in it.'"
+  }
+ },
+ {
+  "id": "adab-035",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "عند السير في الطريق مع شخص له مكانة كبيرة كالعالم أو الوالد، أي جانب يُستحب أن يمشي فيه الأدنى غالبًا من باب التأدب لا الوجوب؟",
+   "en": "When walking with someone of great standing, such as a scholar or a parent, which side is it generally considered courteous for the junior person to walk on, out of respect (not obligation)?"
+  },
+  "options": [
+   {
+    "ar": "عن يسار الأكبر مع تقديمه قليلًا أو السير خلفه إكرامًا له",
+    "en": "To his left, slightly behind him, or walking behind him out of respect"
+   },
+   {
+    "ar": "يتقدمه دائمًا بخطوات كثيرة",
+    "en": "Always walking many steps ahead of him"
+   },
+   {
+    "ar": "يمشي أمامه مستقبلًا وجهه",
+    "en": "Walking in front of him facing him"
+   },
+   {
+    "ar": "لا فرق ولا أدب خاص في ذلك",
+    "en": "There is no particular etiquette in this regard at all"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "من مظاهر الأدب مع أهل الفضل كالعلماء والوالدين عدم التقدم عليهم في المشي دون حاجة، بل يُستحب السير خلفهم أو إلى جانبهم مع تقديمهم، تعظيمًا لمكانتهم، وقد وردت آثار تدل على تأدب الصحابة مع النبي ﷺ في مشيهم.",
+   "en": "Among the manifestations of respect toward people of standing, such as scholars and parents, is not walking ahead of them without need, but rather walking behind them or beside them while giving them precedence, out of reverence for their status, as reflected in reports of how the Companions walked with the Prophet ﷺ."
+  },
+  "dalil": {
+   "ar": "من الآداب المستفادة من سيرة الصحابة مع النبي ﷺ في كتب الشمائل.",
+   "en": "Derived from reports of the Companions' conduct with the Prophet ﷺ found in books of prophetic characteristics (shama'il)."
+  }
+ },
+ {
+  "id": "adab-036",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الأدب الوارد بشأن الوقوف عند طرق باب أحد لطلب الإذن بالدخول؟",
+   "en": "What etiquette is mentioned regarding how one should stand when knocking on someone's door to seek permission to enter?"
+  },
+  "options": [
+   {
+    "ar": "ألا يستقبل الباب بوجهه بل يقف إلى جانبه الأيمن أو الأيسر",
+    "en": "Not facing the door directly, but standing to its right or left side"
+   },
+   {
+    "ar": "الوقوف مباشرة أمام الباب مستقبلًا له",
+    "en": "Standing directly facing the door"
+   },
+   {
+    "ar": "النظر من خلال الباب قبل الطرق",
+    "en": "Peering through the door before knocking"
+   },
+   {
+    "ar": "الدخول مباشرة دون طرق إذا كان قريبًا من أهل البيت",
+    "en": "Entering directly without knocking if one is close to the household"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "كان من هدي النبي ﷺ أنه إذا أتى باب قوم لم يستقبله استقبالًا، بل يأتي من ركنه الأيمن أو الأيسر، محافظة على خصوصية أهل البيت وعدم النظر إلى داخله قبل الإذن.",
+   "en": "It was the Prophet's ﷺ practice that when he came to someone's door, he would not stand directly facing it, but rather to its right or left corner, preserving the household's privacy and avoiding looking inside before being granted permission."
+  },
+  "dalil": {
+   "ar": "رواه أبو داود: «كان إذا أتى باب قوم لم يستقبل الباب من تلقاء وجهه، ولكن من ركنه الأيمن أو الأيسر».",
+   "en": "Narrated by Abu Dawud: 'When he came to the door of a people, he would not face the door directly, but would stand at its right or left corner.'"
+  }
+ },
+ {
+  "id": "adab-037",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما حكم النفخ في الطعام أو الشراب لتبريده بحسب ما ورد في الحديث؟",
+   "en": "What is the ruling on blowing into food or drink to cool it, according to what is reported in the hadith?"
+  },
+  "options": [
+   {
+    "ar": "منهي عنه",
+    "en": "It is prohibited"
+   },
+   {
+    "ar": "مستحب لتسريع التبريد",
+    "en": "It is recommended to speed up cooling"
+   },
+   {
+    "ar": "واجب عند الحرارة الشديدة فقط",
+    "en": "It is obligatory only in cases of extreme heat"
+   },
+   {
+    "ar": "لا حكم خاصًا له في الشرع",
+    "en": "There is no specific ruling on it in Sharia"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ورد النهي عن النفخ في الطعام أو الشراب، لما في ذلك من احتمال تلويثه بالريق أو الرائحة، وأُرشد بدلًا من ذلك إلى الصبر حتى يبرد الطعام أو الشراب بنفسه.",
+   "en": "There is a reported prohibition against blowing into food or drink, due to the possibility of contaminating it with saliva or odor; instead, one is directed to wait patiently until the food or drink cools on its own."
+  },
+  "dalil": {
+   "ar": "رواه الترمذي وأبو داود: «نهى النبي ﷺ أن يُتنفس في الإناء أو يُنفخ فيه».",
+   "en": "Narrated by al-Tirmidhi and Abu Dawud: 'The Prophet ﷺ forbade breathing into a vessel or blowing into it.'"
+  }
+ },
+ {
+  "id": "adab-038",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الدعاء المأثور عند ركوب وسيلة السفر (دعاء السفر)؟",
+   "en": "What is the supplication traditionally recited when boarding a means of transportation for travel (the travel supplication)?"
+  },
+  "options": [
+   {
+    "ar": "سبحان الذي سخر لنا هذا وما كنا له مقرنين وإنا إلى ربنا لمنقلبون",
+    "en": "'Glory be to Him who has subjected this to us, and we could not have done it [by] ourselves, and indeed to our Lord we will return'"
+   },
+   {
+    "ar": "اللهم إني أسألك العلم النافع فقط",
+    "en": "'O Allah, I ask You for beneficial knowledge' alone"
+   },
+   {
+    "ar": "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
+    "en": "'Our Lord, do not blame us if we forget or err'"
+   },
+   {
+    "ar": "اللهم اجعل هذا البلد آمنًا",
+    "en": "'O Allah, make this city secure'"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "علّم النبي ﷺ أصحابه أن يقولوا عند ركوب الدابة أو وسيلة السفر هذا الدعاء المأخوذ من قوله تعالى في سورة الزخرف، إقرارًا بنعمة الله في تسخير وسائل السفر وتذكرًا للمعاد.",
+   "en": "The Prophet ﷺ taught his Companions to recite this supplication, drawn from the Quranic verses in Surah al-Zukhruf, when mounting an animal or boarding any means of travel, acknowledging Allah's favor in subjecting means of transport and remembering the return to Him."
+  },
+  "dalil": {
+   "ar": "رواه مسلم وأبو داود، وأصل الدعاء من سورة الزخرف، الآيتين 13-14.",
+   "en": "Narrated by Muslim and Abu Dawud; the supplication's origin is Surah al-Zukhruf, verses 13-14."
+  }
+ },
+ {
+  "id": "adab-039",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الموقف الراجح عند جمهور الفقهاء بشأن ابتداء غير المسلم بالسلام؟",
+   "en": "What is the predominant position among the majority of jurists regarding initiating the Islamic greeting (salam) with a non-Muslim?"
+  },
+  "options": [
+   {
+    "ar": "عدم ابتدائه بالسلام، مع جواز الرد عليه بـ«وعليكم» إن سلّم",
+    "en": "Not initiating it with the full salam, while it is permissible to respond with just 'wa alaykum' if they greet first"
+   },
+   {
+    "ar": "ابتداؤه بالسلام الكامل كالمسلم تمامًا",
+    "en": "Initiating the full salam with them exactly as with a Muslim"
+   },
+   {
+    "ar": "تحريم أي تحية له مطلقًا ولو بكلام مباح آخر",
+    "en": "Prohibiting any form of greeting whatsoever, even other permissible speech"
+   },
+   {
+    "ar": "وجوب تجاهله تمامًا دون أي رد",
+    "en": "Being obligated to ignore them entirely without any response"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "ذهب جمهور الفقهاء إلى عدم ابتداء غير المسلم بتحية الإسلام الكاملة «السلام عليكم»، عملًا بحديث النهي عن ابتدائهم بالسلام، مع جواز الرد عليه بقول «وعليكم» فقط إذا سلّم هو أولًا.",
+   "en": "The majority of jurists held that one should not initiate the full Islamic greeting 'al-salamu 'alaykum' with a non-Muslim, based on the hadith prohibiting initiating greetings with them, while it is permissible to respond only with 'wa 'alaykum' if they greet first."
+  },
+  "dalil": {
+   "ar": "رواه البخاري ومسلم: «لا تبدؤوا اليهود والنصارى بالسلام، وإذا لقيتموهم في طريق فاضطروهم إلى أضيقه».",
+   "en": "Narrated by al-Bukhari and Muslim: 'Do not initiate the greeting with Jews and Christians, and if you meet one of them on a road, force them to its narrowest part.'"
+  }
+ },
+ {
+  "id": "adab-040",
+  "cat": "adab",
+  "lvl": "hard",
+  "q": {
+   "ar": "ما الأدب الوارد في الحديث بشأن الجلوس بين اثنين في مجلس؟",
+   "en": "What etiquette is mentioned in the hadith regarding sitting between two people in a gathering?"
+  },
+  "options": [
+   {
+    "ar": "لا يجوز التفريق بين اثنين بالجلوس بينهما إلا بإذنهما",
+    "en": "It is not permissible to separate two people by sitting between them except with their permission"
+   },
+   {
+    "ar": "يجوز الجلوس بينهما دائمًا دون استئذان",
+    "en": "It is always permissible to sit between them without seeking permission"
+   },
+   {
+    "ar": "يُستحب الجلوس بينهما لتقريب المسافة",
+    "en": "It is recommended to sit between them to bring them closer"
+   },
+   {
+    "ar": "يختص هذا الأدب بالمجالس الرسمية فقط",
+    "en": "This etiquette applies only to formal gatherings"
+   }
+  ],
+  "ans": 0,
+  "shrh": {
+   "ar": "نهى النبي ﷺ أن يجلس الرجل بين اثنين دون إذنهما، لما في ذلك من تفريق قد يكرهانه أو مقاطعة لحديث خاص بينهما، إلا أن يأذنا له بذلك.",
+   "en": "The Prophet ﷺ prohibited a person from sitting between two people without their permission, because doing so might separate them in a way they dislike or interrupt a private conversation between them, unless they grant permission for it."
+  },
+  "dalil": {
+   "ar": "رواه أبو داود والترمذي: «لا يحل لرجل أن يفرّق بين اثنين إلا بإذنهما».",
+   "en": "Narrated by Abu Dawud and al-Tirmidhi: 'It is not lawful for a man to separate two people except with their permission.'"
+  }
  }
 ]

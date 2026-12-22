@@ -1,4 +1,4 @@
-const CACHE_NAME = "deen-quiz-cache-v5";
+const CACHE_NAME = "deen-quiz-cache-v6";
 const ASSETS = [
   "./",
   "./index.html",
