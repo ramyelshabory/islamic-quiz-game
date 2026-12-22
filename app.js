@@ -19,7 +19,8 @@
       btnStart: "ابدأ التحدي",
       btnStats: "إحصائياتي",
       btnSettings: "الإعدادات",
-      homeFooter: "نسخة ١٫٠",
+      homeFooter: "نسخة {v}",
+      homeFooterVersion: "١٫٠",
       categoriesTitle: "اختر التصنيف",
       levelsTitleDefault: "اختر المستوى",
       labelScore: "النقاط:",
@@ -91,7 +92,8 @@
       btnStart: "Start Challenge",
       btnStats: "My Stats",
       btnSettings: "Settings",
-      homeFooter: "Version 1.0",
+      homeFooter: "Version {v}",
+      homeFooterVersion: "1.0",
       categoriesTitle: "Choose a Category",
       levelsTitleDefault: "Choose a Level",
       labelScore: "Score:",
@@ -495,7 +497,9 @@
     setText("btn-start", t("btnStart"));
     setText("btn-stats", t("btnStats"));
     setText("btn-settings", t("btnSettings"));
-    setText("home-footer", t("homeFooter"));
+    document.getElementById("home-footer").innerHTML = fillTemplate(t("homeFooter"), {
+      v: `<span class="num-ltr">${t("homeFooterVersion")}</span>`,
+    });
     setText("categories-title", t("categoriesTitle"));
     setText("label-score", t("labelScore"));
     setText("btn-retry", t("btnRetry"));
