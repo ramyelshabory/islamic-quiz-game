@@ -76,7 +76,7 @@
       labelSound: "المؤثرات الصوتية",
       labelRoundSize: "عدد أسئلة الجولة الواحدة",
       btnResetProgress: "إعادة تعيين كل التقدم",
-      settingsNote: "تحدي الإيمان © 2026",
+      settingsNote: "تحدي الإيمان © {year}",
       confirmReset: "سيتم حذف كل تقدمك وإحصائياتك المحفوظة. متابعة؟",
       resetDone: "تم إعادة التعيين.",
       noQuestions: "لا توجد أسئلة بعد في هذا المستوى.",
@@ -148,7 +148,7 @@
       labelSound: "Sound Effects",
       labelRoundSize: "Questions per round",
       btnResetProgress: "Reset All Progress",
-      settingsNote: "Iman Challenge © 2026",
+      settingsNote: "Iman Challenge © {year}",
       confirmReset: "This will delete all your saved progress and stats. Continue?",
       resetDone: "Progress has been reset.",
       noQuestions: "No questions available yet for this level.",
@@ -157,78 +157,109 @@
     },
   };
 
+  // أيقونات خطية أصلية (SVG) بدل الإيموجي — لتظهر بشكل موحّد على كل الأجهزة
+  const ICONS = {
+    book: '<path d="M4 6c2-1.3 4.5-2 8-2s6 .7 8 2v12c-2-1.3-4.5-2-8-2s-6 .7-8 2V6z"/><path d="M12 4v14"/>',
+    mihrab: '<path d="M6 20V11c0-3.3 2.7-6 6-6s6 2.7 6 6v9"/><path d="M4 20h16"/><circle cx="12" cy="9" r="1.3"/>',
+    crescentStar: '<path d="M14.8 4.3a7.6 7.6 0 1 0 5 13.3A9 9 0 0 1 14.8 4.3z"/><path d="M18.6 3.4l.6 1.4 1.4.5-1.4.6-.6 1.4-.5-1.4-1.4-.6 1.4-.5z"/>',
+    lantern: '<circle cx="12" cy="2.6" r="0.9"/><path d="M12 3.6v2"/><path d="M9 6.8h6l1.3 2.4H7.7z"/><rect x="7.8" y="9.4" width="8.4" height="8.4" rx="2.2"/><path d="M7.8 12.6h8.4M7.8 15.8h8.4M12 9.4v8.4"/><path d="M10 19.9h4"/>',
+    sunburst: '<circle cx="12" cy="12" r="3"/><path d="M12 4v2.4M12 17.6V20M4 12h2.4M17.6 12H20M6.3 6.3l1.7 1.7M16 16l1.7 1.7M17.7 6.3L16 8M8 16l-1.7 1.7"/>',
+    scroll: '<path d="M6 4h9a3 3 0 0 1 3 3v12a2 2 0 0 1-2 2H9" /><path d="M6 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2" /><path d="M9 9h7M9 13h5"/>',
+    heart: '<path d="M12 21s-6.2-4.4-6.2-9.2a4 4 0 0 1 6.2-3.3 4 4 0 0 1 6.2 3.3C18.2 16.6 12 21 12 21z"/>',
+    columns: '<path d="M4 9l8-5 8 5"/><path d="M5 20h14"/><path d="M6 20V9M9.3 20V9M12 20V9M14.7 20V9M18 20V9"/>',
+    scale: '<path d="M12 3v15"/><path d="M8 21h8"/><path d="M5 8h14"/><path d="M5 8l-2.5 5a2.5 2.5 0 0 0 5 0L5 8z"/><path d="M19 8l-2.5 5a2.5 2.5 0 0 0 5 0L19 8z"/>',
+    medal: '<circle cx="12" cy="9" r="5"/><path d="M9 13.3L7 21l5-3 5 3-2-7.7"/>',
+    family: '<circle cx="8" cy="8" r="2.3"/><path d="M4 20v-2.6a4 4 0 0 1 8 0V20"/><circle cx="17" cy="9" r="1.9"/><path d="M14 20v-2.2a3.2 3.2 0 0 1 6 0V20"/>',
+    hands: '<path d="M3 13c2 3 4 4 9 4s7-1 9-4"/><path d="M6 13V9a2 2 0 0 1 4 0v2M14 11V9a2 2 0 0 1 4 0v4"/>',
+  };
+  function iconSvg(path) {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
+  }
+
   const CATEGORY_META = {
     prophets: {
       ar: { name: "قصص الأنبياء", desc: "رحلة مع أنبياء الله ورسله وقصصهم في القرآن" },
       en: { name: "Stories of the Prophets", desc: "A journey through the Prophets of Allah and their stories in the Quran" },
-      emoji: "📖",
-      accent: "linear-gradient(135deg, var(--green-700), var(--green-900))",
+      icon: iconSvg(ICONS.book),
+      accent: "#17916e",
+      accentSoft: "#5fd4ad",
     },
     fiqh: {
       ar: { name: "فقه العبادات", desc: "أحكام الصلاة والصيام والزكاة والحج والطهارة" },
       en: { name: "Fiqh of Worship", desc: "Rulings on prayer, fasting, zakat, hajj, and purification" },
-      emoji: "🕌",
-      accent: "linear-gradient(135deg, var(--gold-300), var(--gold-500))",
+      icon: iconSvg(ICONS.mihrab),
+      accent: "#c89a43",
+      accentSoft: "#f0d9a0",
     },
     quran: {
       ar: { name: "القرآن الكريم", desc: "أسماء السور، علوم القرآن، والقصص القرآني" },
       en: { name: "The Holy Quran", desc: "Surah names, Quranic sciences, and Quranic narratives" },
-      emoji: "🌙",
-      accent: "linear-gradient(135deg, #1e6f8a, #123c4a)",
+      icon: iconSvg(ICONS.crescentStar),
+      accent: "#2b6cb0",
+      accentSoft: "#7eb3e8",
     },
     seerah: {
       ar: { name: "السيرة النبوية", desc: "محطات من حياة النبي ﷺ منذ المولد حتى الهجرة والدعوة" },
       en: { name: "Prophetic Biography", desc: "Milestones from the life of the Prophet ﷺ, from birth through the Hijrah and the call to Islam" },
-      emoji: "🕋",
-      accent: "linear-gradient(135deg, #8a5a2e, #4a2e12)",
+      icon: iconSvg(ICONS.lantern),
+      accent: "#c07830",
+      accentSoft: "#eeb27a",
     },
     aqeedah: {
       ar: { name: "العقيدة", desc: "أركان الإيمان وأصول العقيدة الإسلامية" },
       en: { name: "Islamic Creed", desc: "The pillars of faith and the foundations of Islamic belief" },
-      emoji: "☪️",
-      accent: "linear-gradient(135deg, #6a3d9a, #3d1f5c)",
+      icon: iconSvg(ICONS.sunburst),
+      accent: "#7c5cc9",
+      accentSoft: "#b9a3ea",
     },
     hadith: {
       ar: { name: "الحديث الشريف", desc: "أحاديث النبي ﷺ وعلوم مصطلح الحديث" },
       en: { name: "Hadith", desc: "The sayings of the Prophet ﷺ and the sciences of hadith terminology" },
-      emoji: "📜",
-      accent: "linear-gradient(135deg, #2e8a6f, #164a3b)",
+      icon: iconSvg(ICONS.scroll),
+      accent: "#1fa3a3",
+      accentSoft: "#79d9d9",
     },
     akhlaq: {
       ar: { name: "الأخلاق والآداب", desc: "مكارم الأخلاق وآداب التعامل في الإسلام" },
       en: { name: "Ethics & Manners", desc: "Noble character and etiquette in Islamic teachings" },
-      emoji: "🌸",
-      accent: "linear-gradient(135deg, #d46a8a, #8a2e4a)",
+      icon: iconSvg(ICONS.heart),
+      accent: "#cc5f84",
+      accentSoft: "#eda9c0",
     },
     history: {
       ar: { name: "التاريخ الإسلامي", desc: "أحداث ورجال صنعوا تاريخ الأمة الإسلامية" },
       en: { name: "Islamic History", desc: "Events and figures that shaped the history of the Muslim ummah" },
-      emoji: "🏛️",
-      accent: "linear-gradient(135deg, #8a7a2e, #4a3f12)",
+      icon: iconSvg(ICONS.columns),
+      accent: "#8a7a3e",
+      accentSoft: "#d2c084",
     },
     muamalat: {
       ar: { name: "فقه المعاملات", desc: "أحكام البيوع والعقود والمعاملات المالية" },
       en: { name: "Fiqh of Transactions", desc: "Rulings on sales, contracts, and financial dealings" },
-      emoji: "🤝",
-      accent: "linear-gradient(135deg, #2e6a8a, #123c4a)",
+      icon: iconSvg(ICONS.scale),
+      accent: "#3f7693",
+      accentSoft: "#8cc0db",
     },
     aalam: {
       ar: { name: "أعلام المسلمين", desc: "علماء وقادة ورموز تركوا بصمتهم في تاريخ الإسلام" },
       en: { name: "Notable Muslims", desc: "Scholars, leaders, and figures who left their mark on Islamic history" },
-      emoji: "⭐",
-      accent: "linear-gradient(135deg, #a98a3e, #5c4a1f)",
+      icon: iconSvg(ICONS.medal),
+      accent: "#c9612e",
+      accentSoft: "#ef9f73",
     },
     usra: {
       ar: { name: "فقه الأسرة", desc: "أحكام الزواج والطلاق وحقوق الأسرة في الإسلام" },
       en: { name: "Family Fiqh", desc: "Rulings on marriage, divorce, and family rights in Islam" },
-      emoji: "👨‍👩‍👧‍👦",
-      accent: "linear-gradient(135deg, #3e8a5a, #1f5c35)",
+      icon: iconSvg(ICONS.family),
+      accent: "#5b6fc9",
+      accentSoft: "#a4b0ea",
     },
     adab: {
       ar: { name: "الآداب الإسلامية", desc: "آداب السلام والطعام والزيارة وحسن المعاملة" },
       en: { name: "Islamic Etiquette", desc: "The manners of greeting, eating, visiting, and good conduct" },
-      emoji: "🤲",
-      accent: "linear-gradient(135deg, #8a3e6a, #4a1f3c)",
+      icon: iconSvg(ICONS.hands),
+      accent: "#5f9e72",
+      accentSoft: "#a3d6b2",
     },
   };
   // خريطة الاسم العربي للتصنيف (كما في ملفات CSV الأصلية) إلى المعرّف الداخلي
@@ -485,7 +516,7 @@
     setText("label-sound", t("labelSound"));
     setText("label-round-size", t("labelRoundSize"));
     setText("btn-reset-progress", t("btnResetProgress"));
-    setText("settings-note", t("settingsNote"));
+    setText("settings-note", fillTemplate(t("settingsNote"), { year: toLocaleDigits(new Date().getFullYear()) }));
     updateRoundSizeOptions();
 
     document.querySelectorAll(".lang-switch button, .lang-switch-inline button").forEach((b) => {
@@ -532,8 +563,10 @@
       const info = meta[lang];
       const div = document.createElement("div");
       div.className = "cat-card";
+      div.style.setProperty("--cat-accent", meta.accent);
+      div.style.setProperty("--cat-accent-soft", meta.accentSoft);
       div.innerHTML = `
-        <div class="cat-emoji" style="background:${meta.accent}">${meta.emoji}</div>
+        <div class="cat-icon">${meta.icon}</div>
         <div class="cat-info"><h3>${info.name}</h3><p>${info.desc}</p></div>
         <div class="cat-arrow">‹</div>`;
       div.addEventListener("click", () => {
@@ -961,7 +994,7 @@
     const body = document.getElementById("stats-body");
     const keys = Object.keys(progress).filter((k) => !k.startsWith("__"));
     if (keys.length === 0) {
-      body.innerHTML = `<div class="stats-empty">${t("statsEmpty")}</div>`;
+      body.innerHTML = `<div class="stats-empty"><div class="stats-empty-icon">${iconSvg(ICONS.medal)}</div><div>${t("statsEmpty")}</div></div>`;
       return;
     }
     const totalGames = progress.__totalGames || 0;
