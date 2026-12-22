@@ -15,7 +15,7 @@
       dir: "rtl",
       htmlLang: "ar",
       homeTitle: "تحدي الإيمان",
-      homeSubtitle: "اختبر معلوماتك في قصص الأنبياء، فقه العبادات، والقرآن الكريم",
+      homeSubtitle: "اختبر معلوماتك في ١٢ تصنيفًا: السيرة والقرآن والحديث والفقه والعقيدة وغيرها",
       btnStart: "ابدأ التحدي",
       btnStats: "إحصائياتي",
       btnSettings: "الإعدادات",
@@ -86,7 +86,7 @@
       dir: "ltr",
       htmlLang: "en",
       homeTitle: "Iman Challenge",
-      homeSubtitle: "Test your knowledge of the Prophets' stories, Islamic jurisprudence, and the Holy Quran",
+      homeSubtitle: "Test your knowledge across 12 categories: Seerah, Quran, Hadith, Fiqh, Aqeedah, and more",
       btnStart: "Start Challenge",
       btnStats: "My Stats",
       btnSettings: "Settings",
@@ -174,12 +174,75 @@
       emoji: "🌙",
       accent: "linear-gradient(135deg, #1e6f8a, #123c4a)",
     },
+    seerah: {
+      ar: { name: "السيرة النبوية", desc: "محطات من حياة النبي ﷺ منذ المولد حتى الهجرة والدعوة" },
+      en: { name: "Prophetic Biography", desc: "Milestones from the life of the Prophet ﷺ, from birth through the Hijrah and the call to Islam" },
+      emoji: "🕋",
+      accent: "linear-gradient(135deg, #8a5a2e, #4a2e12)",
+    },
+    aqeedah: {
+      ar: { name: "العقيدة", desc: "أركان الإيمان وأصول العقيدة الإسلامية" },
+      en: { name: "Islamic Creed", desc: "The pillars of faith and the foundations of Islamic belief" },
+      emoji: "☪️",
+      accent: "linear-gradient(135deg, #6a3d9a, #3d1f5c)",
+    },
+    hadith: {
+      ar: { name: "الحديث الشريف", desc: "أحاديث النبي ﷺ وعلوم مصطلح الحديث" },
+      en: { name: "Hadith", desc: "The sayings of the Prophet ﷺ and the sciences of hadith terminology" },
+      emoji: "📜",
+      accent: "linear-gradient(135deg, #2e8a6f, #164a3b)",
+    },
+    akhlaq: {
+      ar: { name: "الأخلاق والآداب", desc: "مكارم الأخلاق وآداب التعامل في الإسلام" },
+      en: { name: "Ethics & Manners", desc: "Noble character and etiquette in Islamic teachings" },
+      emoji: "🌸",
+      accent: "linear-gradient(135deg, #d46a8a, #8a2e4a)",
+    },
+    history: {
+      ar: { name: "التاريخ الإسلامي", desc: "أحداث ورجال صنعوا تاريخ الأمة الإسلامية" },
+      en: { name: "Islamic History", desc: "Events and figures that shaped the history of the Muslim ummah" },
+      emoji: "🏛️",
+      accent: "linear-gradient(135deg, #8a7a2e, #4a3f12)",
+    },
+    muamalat: {
+      ar: { name: "فقه المعاملات", desc: "أحكام البيوع والعقود والمعاملات المالية" },
+      en: { name: "Fiqh of Transactions", desc: "Rulings on sales, contracts, and financial dealings" },
+      emoji: "🤝",
+      accent: "linear-gradient(135deg, #2e6a8a, #123c4a)",
+    },
+    aalam: {
+      ar: { name: "أعلام المسلمين", desc: "علماء وقادة ورموز تركوا بصمتهم في تاريخ الإسلام" },
+      en: { name: "Notable Muslims", desc: "Scholars, leaders, and figures who left their mark on Islamic history" },
+      emoji: "⭐",
+      accent: "linear-gradient(135deg, #a98a3e, #5c4a1f)",
+    },
+    usra: {
+      ar: { name: "فقه الأسرة", desc: "أحكام الزواج والطلاق وحقوق الأسرة في الإسلام" },
+      en: { name: "Family Fiqh", desc: "Rulings on marriage, divorce, and family rights in Islam" },
+      emoji: "👨‍👩‍👧‍👦",
+      accent: "linear-gradient(135deg, #3e8a5a, #1f5c35)",
+    },
+    adab: {
+      ar: { name: "الآداب الإسلامية", desc: "آداب السلام والطعام والزيارة وحسن المعاملة" },
+      en: { name: "Islamic Etiquette", desc: "The manners of greeting, eating, visiting, and good conduct" },
+      emoji: "🤲",
+      accent: "linear-gradient(135deg, #8a3e6a, #4a1f3c)",
+    },
   };
   // خريطة الاسم العربي للتصنيف (كما في ملفات CSV الأصلية) إلى المعرّف الداخلي
   const CATEGORY_AR_TO_ID = {
     "قصص الأنبياء": "prophets",
     "فقه العبادات": "fiqh",
     "القرآن الكريم": "quran",
+    "السيرة النبوية": "seerah",
+    "العقيدة": "aqeedah",
+    "الحديث الشريف": "hadith",
+    "الأخلاق والآداب": "akhlaq",
+    "التاريخ الإسلامي": "history",
+    "فقه المعاملات": "muamalat",
+    "أعلام المسلمين": "aalam",
+    "فقه الأسرة": "usra",
+    "الآداب الإسلامية": "adab",
   };
 
   const LEVEL_ORDER = ["basic", "intermediate", "advanced", "hard"];
