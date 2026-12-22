@@ -46,6 +46,24 @@
       shareChallenge: "تقدر تتحداني؟ جرّب التطبيق:",
       shareQuestionIntro: "🕌 سؤال من تحدي الإيمان - جرّب تجاوب صح:",
       shareQuestionOutro: "التطبيق من هنا:",
+      modeSolo: "🧍 فردي",
+      modeDuel: "⚔️ تحدي أونلاين",
+      duelSearchTitle: "بندوّر على خصم...",
+      duelSearchSub: "التصنيف: {cat} - المستوى: {lvl}",
+      btnCancelSearch: "إلغاء البحث",
+      duelUnavailable: "التحدي الأونلاين محتاج اتصال بالإنترنت. تأكد من الشبكة وجرّب تاني.",
+      duelMeLabel: "إنت",
+      duelOpponentLabel: "الخصم",
+      duelWaitingOpponent: "في انتظار ما يخلّص الخصم...",
+      duelWinBanner: "فزت! 🏆",
+      duelLoseBanner: "خسرت المرة دي 😅",
+      duelTieBanner: "تعادل! 🤝",
+      duelOpponentGoneBanner: "الخصم مكملش الجولة",
+      btnDuelRematch: "تحدي تاني",
+      shareDuelLine1: "لعبت تحدي أونلاين في تحدي الإيمان! 🕌⚔️",
+      shareDuelLine2: "إنت: {me}/{total} - الخصم: {opp}/{total}",
+      shareDuelResult: "📤 شارك نتيجة التحدي",
+      opponentProgressTemplate: "الخصم: {answered}/{total}",
       statsTitle: "إحصائياتي",
       statsEmpty: "لم تلعب أي جولة بعد.<br>ابدأ التحدي الآن لتظهر إحصائياتك هنا!",
       statRounds: "عدد الجولات الملعوبة",
@@ -99,6 +117,24 @@
       shareChallenge: "Think you can beat me? Try the app:",
       shareQuestionIntro: "🕌 A question from Iman Challenge - can you get it right?",
       shareQuestionOutro: "Get the app here:",
+      modeSolo: "🧍 Solo",
+      modeDuel: "⚔️ Online Duel",
+      duelSearchTitle: "Looking for an opponent...",
+      duelSearchSub: "Category: {cat} - Level: {lvl}",
+      btnCancelSearch: "Cancel Search",
+      duelUnavailable: "Online duels need an internet connection. Check your network and try again.",
+      duelMeLabel: "You",
+      duelOpponentLabel: "Opponent",
+      duelWaitingOpponent: "Waiting for your opponent to finish...",
+      duelWinBanner: "You won! 🏆",
+      duelLoseBanner: "You lost this round 😅",
+      duelTieBanner: "It's a tie! 🤝",
+      duelOpponentGoneBanner: "Your opponent didn't finish",
+      btnDuelRematch: "Duel Again",
+      shareDuelLine1: "I just played an online duel in Iman Challenge! 🕌⚔️",
+      shareDuelLine2: "Me: {me}/{total} - Opponent: {opp}/{total}",
+      shareDuelResult: "📤 Share duel result",
+      opponentProgressTemplate: "Opponent: {answered}/{total}",
       statsTitle: "My Stats",
       statsEmpty: "You haven't played any round yet.<br>Start the challenge now to see your stats here!",
       statRounds: "Rounds played",
@@ -156,8 +192,11 @@
   const LEVEL_AR_TO_ID = { "أساسي": "basic", "متوسط": "intermediate", "متقدم": "advanced", "صعب": "hard" };
 
   let ALL_QUESTIONS = [];
+  let QUESTIONS_BY_ID = {};
   let lang = "ar";
+  let playMode = "solo"; // "solo" | "duel"
   let state = {
+    mode: "solo",
     category: null, // id: prophets/fiqh/quran
     level: null,     // id: basic/intermediate/advanced/hard
     roundQuestions: [],
@@ -166,6 +205,61 @@
     answered: false,
     wrongReview: [],
   };
+
+  // ---------- التحدي الأونلاين: هوية عشوائية بدون تسجيل دخول ----------
+  const DUEL_PLAYER_KEY = "deen_quiz_player_id_v1";
+  const DUEL_NICK_KEY = "deen_quiz_nickname_v1";
+  const NICK_POOL = [
+    "الفارس الذهبي", "نجم السحر", "الصقر الأخضر", "حارس الأسرار", "النسر الشامخ",
+    "القمر المنير", "السيف البتار", "الأمير الصامد", "الفهد السريع", "النور الساطع",
+    "الأسد الهصور", "البرق الخاطف", "الفجر الصادق", "الريح العاتية", "الجوهرة النادرة",
+    "الشهاب الثاقب",
+  ];
+
+  function uuidFallback() {
+    return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+      const r = (Math.random() * 16) | 0;
+      const v = c === "x" ? r : (r & 0x3) | 0x8;
+      return v.toString(16);
+    });
+  }
+  function getPlayerId() {
+    let id = localStorage.getItem(DUEL_PLAYER_KEY);
+    if (!id) {
+      id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : uuidFallback();
+      try { localStorage.setItem(DUEL_PLAYER_KEY, id); } catch (e) {}
+    }
+    return id;
+  }
+  function getNickname() {
+    let nick = localStorage.getItem(DUEL_NICK_KEY);
+    if (!nick) {
+      const base = NICK_POOL[Math.floor(Math.random() * NICK_POOL.length)];
+      nick = base + " " + Math.floor(100 + Math.random() * 900);
+      try { localStorage.setItem(DUEL_NICK_KEY, nick); } catch (e) {}
+    }
+    return nick;
+  }
+
+  // ---------- حالة التحدي الحالي ----------
+  let duel = {
+    duelId: null,
+    playerId: null,
+    isPlayer1: false,
+    opponentNickname: "",
+    questionIds: [],
+    unsubRow: null,
+    unsubAnswers: null,
+    oppAnswered: 0,
+    oppCorrect: 0,
+    finishTimeoutId: null,
+  };
+
+  function cleanupDuelSubscriptions() {
+    if (duel.unsubRow) { duel.unsubRow(); duel.unsubRow = null; }
+    if (duel.unsubAnswers) { duel.unsubAnswers(); duel.unsubAnswers = null; }
+    if (duel.finishTimeoutId) { clearTimeout(duel.finishTimeoutId); duel.finishTimeoutId = null; }
+  }
 
   let settings = loadSettings();
   let progress = loadProgress();
@@ -259,8 +353,8 @@
   }
 
   // ---------- تأثير الاحتفال عند ٣ نجوم ----------
-  function launchConfetti() {
-    const box = document.getElementById("confetti");
+  function launchConfetti(boxId) {
+    const box = document.getElementById(boxId || "confetti");
     if (!box) return;
     box.innerHTML = "";
     const pieces = ["✨", "🌟", "🎉", "⭐"];
@@ -279,7 +373,11 @@
   function loadQuestions() {
     return fetch("questions.json")
       .then((r) => r.json())
-      .then((data) => { ALL_QUESTIONS = data; })
+      .then((data) => {
+        ALL_QUESTIONS = data;
+        QUESTIONS_BY_ID = {};
+        data.forEach((q) => { if (q.id) QUESTIONS_BY_ID[q.id] = q; });
+      })
       .catch((err) => {
         console.error("Failed to load question bank", err);
         document.getElementById("category-list").innerHTML =
@@ -308,6 +406,14 @@
     setText("btn-to-levels", t("btnToLevels"));
     setText("btn-to-home", t("btnToHome"));
     setText("btn-share-result", t("btnShareResult"));
+    setText("mode-solo", t("modeSolo"));
+    setText("mode-duel", t("modeDuel"));
+    setText("duel-search-title", t("duelSearchTitle"));
+    setText("btn-cancel-search", t("btnCancelSearch"));
+    setText("btn-share-duel-result", t("shareDuelResult"));
+    setText("btn-duel-rematch", t("btnDuelRematch"));
+    setText("btn-duel-to-home", t("btnToHome"));
+    setText("duel-me-name", t("duelMeLabel"));
     setText("stats-title", t("statsTitle"));
     setText("settings-title", t("settingsTitle"));
     setText("label-language", t("labelLanguage"));
@@ -396,9 +502,18 @@
           </div>
         </div>
         <div class="lvl-stars">${starsText}</div>`;
-      div.addEventListener("click", () => startQuiz(catId, lvlId));
+      div.addEventListener("click", () => {
+        if (playMode === "duel") startDuelSearch(catId, lvlId);
+        else startQuiz(catId, lvlId);
+      });
       list.appendChild(div);
     });
+  }
+
+  function setPlayMode(mode) {
+    playMode = mode;
+    document.getElementById("mode-solo").classList.toggle("active", mode === "solo");
+    document.getElementById("mode-duel").classList.toggle("active", mode === "duel");
   }
 
   function progressKey(catId, lvlId) { return catId + "||" + lvlId; }
@@ -413,6 +528,7 @@
     const roundSize = Math.min(settings.roundSize, pool.length);
     const picked = shuffle(pool).slice(0, roundSize);
 
+    state.mode = "solo";
     state.category = catId;
     state.level = lvlId;
     state.roundQuestions = picked.map((q) => {
@@ -423,8 +539,127 @@
     state.score = 0;
     state.wrongReview = [];
 
+    document.getElementById("opponent-strip").style.display = "none";
     showScreen("screen-quiz");
     renderQuestion();
+  }
+
+  // ---------- التحدي الأونلاين: البحث عن خصم ----------
+  function startDuelSearch(catId, lvlId) {
+    if (!window.Duel || !window.Duel.isAvailable()) {
+      alert(t("duelUnavailable"));
+      return;
+    }
+    const pool = questionsFor(catId, lvlId);
+    if (pool.length < 2) {
+      alert(t("noQuestions"));
+      return;
+    }
+    const roundSize = Math.min(settings.roundSize, pool.length);
+    const picked = shuffle(pool).slice(0, roundSize);
+    const questionIds = picked.map((q) => q.id);
+
+    const catMeta = CATEGORY_META[catId];
+    const lvlMeta = LEVEL_META[lvlId];
+    document.getElementById("duel-search-sub").textContent = fillTemplate(t("duelSearchSub"), {
+      cat: catMeta ? catMeta[lang].name : catId,
+      lvl: lvlMeta ? lvlMeta[lang] : lvlId,
+    });
+    showScreen("screen-duel-search");
+
+    const playerId = getPlayerId();
+    const nickname = getNickname();
+
+    window.Duel.findOrCreateDuel(playerId, nickname, catId, lvlId, questionIds)
+      .then((row) => handleDuelRow(row, playerId))
+      .catch((err) => {
+        console.error("duel match error", err);
+        alert(t("duelUnavailable"));
+        showScreen("screen-levels");
+      });
+  }
+
+  function handleDuelRow(row, playerId) {
+    if (!row) return;
+    if (row.status === "cancelled") {
+      showScreen("screen-levels");
+      return;
+    }
+    if (row.status === "matched" || row.status === "finished") {
+      beginDuelPlay(row, playerId);
+      return;
+    }
+    // لسه status === "waiting": استنى الخصم عبر Realtime + متابعة احتياطية
+    duel.duelId = row.id;
+    duel.playerId = playerId;
+    duel.unsubRow = window.Duel.subscribeDuelRow(row.id, (updated) => {
+      if (updated.status === "matched") beginDuelPlay(updated, playerId);
+    });
+    // متابعة احتياطية لو الـ Realtime اتأخر
+    const poll = setInterval(() => {
+      if (document.getElementById("screen-duel-search").classList.contains("active")) {
+        window.Duel.fetchDuel(row.id).then((r) => {
+          if (r.status === "matched") { clearInterval(poll); beginDuelPlay(r, playerId); }
+          else if (r.status === "cancelled") { clearInterval(poll); showScreen("screen-levels"); }
+        }).catch(() => {});
+      } else {
+        clearInterval(poll);
+      }
+    }, 3000);
+  }
+
+  function beginDuelPlay(row, playerId) {
+    cleanupDuelSubscriptions();
+    const isPlayer1 = row.player1_id === playerId;
+    duel.duelId = row.id;
+    duel.playerId = playerId;
+    duel.isPlayer1 = isPlayer1;
+    duel.opponentNickname = isPlayer1 ? (row.player2_nickname || t("duelOpponentLabel")) : row.player1_nickname;
+    duel.questionIds = row.question_ids || [];
+    duel.oppAnswered = 0;
+    duel.oppCorrect = 0;
+
+    const picked = duel.questionIds.map((id) => QUESTIONS_BY_ID[id]).filter(Boolean);
+    if (picked.length === 0) {
+      alert(t("duelUnavailable"));
+      showScreen("screen-levels");
+      return;
+    }
+
+    state.mode = "duel";
+    state.category = row.cat;
+    state.level = row.lvl;
+    state.roundQuestions = picked.map((q) => {
+      const optionsWithFlag = q.options.map((opt, i) => ({ opt, correct: i === q.ans }));
+      return { q, options: shuffle(optionsWithFlag) };
+    });
+    state.currentIndex = 0;
+    state.score = 0;
+    state.wrongReview = [];
+
+    const strip = document.getElementById("opponent-strip");
+    strip.style.display = "flex";
+    document.getElementById("opponent-name").textContent = duel.opponentNickname;
+    updateOpponentProgressText();
+
+    duel.unsubAnswers = window.Duel.subscribeAnswers(duel.duelId, (row2) => {
+      if (row2.player_id === duel.playerId) return;
+      duel.oppAnswered++;
+      if (row2.correct) duel.oppCorrect++;
+      updateOpponentProgressText();
+    });
+
+    showScreen("screen-quiz");
+    renderQuestion();
+  }
+
+  function updateOpponentProgressText() {
+    const el = document.getElementById("opponent-progress");
+    if (!el) return;
+    el.textContent = fillTemplate(t("opponentProgressTemplate"), {
+      answered: toLocaleDigits(duel.oppAnswered),
+      total: toLocaleDigits(state.roundQuestions.length || 0),
+    });
   }
 
   // ---------- عرض سؤال ----------
@@ -484,13 +719,21 @@
 
     document.getElementById("live-score").textContent = toLocaleDigits(state.score);
     document.getElementById("btn-next").disabled = false;
+
+    if (state.mode === "duel" && duel.duelId) {
+      window.Duel.submitAnswer(duel.duelId, duel.playerId, state.currentIndex, !!o.correct).catch(() => {});
+    }
   }
 
   function nextQuestion() {
     if (!state.answered) return;
     state.currentIndex++;
-    if (state.currentIndex >= state.roundQuestions.length) finishQuiz();
-    else renderQuestion();
+    if (state.currentIndex >= state.roundQuestions.length) {
+      if (state.mode === "duel") finishDuelQuiz();
+      else finishQuiz();
+    } else {
+      renderQuestion();
+    }
   }
 
   // ---------- إنهاء الجولة وعرض النتيجة ----------
@@ -545,6 +788,93 @@
     }
 
     showScreen("screen-result");
+  }
+
+  // ---------- إنهاء جولة التحدي الأونلاين ----------
+  function finishDuelQuiz() {
+    const total = state.roundQuestions.length;
+    cleanupDuelSubscriptions();
+
+    document.getElementById("duel-me-score").textContent = toLocaleDigits(state.score);
+    document.getElementById("duel-opp-name").textContent = duel.opponentNickname || "—";
+    document.getElementById("duel-opp-score").textContent = "…";
+    document.getElementById("duel-result-banner").textContent = t("duelWaitingOpponent");
+    document.getElementById("duel-waiting-note").textContent = "";
+    const confettiBox = document.getElementById("duel-confetti");
+    if (confettiBox) confettiBox.innerHTML = "";
+    showScreen("screen-duel-result");
+
+    window.Duel.finishDuel(duel.duelId, duel.playerId).catch(() => {});
+
+    duel.unsubRow = window.Duel.subscribeDuelRow(duel.duelId, (row) => {
+      if (row.status === "finished") renderDuelFinalResult(duel.duelId, total);
+    });
+
+    // متابعة احتياطية + مهلة لو الخصم اختفى
+    let attempts = 0;
+    const poll = setInterval(() => {
+      attempts++;
+      window.Duel.fetchDuel(duel.duelId).then((row) => {
+        if (row.status === "finished") {
+          clearInterval(poll);
+          renderDuelFinalResult(duel.duelId, total);
+        } else if (attempts >= 40) { // بعد حوالي دقيقتين من غير رد
+          clearInterval(poll);
+          renderDuelTimeout(total);
+        }
+      }).catch(() => {});
+    }, 3000);
+    duel.finishTimeoutId = poll;
+  }
+
+  function renderDuelTimeout(total) {
+    cleanupDuelSubscriptions();
+    document.getElementById("duel-result-banner").textContent = t("duelOpponentGoneBanner");
+    document.getElementById("duel-opp-score").textContent = "—";
+    document.getElementById("duel-waiting-note").textContent = "";
+  }
+
+  function renderDuelFinalResult(duelId, total) {
+    cleanupDuelSubscriptions();
+    window.Duel.getResult(duelId).then((r) => {
+      if (!r) return;
+      const myScore = duel.isPlayer1 ? Number(r.player1_score) : Number(r.player2_score);
+      const oppScore = duel.isPlayer1 ? Number(r.player2_score) : Number(r.player1_score);
+      const myFinishedAt = duel.isPlayer1 ? r.player1_finished_at : r.player2_finished_at;
+      const oppFinishedAt = duel.isPlayer1 ? r.player2_finished_at : r.player1_finished_at;
+
+      document.getElementById("duel-me-score").textContent = toLocaleDigits(myScore);
+      document.getElementById("duel-opp-score").textContent = toLocaleDigits(oppScore);
+
+      let banner;
+      if (myScore > oppScore) banner = t("duelWinBanner");
+      else if (myScore < oppScore) banner = t("duelLoseBanner");
+      else {
+        const myTime = myFinishedAt ? new Date(myFinishedAt).getTime() : Infinity;
+        const oppTime = oppFinishedAt ? new Date(oppFinishedAt).getTime() : Infinity;
+        if (myTime === oppTime) banner = t("duelTieBanner");
+        else banner = myTime < oppTime ? t("duelWinBanner") : t("duelLoseBanner");
+      }
+      document.getElementById("duel-result-banner").textContent = banner;
+      document.getElementById("duel-waiting-note").textContent = "";
+
+      if (banner === t("duelWinBanner")) launchConfetti("duel-confetti");
+
+      duel._lastResult = { myScore, oppScore, total };
+    }).catch(() => {});
+  }
+
+  function shareDuelResult() {
+    const r = duel._lastResult;
+    if (!r) return;
+    const line1 = t("shareDuelLine1");
+    const line2 = fillTemplate(t("shareDuelLine2"), {
+      me: toLocaleDigits(r.myScore),
+      opp: toLocaleDigits(r.oppScore),
+      total: toLocaleDigits(r.total),
+    });
+    const text = `${line1}\n${line2}\n\n${t("shareChallenge")}\n${APP_URL}`;
+    shareOnWhatsApp(text);
   }
 
   // ---------- شاشة الإحصائيات ----------
@@ -605,7 +935,28 @@
     document.getElementById("btn-next").addEventListener("click", nextQuestion);
 
     document.getElementById("btn-quit").addEventListener("click", () => {
-      if (confirm(t("btnQuitConfirm"))) showScreen("screen-home");
+      if (confirm(t("btnQuitConfirm"))) {
+        if (state.mode === "duel") cleanupDuelSubscriptions();
+        showScreen("screen-home");
+      }
+    });
+
+    document.getElementById("mode-solo").addEventListener("click", () => setPlayMode("solo"));
+    document.getElementById("mode-duel").addEventListener("click", () => setPlayMode("duel"));
+
+    document.getElementById("btn-cancel-search").addEventListener("click", () => {
+      cleanupDuelSubscriptions();
+      if (duel.duelId && duel.playerId) window.Duel.cancelDuel(duel.duelId, duel.playerId);
+      showScreen("screen-levels");
+    });
+
+    document.getElementById("btn-share-duel-result").addEventListener("click", shareDuelResult);
+    document.getElementById("btn-duel-rematch").addEventListener("click", () => {
+      if (state.category && state.level) startDuelSearch(state.category, state.level);
+    });
+    document.getElementById("btn-duel-to-home").addEventListener("click", () => {
+      cleanupDuelSubscriptions();
+      showScreen("screen-home");
     });
 
     document.getElementById("btn-retry").addEventListener("click", () => startQuiz(state.category, state.level));

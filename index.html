@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="vendor/supabase.min.js"></script>
 </head>
 <body>
 
@@ -68,7 +69,46 @@
       <h2 id="levels-title">اختر المستوى</h2>
       <span class="spacer"></span>
     </header>
+    <div class="mode-switch" id="mode-switch">
+      <button class="mode-btn active" data-mode="solo" id="mode-solo">🧍 فردي</button>
+      <button class="mode-btn" data-mode="duel" id="mode-duel">⚔️ تحدي أونلاين</button>
+    </div>
     <div class="cards-list" id="level-list"></div>
+  </section>
+
+  <!-- شاشة البحث عن خصم -->
+  <section id="screen-duel-search" class="screen">
+    <div class="duel-search-content">
+      <div class="duel-spinner"></div>
+      <h2 id="duel-search-title">بندوّر على خصم...</h2>
+      <p class="duel-search-sub" id="duel-search-sub"></p>
+      <button class="btn btn-ghost" id="btn-cancel-search">إلغاء البحث</button>
+    </div>
+  </section>
+
+  <!-- شاشة نتيجة التحدي -->
+  <section id="screen-duel-result" class="screen">
+    <div class="result-content">
+      <div class="confetti" id="duel-confetti"></div>
+      <h2 id="duel-result-banner">—</h2>
+      <div class="duel-vs">
+        <div class="duel-side">
+          <div class="duel-name" id="duel-me-name">إنت</div>
+          <div class="duel-score" id="duel-me-score">٠</div>
+        </div>
+        <div class="duel-vs-label">VS</div>
+        <div class="duel-side">
+          <div class="duel-name" id="duel-opp-name">—</div>
+          <div class="duel-score" id="duel-opp-score">٠</div>
+        </div>
+      </div>
+      <p class="duel-waiting-note" id="duel-waiting-note"></p>
+      <div class="result-buttons">
+        <button class="btn btn-whatsapp" id="btn-share-duel-result">📤 شارك نتيجة التحدي</button>
+        <button class="btn btn-primary btn-lg" id="btn-duel-rematch">تحدي تاني</button>
+        <button class="btn btn-ghost" id="btn-duel-to-home">الرئيسية</button>
+      </div>
+    </div>
   </section>
 
   <!-- شاشة اللعب -->
@@ -81,6 +121,11 @@
       </div>
       <div class="score-chip"><span id="label-score">النقاط:</span> <span id="live-score">٠</span></div>
     </header>
+
+    <div class="opponent-strip" id="opponent-strip" style="display:none;">
+      <span id="opponent-name"></span>
+      <span class="opponent-progress" id="opponent-progress"></span>
+    </div>
 
     <div class="quiz-body">
       <div class="question-card">
@@ -163,6 +208,7 @@
 
 </div>
 
+<script src="duel.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
