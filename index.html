@@ -176,6 +176,7 @@
       <h2 id="result-title">أحسنت!</h2>
       <p class="result-score" id="result-score">٨ / ١٠</p>
       <p class="result-percent" id="result-percent">٨٠٪</p>
+      <div id="new-achievements-toast"></div>
 
       <div class="review-wrap" id="review-wrap"></div>
 
@@ -196,6 +197,9 @@
       <span class="spacer"></span>
     </header>
     <div class="stats-body" id="stats-body"></div>
+    <div class="stats-footer-link">
+      <button class="btn btn-ghost" id="btn-go-achievements">🏆 <span id="label-achievements-link">الإنجازات</span></button>
+    </div>
   </section>
 
   <!-- شاشة الإعدادات -->
@@ -228,9 +232,47 @@
           <option value="20">20</option>
         </select>
       </div>
+      <div class="settings-links">
+        <button class="settings-link-btn" id="btn-rate-app">
+          <span class="settings-link-icon">⭐</span>
+          <span id="label-rate-app">قيّم التطبيق</span>
+        </button>
+        <button class="settings-link-btn" id="btn-invite-friend">
+          <span class="settings-link-icon">👥</span>
+          <span id="label-invite-friend">ادعُ صديق</span>
+        </button>
+        <button class="settings-link-btn" id="btn-go-about">
+          <span class="settings-link-icon">ℹ️</span>
+          <span id="label-about-link">عن التطبيق والمصادر</span>
+        </button>
+        <a class="settings-link-btn" id="link-privacy" href="privacy-policy.html" target="_blank" rel="noopener">
+          <span class="settings-link-icon">🔒</span>
+          <span id="label-privacy-link">سياسة الخصوصية</span>
+        </a>
+      </div>
       <button class="btn btn-danger" id="btn-reset-progress">إعادة تعيين كل التقدم</button>
       <p class="settings-note" id="settings-note">تحدي الإيمان © 2026</p>
     </div>
+  </section>
+
+  <!-- شاشة عن التطبيق والمصادر -->
+  <section id="screen-about" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-settings" aria-label="back">›</button>
+      <h2 id="about-title">عن التطبيق والمصادر</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="about-body" id="about-body"></div>
+  </section>
+
+  <!-- شاشة الإنجازات -->
+  <section id="screen-achievements" class="screen">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-go="screen-stats" aria-label="back">›</button>
+      <h2 id="achievements-title">الإنجازات</h2>
+      <span class="spacer"></span>
+    </header>
+    <div class="achievements-body" id="achievements-body"></div>
   </section>
 
 </div>

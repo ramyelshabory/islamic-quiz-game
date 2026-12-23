@@ -83,6 +83,28 @@
       noQuestions: "لا توجد أسئلة بعد في هذا المستوى.",
       loadError: "تعذر تحميل الأسئلة. تأكد من الاتصال وأعد المحاولة.",
       letters: ["أ", "ب", "ج", "د"],
+      labelRateApp: "قيّم التطبيق",
+      labelInviteFriend: "ادعُ صديق",
+      labelAboutLink: "عن التطبيق والمصادر",
+      labelPrivacyLink: "سياسة الخصوصية",
+      labelAchievementsLink: "الإنجازات",
+      achievementsTitle: "الإنجازات",
+      aboutTitle: "عن التطبيق والمصادر",
+      inviteShareText: "جرّب معايا تطبيق تحدي الإيمان 🕌 - اختبر معلوماتك الدينية في ١٢ تصنيفًا وتحدَّ أصدقاءك أونلاين!",
+      streakTextDays: "{n} يوم متتالي 🔥",
+      streakTextNone: "ابدأ سلسلة أيامك المتتالية اليوم! 🔥",
+      streakBest: "أطول سلسلة: {n} يوم",
+      newAchievementToast: "🏆 إنجاز جديد: {name}",
+      aboutIntro: {
+        title: "عن تطبيق تحدي الإيمان",
+        body: "تحدي الإيمان هو تطبيق تريفيا (أسئلة وأجوبة) تعليمي وترفيهي يهدف لمراجعة وتثبيت المعلومات الدينية العامة بطريقة ممتعة. الأسئلة مُعدّة لتكون متوافقة مع المعلوم من الدين بالضرورة والمصادر المعتمدة والمشهورة، وتغطي معلومات عامة ومتعارف عليها وليست اجتهادات أو آراء فقهية خلافية.",
+      },
+      aboutSourcesTitle: "منهجية إعداد الأسئلة",
+      aboutSourcesBody: "تم إعداد بنك الأسئلة بالاعتماد على مصادر عامة معتمدة ومشهورة، منها: القرآن الكريم وتفاسيره المعتمدة، كتب السيرة النبوية المعروفة، كتب الحديث الصحيحة (كالبخاري ومسلم)، وكتب التاريخ الإسلامي والفقه المقارن المعروفة. تم إجراء مراجعة آلية لجودة واتساق الأسئلة (تكرار، تناقضات، توازن صياغة الإجابات).",
+      aboutDisclaimerTitle: "تنويه مهم",
+      aboutDisclaimerBody: "هذا التطبيق أداة تعليمية وترفيهية لمراجعة المعلومات العامة، وليس مرجعًا للفتوى أو الأحكام الشرعية التفصيلية. للمسائل الفقهية أو العقدية الدقيقة، يُرجى الرجوع لأهل العلم والمصادر الموثوقة المعتمدة. إذا لاحظت أي خطأ أو عدم دقة في أحد الأسئلة، نرحب بالتواصل للتصحيح.",
+      aboutCreditsTitle: "عن النسخة",
+      aboutCreditsBody: "تحدي الإيمان © {year} - جميع الحقوق محفوظة.",
     },
     en: {
       dir: "ltr",
@@ -156,6 +178,28 @@
       noQuestions: "No questions available yet for this level.",
       loadError: "Could not load the questions. Check your connection and try again.",
       letters: ["A", "B", "C", "D"],
+      labelRateApp: "Rate the App",
+      labelInviteFriend: "Invite a Friend",
+      labelAboutLink: "About & Sources",
+      labelPrivacyLink: "Privacy Policy",
+      labelAchievementsLink: "Achievements",
+      achievementsTitle: "Achievements",
+      aboutTitle: "About & Sources",
+      inviteShareText: "Try Iman Challenge with me 🕌 - test your Islamic knowledge across 12 categories and challenge your friends online!",
+      streakTextDays: "{n}-day streak 🔥",
+      streakTextNone: "Start your daily streak today! 🔥",
+      streakBest: "Best streak: {n} days",
+      newAchievementToast: "🏆 New achievement: {name}",
+      aboutIntro: {
+        title: "About Iman Challenge",
+        body: "Iman Challenge is an educational trivia app designed to review and reinforce general Islamic knowledge in an engaging way. The questions are prepared to align with well-established, widely-agreed-upon religious knowledge and well-known sources, covering general and uncontested information rather than disputed scholarly opinions.",
+      },
+      aboutSourcesTitle: "Question Methodology",
+      aboutSourcesBody: "The question bank was prepared based on well-known, widely accepted general sources, including: the Holy Quran and its established interpretations (tafsir), well-known books of the Prophet's biography (seerah), authentic hadith collections (such as Bukhari and Muslim), and well-known books of Islamic history and comparative fiqh. The questions underwent an automated quality and consistency review (checking for duplicates, contradictions, and balanced answer phrasing).",
+      aboutDisclaimerTitle: "Important Note",
+      aboutDisclaimerBody: "This app is an educational and entertainment tool for reviewing general knowledge, and is not a reference for religious rulings (fatwas) or detailed jurisprudential matters. For precise fiqh or creed-related questions, please consult qualified scholars and trusted, established sources. If you notice an error or inaccuracy in any question, we welcome your feedback so it can be corrected.",
+      aboutCreditsTitle: "About This Version",
+      aboutCreditsBody: "Iman Challenge © {year} - All rights reserved.",
     },
   };
 
@@ -288,6 +332,147 @@
     hard: { ar: "صعب", en: "Hard", cls: "l4", sub: { ar: "تحدٍ حقيقي!", en: "A real challenge!" } },
   };
   const LEVEL_AR_TO_ID = { "أساسي": "basic", "متوسط": "intermediate", "متقدم": "advanced", "صعب": "hard" };
+
+  const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.ramyelshabory.islamicquiz";
+
+  // ---------- الإنجازات ----------
+  const ACHIEVEMENTS = [
+    {
+      id: "first_step",
+      icon: "🌱",
+      name: { ar: "الخطوة الأولى", en: "First Step" },
+      desc: { ar: "العب أول جولة", en: "Play your first round" },
+      check: (p) => (p.__totalGames || 0) >= 1,
+    },
+    {
+      id: "half_century",
+      icon: "⭐",
+      name: { ar: "٥٠ إجابة صحيحة", en: "50 Correct Answers" },
+      desc: { ar: "اجمع ٥٠ إجابة صحيحة", en: "Collect 50 correct answers" },
+      check: (p) => (p.__totalCorrect || 0) >= 50,
+    },
+    {
+      id: "century",
+      icon: "🏅",
+      name: { ar: "١٠٠ إجابة صحيحة", en: "100 Correct Answers" },
+      desc: { ar: "اجمع ١٠٠ إجابة صحيحة", en: "Collect 100 correct answers" },
+      check: (p) => (p.__totalCorrect || 0) >= 100,
+    },
+    {
+      id: "perfectionist",
+      icon: "💯",
+      name: { ar: "الإتقان", en: "Perfectionist" },
+      desc: { ar: "حقق ١٠٠٪ في أي مستوى", en: "Score 100% in any level" },
+      check: (p) => Object.keys(p).some((k) => !k.startsWith("__") && p[k].pct === 100),
+    },
+    {
+      id: "category_explorer",
+      icon: "🧭",
+      name: { ar: "مستكشف", en: "Explorer" },
+      desc: { ar: "العب في كل التصنيفات الـ١٢", en: "Play all 12 categories" },
+      check: (p) => {
+        const cats = new Set(Object.keys(p).filter((k) => !k.startsWith("__")).map((k) => k.split("||")[0]));
+        return cats.size >= 12;
+      },
+    },
+    {
+      id: "hard_mode",
+      icon: "🔥",
+      name: { ar: "التحدي الصعب", en: "Hard Mode" },
+      desc: { ar: "حقق نجمتين فأكثر بمستوى صعب", en: "Score 2+ stars on Hard level" },
+      check: (p) => Object.keys(p).some((k) => !k.startsWith("__") && k.endsWith("||hard") && p[k].stars >= 2),
+    },
+    {
+      id: "streak_3",
+      icon: "📅",
+      name: { ar: "٣ أيام متتالية", en: "3-Day Streak" },
+      desc: { ar: "العب ٣ أيام متتالية", en: "Play 3 days in a row" },
+      check: (p) => ((p.__streak && p.__streak.longest) || 0) >= 3,
+    },
+    {
+      id: "streak_7",
+      icon: "🔥",
+      name: { ar: "أسبوع كامل", en: "Full Week" },
+      desc: { ar: "العب ٧ أيام متتالية", en: "Play 7 days in a row" },
+      check: (p) => ((p.__streak && p.__streak.longest) || 0) >= 7,
+    },
+    {
+      id: "duel_winner",
+      icon: "⚔️",
+      name: { ar: "فارس التحدي", en: "Duel Champion" },
+      desc: { ar: "اربح تحديًا أونلاين", en: "Win an online duel" },
+      check: (p) => (p.__duelWins || 0) >= 1,
+    },
+  ];
+
+  function todayLocalStr() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  function updateStreak() {
+    const today = todayLocalStr();
+    const s = progress.__streak || { current: 0, longest: 0, lastDate: null };
+    if (s.lastDate === today) {
+      // already counted today
+    } else {
+      const yest = new Date();
+      yest.setDate(yest.getDate() - 1);
+      const yestStr = `${yest.getFullYear()}-${String(yest.getMonth() + 1).padStart(2, "0")}-${String(yest.getDate()).padStart(2, "0")}`;
+      s.current = s.lastDate === yestStr ? s.current + 1 : 1;
+      s.lastDate = today;
+      if (s.current > s.longest) s.longest = s.current;
+    }
+    progress.__streak = s;
+  }
+
+  function checkAchievements() {
+    const earned = progress.__achievements || [];
+    const earnedSet = new Set(earned);
+    const newly = [];
+    ACHIEVEMENTS.forEach((a) => {
+      if (!earnedSet.has(a.id) && a.check(progress)) {
+        earned.push(a.id);
+        newly.push(a);
+      }
+    });
+    progress.__achievements = earned;
+    return newly;
+  }
+
+  function renderAchievements() {
+    const body = document.getElementById("achievements-body");
+    const s = progress.__streak || { current: 0, longest: 0 };
+    const streakLine = s.current > 0
+      ? fillTemplate(t("streakTextDays"), { n: toLocaleDigits(s.current) })
+      : t("streakTextNone");
+    const bestLine = s.longest > 0 ? fillTemplate(t("streakBest"), { n: toLocaleDigits(s.longest) }) : "";
+    let html = `<div class="streak-banner"><div>${streakLine}${bestLine ? "<br><span style=\"font-size:12px;font-weight:600;opacity:.75;\">" + bestLine + "</span>" : ""}</div></div>`;
+    const earnedSet = new Set(progress.__achievements || []);
+    html += '<div class="achv-grid">';
+    ACHIEVEMENTS.forEach((a) => {
+      const got = earnedSet.has(a.id);
+      html += `
+        <div class="achv-card ${got ? "" : "locked"}">
+          <div class="achv-icon">${got ? a.icon : "🔒"}</div>
+          <div class="achv-name">${a.name[lang]}</div>
+          <div class="achv-desc">${a.desc[lang]}</div>
+        </div>`;
+    });
+    html += "</div>";
+    body.innerHTML = html;
+  }
+
+  function renderAbout() {
+    const body = document.getElementById("about-body");
+    const intro = t("aboutIntro");
+    body.innerHTML = `
+      <div class="about-section"><h3>${intro.title}</h3><p>${intro.body}</p></div>
+      <div class="about-section"><h3>${t("aboutSourcesTitle")}</h3><p>${t("aboutSourcesBody")}</p></div>
+      <div class="about-section"><h3>${t("aboutDisclaimerTitle")}</h3><p>${t("aboutDisclaimerBody")}</p></div>
+      <div class="about-section"><h3>${t("aboutCreditsTitle")}</h3><p>${fillTemplate(t("aboutCreditsBody"), { year: toLocaleDigits(new Date().getFullYear()) })}</p></div>
+    `;
+  }
 
   let ALL_QUESTIONS = [];
   let QUESTIONS_BY_ID = {};
@@ -521,6 +706,13 @@
     setText("label-round-size", t("labelRoundSize"));
     setText("btn-reset-progress", t("btnResetProgress"));
     setText("settings-note", fillTemplate(t("settingsNote"), { year: toLocaleDigits(new Date().getFullYear()) }));
+    setText("label-rate-app", t("labelRateApp"));
+    setText("label-invite-friend", t("labelInviteFriend"));
+    setText("label-about-link", t("labelAboutLink"));
+    setText("label-privacy-link", t("labelPrivacyLink"));
+    setText("label-achievements-link", t("labelAchievementsLink"));
+    setText("about-title", t("aboutTitle"));
+    setText("achievements-title", t("achievementsTitle"));
     updateRoundSizeOptions();
 
     document.querySelectorAll(".lang-switch button, .lang-switch-inline button").forEach((b) => {
@@ -531,6 +723,8 @@
     if (document.getElementById("screen-categories").classList.contains("active")) renderCategories();
     if (document.getElementById("screen-levels").classList.contains("active") && state.category) renderLevels(state.category);
     if (document.getElementById("screen-stats").classList.contains("active")) renderStats();
+    if (document.getElementById("screen-about").classList.contains("active")) renderAbout();
+    if (document.getElementById("screen-achievements").classList.contains("active")) renderAchievements();
   }
 
   function setText(id, text) {
@@ -871,7 +1065,16 @@
     progress.__totalGames = (progress.__totalGames || 0) + 1;
     progress.__totalCorrect = (progress.__totalCorrect || 0) + score;
     progress.__totalAnswered = (progress.__totalAnswered || 0) + total;
+    updateStreak();
+    const newlyUnlocked = checkAchievements();
     saveProgress();
+
+    const toastBox = document.getElementById("new-achievements-toast");
+    if (toastBox) {
+      toastBox.innerHTML = newlyUnlocked
+        .map((a) => `<div class="achv-toast-item">${fillTemplate(t("newAchievementToast"), { name: a.name[lang] })} ${a.icon}</div>`)
+        .join("");
+    }
 
     document.getElementById("result-stars").textContent = "★".repeat(stars) + "☆".repeat(3 - stars);
     if (stars === 3) launchConfetti();
@@ -974,7 +1177,12 @@
       document.getElementById("duel-result-banner").textContent = banner;
       document.getElementById("duel-waiting-note").textContent = "";
 
-      if (banner === t("duelWinBanner")) launchConfetti("duel-confetti");
+      if (banner === t("duelWinBanner")) {
+        launchConfetti("duel-confetti");
+        progress.__duelWins = (progress.__duelWins || 0) + 1;
+        checkAchievements();
+        saveProgress();
+      }
 
       duel._lastResult = { myScore, oppScore, total };
     }).catch(() => {});
@@ -1102,6 +1310,21 @@
         saveProgress();
         alert(t("resetDone"));
       }
+    });
+
+    document.getElementById("btn-rate-app").addEventListener("click", () => {
+      window.open(PLAY_STORE_URL, "_blank", "noopener");
+    });
+    document.getElementById("btn-invite-friend").addEventListener("click", () => {
+      shareOnWhatsApp(`${t("inviteShareText")}\n\n${APP_URL}`);
+    });
+    document.getElementById("btn-go-about").addEventListener("click", () => {
+      renderAbout();
+      showScreen("screen-about");
+    });
+    document.getElementById("btn-go-achievements").addEventListener("click", () => {
+      renderAchievements();
+      showScreen("screen-achievements");
     });
 
     document.querySelectorAll(".lang-switch button, .lang-switch-inline button").forEach((b) => {
